@@ -1,0 +1,9 @@
+<drawables>
+
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+    <bitmap id="Phone" filename="phone.png" />   
+	<bitmap id="Mobile" filename="mobile.png" />
+    <bitmap id="Tick" filename="tick.png" />
+    <bitmap id="Cross" filename="cross.png" />
+    
+</drawables>

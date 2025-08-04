@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="1" lineNum="33" parent="globals" pc="268435460" symbol="getApp"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="1" lineNum="34" parent="globals" pc="268435470" symbol="getApp"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="2" lineNum="12" parent="globals/FaceView" pc="268435481" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="2" lineNum="472" parent="globals/FaceView" pc="268435492" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/bin/gen/006-B3990-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435554" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="4" lineNum="5" parent="globals/FaceApp" pc="268435574" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="121" parent="globals/FaceView" pc="268435586" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="123" parent="globals/FaceView" pc="268435589" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="125" parent="globals/FaceView" pc="268435594" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="126" parent="globals/FaceView" pc="268435612" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="128" parent="globals/FaceView" pc="268435638" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="132" parent="globals/FaceView" pc="268435660" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="134" parent="globals/FaceView" pc="268435665" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="135" parent="globals/FaceView" pc="268435702" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="138" parent="globals/FaceView" pc="268435721" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="139" parent="globals/FaceView" pc="268435735" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="141" parent="globals/FaceView" pc="268435756" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="5" lineNum="142" parent="globals/FaceView" pc="268435768" symbol="drawSunriseOrSunset"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="482" parent="globals/FaceView" pc="268435820" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="483" parent="globals/FaceView" pc="268435823" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="484" parent="globals/FaceView" pc="268435827" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="485" parent="globals/FaceView" pc="268435839" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="486" parent="globals/FaceView" pc="268435855" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="487" parent="globals/FaceView" pc="268435874" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="488" parent="globals/FaceView" pc="268435893" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="6" lineNum="490" parent="globals/FaceView" pc="268435927" symbol="partEllipse"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="7" lineNum="605" parent="globals/FaceView" pc="268435930" symbol="mapPoly"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="7" lineNum="606" parent="globals/FaceView" pc="268435933" symbol="mapPoly"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="7" lineNum="607" parent="globals/FaceView" pc="268435937" symbol="mapPoly"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="7" lineNum="608" parent="globals/FaceView" pc="268435953" symbol="mapPoly"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="7" lineNum="610" parent="globals/FaceView" pc="268435990" symbol="mapPoly"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="8" lineNum="643" parent="globals/FaceView" pc="268435993" symbol="freshHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="8" lineNum="644" parent="globals/FaceView" pc="268435995" symbol="freshHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="9" lineNum="110" parent="globals/FaceView" pc="268436003" symbol="onLayout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="10" lineNum="463" parent="globals/FaceView" pc="268436006" symbol="calculateMoonPhase"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="10" lineNum="464" parent="globals/FaceView" pc="268436009" symbol="calculateMoonPhase"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="10" lineNum="465" parent="globals/FaceView" pc="268436033" symbol="calculateMoonPhase"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="10" lineNum="466" parent="globals/FaceView" pc="268436056" symbol="calculateMoonPhase"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="11" lineNum="647" parent="globals/FaceView" pc="268436067" symbol="oldHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="11" lineNum="648" parent="globals/FaceView" pc="268436069" symbol="oldHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="154" parent="globals/FaceView" pc="268436077" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="160" parent="globals/FaceView" pc="268436080" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="161" parent="globals/FaceView" pc="268436084" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="162" parent="globals/FaceView" pc="268436096" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="169" parent="globals/FaceView" pc="268436107" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="170" parent="globals/FaceView" pc="268436116" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="171" parent="globals/FaceView" pc="268436128" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="172" parent="globals/FaceView" pc="268436145" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="173" parent="globals/FaceView" pc="268436156" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="174" parent="globals/FaceView" pc="268436192" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="175" parent="globals/FaceView" pc="268436210" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="176" parent="globals/FaceView" pc="268436249" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="177" parent="globals/FaceView" pc="268436288" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="178" parent="globals/FaceView" pc="268436327" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="179" parent="globals/FaceView" pc="268436366" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="186" parent="globals/FaceView" pc="268436400" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="187" parent="globals/FaceView" pc="268436438" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="188" parent="globals/FaceView" pc="268436449" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="189" parent="globals/FaceView" pc="268436457" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="190" parent="globals/FaceView" pc="268436469" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="191" parent="globals/FaceView" pc="268436485" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="192" parent="globals/FaceView" pc="268436502" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="198" parent="globals/FaceView" pc="268436527" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="199" parent="globals/FaceView" pc="268436565" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="201" parent="globals/FaceView" pc="268436603" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="202" parent="globals/FaceView" pc="268436614" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="203" parent="globals/FaceView" pc="268436626" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="204" parent="globals/FaceView" pc="268436642" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="207" parent="globals/FaceView" pc="268436658" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="208" parent="globals/FaceView" pc="268436675" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="210" parent="globals/FaceView" pc="268436687" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="216" parent="globals/FaceView" pc="268436709" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="217" parent="globals/FaceView" pc="268436726" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="221" parent="globals/FaceView" pc="268436744" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="223" parent="globals/FaceView" pc="268436756" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="224" parent="globals/FaceView" pc="268436767" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="225" parent="globals/FaceView" pc="268436806" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="230" parent="globals/FaceView" pc="268436827" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="231" parent="globals/FaceView" pc="268436838" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="232" parent="globals/FaceView" pc="268436877" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="239" parent="globals/FaceView" pc="268436898" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="243" parent="globals/FaceView" pc="268436943" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="246" parent="globals/FaceView" pc="268436981" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="248" parent="globals/FaceView" pc="268437019" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="254" parent="globals/FaceView" pc="268437057" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="255" parent="globals/FaceView" pc="268437073" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="256" parent="globals/FaceView" pc="268437089" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="260" parent="globals/FaceView" pc="268437105" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="261" parent="globals/FaceView" pc="268437116" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="262" parent="globals/FaceView" pc="268437123" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="264" parent="globals/FaceView" pc="268437133" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="265" parent="globals/FaceView" pc="268437140" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="267" parent="globals/FaceView" pc="268437147" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="268" parent="globals/FaceView" pc="268437161" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="269" parent="globals/FaceView" pc="268437173" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="270" parent="globals/FaceView" pc="268437187" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="271" parent="globals/FaceView" pc="268437199" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="272" parent="globals/FaceView" pc="268437208" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="273" parent="globals/FaceView" pc="268437223" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="280" parent="globals/FaceView" pc="268437238" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="282" parent="globals/FaceView" pc="268437259" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="283" parent="globals/FaceView" pc="268437297" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="284" parent="globals/FaceView" pc="268437335" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="288" parent="globals/FaceView" pc="268437373" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="289" parent="globals/FaceView" pc="268437389" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="290" parent="globals/FaceView" pc="268437405" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="292" parent="globals/FaceView" pc="268437421" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="293" parent="globals/FaceView" pc="268437432" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="294" parent="globals/FaceView" pc="268437439" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="296" parent="globals/FaceView" pc="268437449" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="297" parent="globals/FaceView" pc="268437456" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="300" parent="globals/FaceView" pc="268437463" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="301" parent="globals/FaceView" pc="268437477" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="302" parent="globals/FaceView" pc="268437489" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="303" parent="globals/FaceView" pc="268437503" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="305" parent="globals/FaceView" pc="268437515" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="306" parent="globals/FaceView" pc="268437524" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="307" parent="globals/FaceView" pc="268437539" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="314" parent="globals/FaceView" pc="268437554" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="315" parent="globals/FaceView" pc="268437567" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="320" parent="globals/FaceView" pc="268437602" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="321" parent="globals/FaceView" pc="268437617" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="323" parent="globals/FaceView" pc="268437636" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="324" parent="globals/FaceView" pc="268437659" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="325" parent="globals/FaceView" pc="268437684" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="328" parent="globals/FaceView" pc="268437709" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="329" parent="globals/FaceView" pc="268437726" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="336" parent="globals/FaceView" pc="268437751" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="337" parent="globals/FaceView" pc="268437772" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="347" parent="globals/FaceView" pc="268437793" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="348" parent="globals/FaceView" pc="268437810" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="349" parent="globals/FaceView" pc="268437854" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="350" parent="globals/FaceView" pc="268437869" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="351" parent="globals/FaceView" pc="268437913" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="352" parent="globals/FaceView" pc="268437928" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="353" parent="globals/FaceView" pc="268437972" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="12" lineNum="354" parent="globals/FaceView" pc="268437989" symbol="drawWatchFace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="362" parent="globals/FaceView" pc="268438042" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="364" parent="globals/FaceView" pc="268438045" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="365" parent="globals/FaceView" pc="268438053" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="366" parent="globals/FaceView" pc="268438063" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="367" parent="globals/FaceView" pc="268438071" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="369" parent="globals/FaceView" pc="268438080" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="372" parent="globals/FaceView" pc="268438086" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="373" parent="globals/FaceView" pc="268438108" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="374" parent="globals/FaceView" pc="268438160" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="375" parent="globals/FaceView" pc="268438176" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="13" lineNum="376" parent="globals/FaceView" pc="268438190" symbol="drawValue"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="14" lineNum="663" parent="globals/FaceView" pc="268438203" symbol="onEnterSleep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="14" lineNum="664" parent="globals/FaceView" pc="268438205" symbol="onEnterSleep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="590" parent="globals/FaceView" pc="268438215" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="591" parent="globals/FaceView" pc="268438218" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="592" parent="globals/FaceView" pc="268438231" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="593" parent="globals/FaceView" pc="268438237" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="594" parent="globals/FaceView" pc="268438244" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="595" parent="globals/FaceView" pc="268438253" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="596" parent="globals/FaceView" pc="268438262" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="597" parent="globals/FaceView" pc="268438265" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="600" parent="globals/FaceView" pc="268438268" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="601" parent="globals/FaceView" pc="268438320" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="15" lineNum="602" parent="globals/FaceView" pc="268438372" symbol="mapPoint"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="16" lineNum="633" parent="globals/FaceView" pc="268438387" symbol="updateHotState"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="16" lineNum="634" parent="globals/FaceView" pc="268438389" symbol="updateHotState"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="16" lineNum="635" parent="globals/FaceView" pc="268438399" symbol="updateHotState"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="17" lineNum="639" parent="globals/FaceView" pc="268438418" symbol="cold"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="17" lineNum="640" parent="globals/FaceView" pc="268438420" symbol="cold"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="18" lineNum="651" parent="globals/FaceView" pc="268438428" symbol="hot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="18" lineNum="652" parent="globals/FaceView" pc="268438430" symbol="hot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="380" parent="globals/FaceView" pc="268438438" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="382" parent="globals/FaceView" pc="268438441" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="383" parent="globals/FaceView" pc="268438458" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="384" parent="globals/FaceView" pc="268438519" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="385" parent="globals/FaceView" pc="268438550" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="386" parent="globals/FaceView" pc="268438567" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="388" parent="globals/FaceView" pc="268438609" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="389" parent="globals/FaceView" pc="268438617" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="19" lineNum="390" parent="globals/FaceView" pc="268438634" symbol="drawWhenHot"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="21" lineNum="658" parent="globals/FaceView" pc="268438697" symbol="onExitSleep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="21" lineNum="659" parent="globals/FaceView" pc="268438699" symbol="onExitSleep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="493" parent="globals/FaceView" pc="268438708" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="494" parent="globals/FaceView" pc="268438711" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="495" parent="globals/FaceView" pc="268438715" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="498" parent="globals/FaceView" pc="268438719" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="499" parent="globals/FaceView" pc="268438726" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="503" parent="globals/FaceView" pc="268438733" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="504" parent="globals/FaceView" pc="268438744" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="505" parent="globals/FaceView" pc="268438754" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="506" parent="globals/FaceView" pc="268438758" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="508" parent="globals/FaceView" pc="268438780" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="509" parent="globals/FaceView" pc="268438790" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="510" parent="globals/FaceView" pc="268438811" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="516" parent="globals/FaceView" pc="268438817" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="517" parent="globals/FaceView" pc="268438828" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="518" parent="globals/FaceView" pc="268438844" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="519" parent="globals/FaceView" pc="268438868" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="520" parent="globals/FaceView" pc="268438893" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="523" parent="globals/FaceView" pc="268438927" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="524" parent="globals/FaceView" pc="268438941" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="525" parent="globals/FaceView" pc="268438957" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="526" parent="globals/FaceView" pc="268438981" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="527" parent="globals/FaceView" pc="268439006" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="23" lineNum="530" parent="globals/FaceView" pc="268439040" symbol="crescent"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="24" lineNum="105" parent="globals/FaceView" pc="268439043" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="24" lineNum="106" parent="globals/FaceView" pc="268439045" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="408" parent="globals/FaceView" pc="268439058" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="412" parent="globals/FaceView" pc="268439061" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="413" parent="globals/FaceView" pc="268439065" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="414" parent="globals/FaceView" pc="268439099" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="416" parent="globals/FaceView" pc="268439118" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="419" parent="globals/FaceView" pc="268439135" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="420" parent="globals/FaceView" pc="268439166" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="422" parent="globals/FaceView" pc="268439196" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="423" parent="globals/FaceView" pc="268439226" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="424" parent="globals/FaceView" pc="268439243" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="425" parent="globals/FaceView" pc="268439249" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="426" parent="globals/FaceView" pc="268439270" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="427" parent="globals/FaceView" pc="268439291" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="428" parent="globals/FaceView" pc="268439297" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="430" parent="globals/FaceView" pc="268439327" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="431" parent="globals/FaceView" pc="268439333" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="438" parent="globals/FaceView" pc="268439369" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceView.mc" id="25" lineNum="451" parent="globals/FaceView" pc="268439380" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="26" lineNum="12" parent="globals/FaceApp" pc="268439388" symbol="onStart"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="27" lineNum="20" parent="globals/FaceApp" pc="268439391" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="27" lineNum="21" parent="globals/FaceApp" pc="268439393" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="28" lineNum="7" parent="globals/FaceApp" pc="268439423" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="28" lineNum="8" parent="globals/FaceApp" pc="268439425" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/Face/source/FaceApp.mc" id="29" lineNum="16" parent="globals/FaceApp" pc="268439438" symbol="onStop"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="25" method="true" symbol="mapPoly"/>
+        <entry field="true" id="7" symbol="REFERENCE_NEW_MOON"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="28" method="true" symbol="updateHotState"/>
+        <entry field="true" id="17" symbol="fShortGreg"/>
+        <entry field="true" id="36" symbol="ColorRed"/>
+        <entry id="13" method="true" symbol="drawWatchFace"/>
+        <entry field="true" id="8388938" symbol="month"/>
+        <entry id="27" method="true" symbol="partEllipse"/>
+        <entry id="8" method="true" symbol="calculateMoonPhase"/>
+        <entry id="22" method="true" symbol="hot"/>
+        <entry id="10" method="true" symbol="crescent"/>
+        <entry field="true" id="39" symbol="MilitaryFormatTitle"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="24" method="true" symbol="mapPoint"/>
+        <entry field="true" id="33" symbol="ColorBlue"/>
+        <entry field="true" id="30" symbol="AppName"/>
+        <entry id="8389339" symbol="second"/>
+        <entry id="8388633" module="true" symbol="ActivityMonitor"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8389338" symbol="minute"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry field="true" id="8388913" symbol="stepGoal"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry field="true" id="8389874" symbol="floorsClimbedGoal"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8391489" module="true" symbol="Weather"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="5" object="true" symbol="FaceApp"/>
+        <entry id="12" method="true" symbol="drawValue"/>
+        <entry id="14" method="true" symbol="drawWhenHot"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry field="true" id="34" symbol="ColorDarkGray"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry field="true" id="20" symbol="fUnixSeconds"/>
+        <entry field="true" id="37" symbol="ColorWhite"/>
+        <entry field="true" id="32" symbol="ColorBlack"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="11" method="true" symbol="drawSunriseOrSunset"/>
+        <entry field="true" id="23" symbol="mNow"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry field="true" id="8388720" symbol="hour"/>
+        <entry id="6" object="true" symbol="FaceView"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="29" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry field="true" id="19" symbol="fSunsetGreg"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="31" symbol="BackgroundColorTitle"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry field="true" id="16" symbol="&lt;globals/FaceView/&lt;&gt;fHotCount&gt;"/>
+        <entry field="true" id="35" symbol="ColorLightGray"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="18" symbol="fSunriseGreg"/>
+        <entry field="true" id="8388939" symbol="day"/>
+        <entry field="true" id="38" symbol="ForegroundColorTitle"/>
+        <entry field="true" id="8388940" symbol="year"/>
+        <entry id="8388642" module="true" symbol="Position"/>
+        <entry field="true" id="15" symbol="fGreg"/>
+        <entry id="26" method="true" symbol="oldHot"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry id="9" method="true" symbol="cold"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry id="21" method="true" symbol="freshHot"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435819" name="dc" stackId="1" startPc="268435586"/>
+        <entry arg="true" endPc="268435819" name="sunGreg" stackId="2" startPc="268435586"/>
+        <entry arg="true" endPc="268435819" name="col" stackId="3" startPc="268435586"/>
+        <entry endPc="268435815" name="sunMinutes" stackId="4" startPc="268435594"/>
+        <entry endPc="268435815" name="dayMinutes" stackId="5" startPc="268435594"/>
+        <entry endPc="268435815" name="show" stackId="6" startPc="268435594"/>
+        <entry endPc="268435812" name="rot" stackId="7" startPc="268435665"/>
+        <entry endPc="268435812" name="p" stackId="8" startPc="268435665"/>
+        <entry arg="true" endPc="268435929" name="fromPoint" stackId="1" startPc="268435820"/>
+        <entry arg="true" endPc="268435929" name="toPoint" stackId="2" startPc="268435820"/>
+        <entry arg="true" endPc="268435929" name="allPoints" stackId="3" startPc="268435820"/>
+        <entry arg="true" endPc="268435929" name="rx" stackId="4" startPc="268435820"/>
+        <entry arg="true" endPc="268435929" name="ry" stackId="5" startPc="268435820"/>
+        <entry endPc="268435929" name="p" stackId="6" startPc="268435823"/>
+        <entry endPc="268435926" name="i" stackId="7" startPc="268435839"/>
+        <entry endPc="268435916" name="theta" stackId="8" startPc="268435839"/>
+        <entry endPc="268435916" name="x" stackId="9" startPc="268435839"/>
+        <entry endPc="268435916" name="y" stackId="10" startPc="268435839"/>
+        <entry arg="true" endPc="268435992" name="dc" stackId="1" startPc="268435930"/>
+        <entry arg="true" endPc="268435992" name="poly" stackId="2" startPc="268435930"/>
+        <entry arg="true" endPc="268435992" name="rotation" stackId="3" startPc="268435930"/>
+        <entry endPc="268435992" name="result" stackId="4" startPc="268435933"/>
+        <entry endPc="268435989" name="i" stackId="5" startPc="268435953"/>
+        <entry arg="true" endPc="268436066" name="now" stackId="1" startPc="268436006"/>
+        <entry endPc="268436066" name="aPastNew" stackId="2" startPc="268436009"/>
+        <entry endPc="268436066" name="phase" stackId="3" startPc="268436009"/>
+        <entry arg="true" endPc="268438041" name="dc" stackId="1" startPc="268436077"/>
+        <entry endPc="268436396" name="i" stackId="2" startPc="268436156"/>
+        <entry endPc="268436383" name="theta" stackId="3" startPc="268436192"/>
+        <entry endPc="268436383" name="x1" stackId="4" startPc="268436192"/>
+        <entry endPc="268436383" name="y1" stackId="5" startPc="268436192"/>
+        <entry endPc="268436383" name="x2" stackId="6" startPc="268436192"/>
+        <entry endPc="268436383" name="y2" stackId="7" startPc="268436192"/>
+        <entry endPc="268438040" name="tick" stackId="8" startPc="268436080"/>
+        <entry endPc="268436526" name="i" stackId="9" startPc="268436449"/>
+        <entry endPc="268436513" name="rot" stackId="10" startPc="268436457"/>
+        <entry endPc="268436513" name="_tick" stackId="11" startPc="268436457"/>
+        <entry endPc="268438040" name="bigTickLeftSource" stackId="12" startPc="268436080"/>
+        <entry endPc="268438040" name="bigTickRightSource" stackId="13" startPc="268436080"/>
+        <entry endPc="268436708" name="i" stackId="14" startPc="268436614"/>
+        <entry endPc="268436698" name="rot" stackId="15" startPc="268436614"/>
+        <entry endPc="268436698" name="bigTickLeft" stackId="16" startPc="268436614"/>
+        <entry endPc="268436698" name="bigTickRight" stackId="17" startPc="268436614"/>
+        <entry endPc="268438040" name="battery" stackId="18" startPc="268436080"/>
+        <entry endPc="268438040" name="info" stackId="19" startPc="268436080"/>
+        <entry endPc="268436823" name="stepsPercent" stackId="20" startPc="268436767"/>
+        <entry endPc="268436894" name="floorsPercent" stackId="21" startPc="268436838"/>
+        <entry endPc="268438040" name="hourRot" stackId="22" startPc="268436080"/>
+        <entry endPc="268438040" name="hourHandLeft" stackId="23" startPc="268436080"/>
+        <entry endPc="268438040" name="hourHandRight" stackId="24" startPc="268436080"/>
+        <entry endPc="268438040" name="hourInlay" stackId="25" startPc="268436080"/>
+        <entry endPc="268438040" name="leftCol" stackId="26" startPc="268436080"/>
+        <entry endPc="268438040" name="rightCol" stackId="27" startPc="268436080"/>
+        <entry endPc="268438040" name="minRot" stackId="28" startPc="268436080"/>
+        <entry endPc="268438040" name="minHandLeft" stackId="29" startPc="268436080"/>
+        <entry endPc="268438040" name="minHandRight" stackId="30" startPc="268436080"/>
+        <entry endPc="268438040" name="minHandInlay" stackId="31" startPc="268436080"/>
+        <entry endPc="268438040" name="gapRot" stackId="32" startPc="268436080"/>
+        <entry endPc="268438040" name="p" stackId="33" startPc="268436080"/>
+        <entry endPc="268438040" name="dayOfWeekString" stackId="34" startPc="268436080"/>
+        <entry endPc="268438040" name="dayOfMonthString" stackId="35" startPc="268436080"/>
+        <entry endPc="268438040" name="displayDate" stackId="36" startPc="268436080"/>
+        <entry arg="true" endPc="268438202" name="dc" stackId="1" startPc="268438042"/>
+        <entry arg="true" endPc="268438202" name="percent" stackId="2" startPc="268438042"/>
+        <entry arg="true" endPc="268438202" name="rot" stackId="3" startPc="268438042"/>
+        <entry endPc="268438201" name="col" stackId="4" startPc="268438045"/>
+        <entry endPc="268438201" name="start" stackId="5" startPc="268438045"/>
+        <entry endPc="268438201" name="poly" stackId="6" startPc="268438045"/>
+        <entry arg="true" endPc="268438386" name="dc" stackId="1" startPc="268438215"/>
+        <entry arg="true" endPc="268438386" name="point" stackId="2" startPc="268438215"/>
+        <entry arg="true" endPc="268438386" name="rotation" stackId="3" startPc="268438215"/>
+        <entry endPc="268438386" name="theta" stackId="4" startPc="268438218"/>
+        <entry endPc="268438386" name="x" stackId="5" startPc="268438218"/>
+        <entry endPc="268438386" name="y" stackId="6" startPc="268438218"/>
+        <entry endPc="268438386" name="width" stackId="7" startPc="268438218"/>
+        <entry endPc="268438386" name="height" stackId="8" startPc="268438218"/>
+        <entry endPc="268438386" name="xOffset" stackId="9" startPc="268438218"/>
+        <entry endPc="268438386" name="yOffset" stackId="10" startPc="268438218"/>
+        <entry endPc="268438386" name="x1" stackId="11" startPc="268438218"/>
+        <entry endPc="268438386" name="y1" stackId="12" startPc="268438218"/>
+        <entry arg="true" endPc="268438696" name="dc" stackId="1" startPc="268438438"/>
+        <entry endPc="268438695" name="battery" stackId="2" startPc="268438441"/>
+        <entry endPc="268438695" name="text" stackId="3" startPc="268438441"/>
+        <entry arg="true" endPc="268439042" name="p" stackId="1" startPc="268438708"/>
+        <entry arg="true" endPc="268439042" name="r" stackId="2" startPc="268438708"/>
+        <entry arg="true" endPc="268439042" name="phase" stackId="3" startPc="268438708"/>
+        <entry endPc="268439042" name="numPoints" stackId="4" startPc="268438711"/>
+        <entry endPc="268439042" name="result" stackId="5" startPc="268438711"/>
+        <entry endPc="268439042" name="r1" stackId="6" startPc="268438711"/>
+        <entry endPc="268439042" name="r2" stackId="7" startPc="268438711"/>
+        <entry endPc="268439042" name="theta" stackId="8" startPc="268438711"/>
+        <entry endPc="268439042" name="omega" stackId="9" startPc="268438711"/>
+        <entry endPc="268438926" name="i" stackId="10" startPc="268438828"/>
+        <entry endPc="268438916" name="x" stackId="11" startPc="268438828"/>
+        <entry endPc="268438916" name="y" stackId="12" startPc="268438828"/>
+        <entry endPc="268439039" name="i" stackId="13" startPc="268438941"/>
+        <entry endPc="268439029" name="x" stackId="14" startPc="268438941"/>
+        <entry endPc="268439029" name="y" stackId="15" startPc="268438941"/>
+        <entry arg="true" endPc="268439387" name="dc" stackId="1" startPc="268439058"/>
+        <entry endPc="268439365" name="position" stackId="2" startPc="268439226"/>
+        <entry endPc="268439362" name="sunriseMoment" stackId="3" startPc="268439249"/>
+        <entry endPc="268439362" name="sunsetMoment" stackId="4" startPc="268439249"/>
+    </localVars>
+    <deviceInfo deviceVersion="3ec88d10900803ee2943328b35e298d1bb9907df" partNumber="006-B3990-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="MilitaryFormatTitle"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BackgroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorRed"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorDarkGray"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorWhite"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ForegroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorLightGray"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlue"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlack"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="49" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/FaceView" offset="116" parentId="globals" symbolId="FaceView" type="class"/>
+        <dataEntry label="globals/Rez" offset="412" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/FaceApp" offset="456" parentId="globals" symbolId="FaceApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="527" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="562" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435480" name="getApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435553" name="&lt;init&gt;" parent="FaceView" startPc="268435481">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435573" name="&lt;init&gt;" parent="Rez" startPc="268435554">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435585" name="&lt;init&gt;" parent="FaceApp" startPc="268435574">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435819" name="drawSunriseOrSunset" parent="FaceView" startPc="268435586">
+            <param id="dc"/>
+            <param id="sunGreg"/>
+            <param id="col"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435929" name="partEllipse" parent="FaceView" startPc="268435820">
+            <param id="fromPoint"/>
+            <param id="toPoint"/>
+            <param id="allPoints"/>
+            <param id="rx"/>
+            <param id="ry"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435992" name="mapPoly" parent="FaceView" startPc="268435930">
+            <param id="dc"/>
+            <param id="poly"/>
+            <param id="rotation"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436002" name="freshHot" parent="FaceView" startPc="268435993">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436005" name="onLayout" parent="FaceView" startPc="268436003">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436066" name="calculateMoonPhase" parent="FaceView" startPc="268436006">
+            <param id="now"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436076" name="oldHot" parent="FaceView" startPc="268436067">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438041" name="drawWatchFace" parent="FaceView" startPc="268436077">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438202" name="drawValue" parent="FaceView" startPc="268438042">
+            <param id="dc"/>
+            <param id="percent"/>
+            <param id="rot"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438214" name="onEnterSleep" parent="FaceView" startPc="268438203">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438386" name="mapPoint" parent="FaceView" startPc="268438215">
+            <param id="dc"/>
+            <param id="point"/>
+            <param id="rotation"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438417" name="updateHotState" parent="FaceView" startPc="268438387">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438427" name="cold" parent="FaceView" startPc="268438418">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438437" name="hot" parent="FaceView" startPc="268438428">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438696" name="drawWhenHot" parent="FaceView" startPc="268438438">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="FaceView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438707" name="onExitSleep" parent="FaceView" startPc="268438697">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="FaceView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439042" name="crescent" parent="FaceView" startPc="268438708">
+            <param id="p"/>
+            <param id="r"/>
+            <param id="phase"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439057" name="initialize" parent="FaceView" startPc="268439043">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439387" name="onUpdate" parent="FaceView" startPc="268439058">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439390" name="onStart" parent="FaceApp" startPc="268439388">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439422" name="getInitialView" parent="FaceApp" startPc="268439391">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439437" name="initialize" parent="FaceApp" startPc="268439423">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439440" name="onStop" parent="FaceApp" startPc="268439438">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

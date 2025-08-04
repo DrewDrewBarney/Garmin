@@ -1,0 +1,579 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 2; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 3; ]
+import Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 4; ]
+import Toybox.System;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 5; ]
+import Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 6; ]
+import Toybox.Attention;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 8; ]
+module Game {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 8; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 19 7 ]
+        %tmp.1 = newd 3;
+        %tmp.3 = getv ? :RPS_ROCK;
+        %tmp.4 = "ROCK";
+        %tmp.5 = dup %tmp.1;
+        %tmp.6 = aputv %tmp.5 %tmp.3 %tmp.4;
+        %tmp.8 = getv ? :RPS_PAPER;
+        %tmp.9 = "PAPER";
+        %tmp.10 = dup %tmp.6;
+        %tmp.11 = aputv %tmp.10 %tmp.8 %tmp.9;
+        %tmp.13 = getv ? :RPS_SCISSORS;
+        %tmp.14 = "SCISSORS";
+        %tmp.15 = dup %tmp.11;
+        %tmp.16 = aputv %tmp.15 %tmp.13 %tmp.14;
+        putv self :MOVE_STRINGS %tmp.16;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 20 7 ]
+        %tmp.17 = newd 3;
+        %tmp.19 = getv ? :RPS_WIN;
+        %tmp.20 = "WIN";
+        %tmp.21 = dup %tmp.17;
+        %tmp.22 = aputv %tmp.21 %tmp.19 %tmp.20;
+        %tmp.24 = getv ? :RPS_LOSE;
+        %tmp.25 = "LOSE";
+        %tmp.26 = dup %tmp.22;
+        %tmp.27 = aputv %tmp.26 %tmp.24 %tmp.25;
+        %tmp.29 = getv ? :RPS_DRAW;
+        %tmp.30 = "DRAW";
+        %tmp.31 = dup %tmp.27;
+        %tmp.32 = aputv %tmp.31 %tmp.29 %tmp.30;
+        putv self :OUTCOME_STRINGS %tmp.32;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 21 7 ]
+        %tmp.33 = newd 3;
+        %tmp.35 = getv ? :RPS_ROCK;
+        %tmp.37 = getv ? :RPS_PAPER;
+        %tmp.38 = dup %tmp.33;
+        %tmp.39 = aputv %tmp.38 %tmp.35 %tmp.37;
+        %tmp.41 = getv ? :RPS_PAPER;
+        %tmp.43 = getv ? :RPS_SCISSORS;
+        %tmp.44 = dup %tmp.39;
+        %tmp.45 = aputv %tmp.44 %tmp.41 %tmp.43;
+        %tmp.47 = getv ? :RPS_SCISSORS;
+        %tmp.49 = getv ? :RPS_ROCK;
+        %tmp.50 = dup %tmp.45;
+        %tmp.51 = aputv %tmp.50 %tmp.47 %tmp.49;
+        putv self :COUNTER_MOVE %tmp.51;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 24 7 ]
+        %tmp.52 = newd 3;
+        %tmp.54 = getv ? :RPS_ROCK;
+        %tmp.56 = getv ? :RPS_DRAW;
+        %tmp.57 = dup %tmp.52;
+        %tmp.58 = aputv %tmp.57 %tmp.54 %tmp.56;
+        %tmp.60 = getv ? :RPS_PAPER;
+        %tmp.62 = getv ? :RPS_WIN;
+        %tmp.63 = dup %tmp.58;
+        %tmp.64 = aputv %tmp.63 %tmp.60 %tmp.62;
+        %tmp.66 = getv ? :RPS_SCISSORS;
+        %tmp.68 = getv ? :RPS_LOSE;
+        %tmp.69 = dup %tmp.64;
+        %tmp.70 = aputv %tmp.69 %tmp.66 %tmp.68;
+        putv self :ROCK %tmp.70;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 25 7 ]
+        %tmp.71 = newd 3;
+        %tmp.73 = getv ? :RPS_ROCK;
+        %tmp.75 = getv ? :RPS_LOSE;
+        %tmp.76 = dup %tmp.71;
+        %tmp.77 = aputv %tmp.76 %tmp.73 %tmp.75;
+        %tmp.79 = getv ? :RPS_PAPER;
+        %tmp.81 = getv ? :RPS_DRAW;
+        %tmp.82 = dup %tmp.77;
+        %tmp.83 = aputv %tmp.82 %tmp.79 %tmp.81;
+        %tmp.85 = getv ? :RPS_SCISSORS;
+        %tmp.87 = getv ? :RPS_WIN;
+        %tmp.88 = dup %tmp.83;
+        %tmp.89 = aputv %tmp.88 %tmp.85 %tmp.87;
+        putv self :PAPER %tmp.89;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 26 7 ]
+        %tmp.90 = newd 3;
+        %tmp.92 = getv ? :RPS_ROCK;
+        %tmp.94 = getv ? :RPS_WIN;
+        %tmp.95 = dup %tmp.90;
+        %tmp.96 = aputv %tmp.95 %tmp.92 %tmp.94;
+        %tmp.98 = getv ? :RPS_PAPER;
+        %tmp.100 = getv ? :RPS_LOSE;
+        %tmp.101 = dup %tmp.96;
+        %tmp.102 = aputv %tmp.101 %tmp.98 %tmp.100;
+        %tmp.104 = getv ? :RPS_SCISSORS;
+        %tmp.106 = getv ? :RPS_DRAW;
+        %tmp.107 = dup %tmp.102;
+        %tmp.108 = aputv %tmp.107 %tmp.104 %tmp.106;
+        putv self :SCISSORS %tmp.108;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 27 7 ]
+        %tmp.109 = newd 3;
+        %tmp.111 = getv ? :RPS_ROCK;
+        %tmp.113 = getv ? :ROCK;
+        %tmp.114 = dup %tmp.109;
+        %tmp.115 = aputv %tmp.114 %tmp.111 %tmp.113;
+        %tmp.117 = getv ? :RPS_PAPER;
+        %tmp.119 = getv ? :PAPER;
+        %tmp.120 = dup %tmp.115;
+        %tmp.121 = aputv %tmp.120 %tmp.117 %tmp.119;
+        %tmp.123 = getv ? :RPS_SCISSORS;
+        %tmp.125 = getv ? :SCISSORS;
+        %tmp.126 = dup %tmp.121;
+        %tmp.127 = aputv %tmp.126 %tmp.123 %tmp.125;
+        putv self :WIN_LOSE_MATRIX %tmp.127;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 33 7 ]
+        %tmp.128 = newd 3;
+        %tmp.130 = getv ? :RPS_ROCK;
+        %tmp.131 = getm $.Toybox.WatchUi;
+        %tmp.132 = getv function %tmp.131 :loadResource;
+        %tmp.134 = getv ? :Rez;
+        %tmp.135 = getv %tmp.134 :Drawables;
+        %tmp.136 = getv %tmp.135 :Rock;
+        %tmp.137 = invoke %tmp.131 %tmp.132(%tmp.136);
+        %tmp.138 = dup %tmp.128;
+        %tmp.139 = aputv %tmp.138 %tmp.130 %tmp.137;
+        %tmp.141 = getv ? :RPS_PAPER;
+        %tmp.142 = getm $.Toybox.WatchUi;
+        %tmp.143 = getv function %tmp.142 :loadResource;
+        %tmp.145 = getv ? :Rez;
+        %tmp.146 = getv %tmp.145 :Drawables;
+        %tmp.147 = getv %tmp.146 :Paper;
+        %tmp.148 = invoke %tmp.142 %tmp.143(%tmp.147);
+        %tmp.149 = dup %tmp.139;
+        %tmp.150 = aputv %tmp.149 %tmp.141 %tmp.148;
+        %tmp.152 = getv ? :RPS_SCISSORS;
+        %tmp.153 = getm $.Toybox.WatchUi;
+        %tmp.154 = getv function %tmp.153 :loadResource;
+        %tmp.156 = getv ? :Rez;
+        %tmp.157 = getv %tmp.156 :Drawables;
+        %tmp.158 = getv %tmp.157 :Scissors;
+        %tmp.159 = invoke %tmp.153 %tmp.154(%tmp.158);
+        %tmp.160 = dup %tmp.150;
+        %tmp.161 = aputv %tmp.160 %tmp.152 %tmp.159;
+        putv self :MOVE_IMAGES %tmp.161;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 39 5 ]
+        %tmp.165 = getv ? :Ring;
+        %tmp.166 = 8;
+        %tmp.162 = newc %tmp.165 (%tmp.166);
+        putv self :fRing %tmp.162;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 40 5 ]
+        %tmp.170 = getv ? :Sequences;
+        %tmp.167 = newc %tmp.170 ();
+        putv self :fSeq %tmp.167;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 42 5 ]
+        %tmp.172 = getv ? :RPS_ROCK;
+        putv self :fUserMove %tmp.172;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 43 5 ]
+        %tmp.174 = getv ? :RPS_ROCK;
+        putv self :fPredictedUserMove %tmp.174;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 44 5 ]
+        %tmp.176 = getv ? :RPS_ROCK;
+        putv self :fMachineCounterMove %tmp.176;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 46 5 ]
+        %tmp.178 = getv ? :MOVES_MAX;
+        putv self :fMovesLeft %tmp.178;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 11; @position = 7; ]
+    const RPS_ROCK = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 12; @position = 7; ]
+    const RPS_PAPER = 1;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 13; @position = 7; ]
+    const RPS_SCISSORS = 2;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 15; @position = 7; ]
+    const RPS_WIN = 10;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 16; @position = 7; ]
+    const RPS_LOSE = 11;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 17; @position = 7; ]
+    const RPS_DRAW = 12;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 19; @position = 7; ]
+    const MOVE_STRINGS;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 20; @position = 7; ]
+    const OUTCOME_STRINGS;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 21; @position = 7; ]
+    const COUNTER_MOVE;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 24; @position = 7; ]
+    const ROCK;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 25; @position = 7; ]
+    const PAPER;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 26; @position = 7; ]
+    const SCISSORS;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 27; @position = 7; ]
+    const WIN_LOSE_MATRIX;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 33; @position = 7; ]
+    const MOVE_IMAGES;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 37; @position = 7; ]
+    const MOVES_MAX = 15;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 39; @position = 5; ]
+    var fRing;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 40; @position = 5; ]
+    var fSeq;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 42; @position = 5; ]
+    var fUserMove as Number;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 43; @position = 5; ]
+    var fPredictedUserMove as Number;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 44; @position = 5; ]
+    var fMachineCounterMove as Number;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 46; @position = 5; ]
+    var fMovesLeft;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 47; @position = 5; ]
+    var fUserScore = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 48; @position = 5; ]
+    var fMachineScore = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 50; @position = 5; ]
+    var fRoundsWon = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 51; @position = 5; ]
+    var fRoundsLost = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 54; ]
+    function initializeGame() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_54_26_57_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 55 2 ]
+        %tmp.1 = 0;
+        putv self :fRoundsWon %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 56 2 ]
+        %tmp.2 = 0;
+        putv self :fRoundsLost %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_54_26_57_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 59; ]
+    function initializeRound() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_59_27_63_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 60 2 ]
+        %tmp.2 = getv ? :MOVES_MAX;
+        putv self :fMovesLeft %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 61 2 ]
+        %tmp.3 = 0;
+        putv self :fUserScore %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 62 2 ]
+        %tmp.4 = 0;
+        putv self :fMachineScore %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_59_27_63_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 66; ]
+    function addUserMove(move as Number) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_66_37_86_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 67 2 ]
+        %tmp.2 = lgetv %move;
+        putv self :fUserMove %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 68 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_66_37_86_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_66_37_86_1_stop" ]
+        %lastFewUserMoves.1 = local;
+        %tmp.4 = getv ? :fRing;
+        %tmp.5 = getv function %tmp.4 :getItems;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %lastFewUserMoves.1 %tmp.6;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 69 2 ]
+        %tmp.8 = getv ? :fSeq;
+        %tmp.9 = getv function %tmp.8 :predict;
+        %tmp.11 = lgetv %lastFewUserMoves.1;
+        %tmp.12 = invoke %tmp.8 %tmp.9(%tmp.11);
+        putv self :fPredictedUserMove %tmp.12;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 70 2 ]
+        %tmp.14 = getv ? :COUNTER_MOVE;
+        %tmp.16 = getv ? :fPredictedUserMove;
+        %tmp.17 = agetv %tmp.14 %tmp.16;
+        putv self :fMachineCounterMove %tmp.17;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 72 2 ]
+        %tmp.19 = getv ? :fSeq;
+        %tmp.20 = getv function %tmp.19 :add;
+        %tmp.22 = getv ? :fRing;
+        %tmp.23 = getv function %tmp.22 :getItems;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        %tmp.26 = getv ? :fUserMove;
+        invoke %tmp.19 %tmp.20(%tmp.24, %tmp.26);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 73 2 ]
+        %tmp.28 = getv ? :fRing;
+        %tmp.29 = getv function %tmp.28 :add;
+        %tmp.31 = getv ? :fUserMove;
+        invoke %tmp.28 %tmp.29(%tmp.31);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 75 2 ]
+        %tmp.32 = self;
+        %tmp.33 = getv function %tmp.32 :keepScore;
+        invoke %tmp.32 %tmp.33();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 76 2 ]
+        %tmp.34 = self;
+        %tmp.35 = getv function %tmp.34 :sendRoundStartedMessage;
+        invoke %tmp.34 %tmp.35();
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_66_37_86_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 92; ]
+    function sendRoundStartedMessage() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_92_35_94_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 93 2 ]
+        %tmp.2 = getv ? :DisplayMachine;
+        %tmp.3 = getv function %tmp.2 :startNewMoveSequence;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_92_35_94_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 96; ]
+    function sendRoundFinishedMessage() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_96_36_98_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 97 2 ]
+        %tmp.2 = getv ? :DisplayMachine;
+        %tmp.3 = getv function %tmp.2 :startRoundFinishedSequence;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_96_36_98_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 106; ]
+    function getUserMove() as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_106_33_108_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 107 2 ]
+        %tmp.2 = getv ? :fUserMove;
+        ret %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_106_33_108_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 111; ]
+    function getMachineCounterMove() as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_111_43_113_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 112 2 ]
+        %tmp.2 = getv ? :fMachineCounterMove;
+        ret %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_111_43_113_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 116; ]
+    function getMoveString(move as Number) as String {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_116_49_118_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 117 2 ]
+        %tmp.2 = getv ? :MOVE_STRINGS;
+        %tmp.4 = lgetv %move;
+        %tmp.5 = agetv %tmp.2 %tmp.4;
+        ret %tmp.5;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_116_49_118_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 120; ]
+    function getMoveImage(move as Number) as BitmapReference {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_120_57_122_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 121 2 ]
+        %tmp.2 = getv ? :MOVE_IMAGES;
+        %tmp.4 = lgetv %move;
+        %tmp.5 = agetv %tmp.2 %tmp.4;
+        ret %tmp.5;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_120_57_122_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 125; ]
+    function getOutcomeTune() as Array or Attention.Tone {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_125_53_155_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 126 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_2_154_2_if_stmt:
+        %tmp.2 = getm $.Toybox.Attention;
+        %tmp.4 = const :ToneProfile;
+        %tmp.5 = canhazplz %tmp.2 %tmp.4;
+        bf %tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_2_154_2_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_2_154_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_33_152_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 127 3 ]
+        %tmp.6 = self;
+        %tmp.7 = getv function %tmp.6 :getOutcome;
+        %tmp.8 = invoke %tmp.6 %tmp.7();
+        push %tmp.8;
+        switch %tmp.8 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_127_3_151_3_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_127_3_151_3_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 128 4 ]
+        %tmp.9 = dup %tmp.8;
+        %tmp.11 = getv ? :RPS_WIN;
+        %tmp.12 = getv function %tmp.9 :equals;
+        %tmp.13 = invoke %tmp.9 %tmp.12 (%tmp.11);
+        bt %tmp.13 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_128_4_133_6_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 135 4 ]
+        %tmp.14 = dup %tmp.8;
+        %tmp.16 = getv ? :RPS_LOSE;
+        %tmp.17 = getv function %tmp.14 :equals;
+        %tmp.18 = invoke %tmp.14 %tmp.17 (%tmp.16);
+        bt %tmp.18 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_135_4_140_6_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 142 4 ]
+        %tmp.19 = dup %tmp.8;
+        %tmp.21 = getv ? :RPS_DRAW;
+        %tmp.22 = getv function %tmp.19 :equals;
+        %tmp.23 = invoke %tmp.19 %tmp.22 (%tmp.21);
+        bt %tmp.23 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_142_4_147_6_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 149 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_127_3_151_3_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_127_3_151_3_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_128_4_133_6_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 129 5 ]
+        %tmp.24 = newa 2;
+        %tmp.27 = getm $.Toybox.Attention;
+        %tmp.28 = getv function ? %tmp.27 :ToneProfile;
+        %tmp.29 = 1000;
+        %tmp.30 = 50;
+        %tmp.25 = newc %tmp.28 (%tmp.29, %tmp.30);
+        %tmp.31 = dup %tmp.24;
+        %tmp.32 = aputv %tmp.31 0 %tmp.25;
+        %tmp.35 = getm $.Toybox.Attention;
+        %tmp.36 = getv function ? %tmp.35 :ToneProfile;
+        %tmp.37 = 1500;
+        %tmp.38 = 50;
+        %tmp.33 = newc %tmp.36 (%tmp.37, %tmp.38);
+        %tmp.39 = dup %tmp.32;
+        %tmp.40 = aputv %tmp.39 1 %tmp.33;
+        ret %tmp.40;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_135_4_140_6_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 136 5 ]
+        %tmp.41 = newa 1;
+        %tmp.44 = getm $.Toybox.Attention;
+        %tmp.45 = getv function ? %tmp.44 :ToneProfile;
+        %tmp.46 = 500;
+        %tmp.47 = 50;
+        %tmp.42 = newc %tmp.45 (%tmp.46, %tmp.47);
+        %tmp.48 = dup %tmp.41;
+        %tmp.49 = aputv %tmp.48 0 %tmp.42;
+        ret %tmp.49;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_142_4_147_6_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 143 5 ]
+        %tmp.50 = newa 1;
+        %tmp.53 = getm $.Toybox.Attention;
+        %tmp.54 = getv function ? %tmp.53 :ToneProfile;
+        %tmp.55 = 800;
+        %tmp.56 = 50;
+        %tmp.51 = newc %tmp.54 (%tmp.55, %tmp.56);
+        %tmp.57 = dup %tmp.50;
+        %tmp.58 = aputv %tmp.57 0 %tmp.51;
+        ret %tmp.58;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_149_4_150_30_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_127_3_151_3_defaultCodeBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 150 5 ]
+        %tmp.59 = getm $.Toybox.Attention;
+        %tmp.60 = getv %tmp.59 :TONE_KEY;
+        ret %tmp.60;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_127_3_151_3_switchStmtEnd:
+        pop;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_33_152_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_2_154_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_2_154_2_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_152_9_154_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 153 3 ]
+        %tmp.61 = getm $.Toybox.Attention;
+        %tmp.62 = getv %tmp.61 :TONE_KEY;
+        ret %tmp.62;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_152_9_154_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_126_2_154_2_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_125_53_155_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 158; ]
+    function getUserScore() as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_158_34_160_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 159 2 ]
+        %tmp.2 = getv ? :fUserScore;
+        ret %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_158_34_160_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 162; ]
+    function getMachineScore() as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_162_37_164_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 163 2 ]
+        %tmp.2 = getv ? :fMachineScore;
+        ret %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_162_37_164_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 166; ]
+    function getMovesLeft() as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_166_34_168_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 167 2 ]
+        %tmp.2 = getv ? :fMovesLeft;
+        ret %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_166_34_168_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 170; ]
+    function getOutcome() as String {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_170_32_172_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 171 2 ]
+        %tmp.2 = getv ? :WIN_LOSE_MATRIX;
+        %tmp.4 = getv ? :fMachineCounterMove;
+        %tmp.5 = agetv %tmp.2 %tmp.4;
+        %tmp.7 = getv ? :fUserMove;
+        %tmp.8 = agetv %tmp.5 %tmp.7;
+        ret %tmp.8;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_170_32_172_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 174; ]
+    function getOutcomeString() as String {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_174_38_176_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 175 2 ]
+        %tmp.2 = getv ? :OUTCOME_STRINGS;
+        %tmp.3 = self;
+        %tmp.4 = getv function %tmp.3 :getOutcome;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        %tmp.6 = agetv %tmp.2 %tmp.5;
+        ret %tmp.6;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_174_38_176_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 178; ]
+    function keepScore() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_178_21_194_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 179 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_178_21_194_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_178_21_194_1_stop" ]
+        %outcome.1 = local;
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :getOutcome;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %outcome.1 %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 180 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_180_2_193_2_if_stmt:
+        %tmp.5 = getv ? :fMovesLeft;
+        %tmp.6 = 0;
+        %tmp.7 = gt %tmp.5 %tmp.6;
+        bf %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_180_2_193_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_180_2_193_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_180_21_193_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 181 3 ]
+        %tmp.9 = lgetv %outcome.1;
+        push %tmp.9;
+        switch %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 182 4 ]
+        %tmp.10 = dup %tmp.9;
+        %tmp.12 = getv ? :RPS_WIN;
+        %tmp.13 = getv function %tmp.10 :equals;
+        %tmp.14 = invoke %tmp.10 %tmp.13 (%tmp.12);
+        bt %tmp.14 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_182_4_185_10_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 186 4 ]
+        %tmp.15 = dup %tmp.9;
+        %tmp.17 = getv ? :RPS_LOSE;
+        %tmp.18 = getv function %tmp.15 :equals;
+        %tmp.19 = invoke %tmp.15 %tmp.18 (%tmp.17);
+        bt %tmp.19 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_186_4_189_10_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 190 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_182_4_185_10_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 183 5 ]
+        %tmp.22 = getv ? :fUserScore;
+        %tmp.23 = add %tmp.22 1;
+        putv self :fUserScore dup %tmp.23;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 184 5 ]
+        %tmp.26 = getv ? :fMovesLeft;
+        %tmp.27 = sub %tmp.26 1;
+        putv self :fMovesLeft dup %tmp.27;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 185 5 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_186_4_189_10_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 187 5 ]
+        %tmp.30 = getv ? :fMachineScore;
+        %tmp.31 = add %tmp.30 1;
+        putv self :fMachineScore dup %tmp.31;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 188 5 ]
+        %tmp.34 = getv ? :fMovesLeft;
+        %tmp.35 = sub %tmp.34 1;
+        putv self :fMovesLeft dup %tmp.35;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 189 5 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_190_4_191_10_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_defaultCodeBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 191 5 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_181_3_192_3_switchStmtEnd:
+        pop;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_180_21_193_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_180_2_193_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_180_2_193_2_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_178_21_194_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 198; ]
+    function roundFinished() as Boolean {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_198_36_200_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc" 199 2 ]
+        %tmp.2 = getv ? :fMovesLeft;
+        %tmp.3 = 0;
+        %tmp.4 = eq %tmp.2 %tmp.3;
+        ret %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Game_mc_198_36_200_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Game.mc"; @line = 2; ]
+<init> {
+}

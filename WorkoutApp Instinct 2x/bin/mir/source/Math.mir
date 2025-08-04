@@ -1,0 +1,74 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc"; @line = 1; ]
+import Toybox.Math;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc"; @line = 2; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc"; @line = 5; ]
+module Math {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc"; @line = 5; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc"; @line = 7; ]
+    function rand(low as Number or Float, high as Number or Float) as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_7_73_12_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc" 8 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_begin:
+        %tmp.2 = lgetv %low;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_true:
+        %tmp.5 = lgetv %low;
+        %tmp.6 = as %tmp.5 { (!Null) };
+        %tmp.7 = getv function %tmp.6 :toNumber;
+        %tmp.8 = invoke %tmp.6 %tmp.7();
+        push %tmp.8;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_false:
+        %tmp.9 = 0;
+        push %tmp.9;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_end:
+        %tmp.10 = phi [%tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_begin] [%tmp.8 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_true] [%tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_false] [%tmp.10 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_8_8_8_39_end];
+        lputv %low %tmp.10;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc" 9 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_begin:
+        %tmp.12 = lgetv %high;
+        %tmp.13 = null;
+        %tmp.14 = ne %tmp.12 %tmp.13;
+        bf %tmp.14 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_true:
+        %tmp.15 = lgetv %high;
+        %tmp.16 = as %tmp.15 { (!Null) };
+        %tmp.17 = getv function %tmp.16 :toNumber;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        push %tmp.18;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_false:
+        %tmp.19 = 1;
+        push %tmp.19;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_end:
+        %tmp.20 = phi [%tmp.14 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_begin] [%tmp.18 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_true] [%tmp.19 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_false] [%tmp.20 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_9_9_9_42_end];
+        lputv %high %tmp.20;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc" 10 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_7_73_12_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_7_73_12_1_stop" ]
+        %range.1 = local;
+        %tmp.22 = lgetv %high;
+        %tmp.24 = lgetv %low;
+        %tmp.25 = sub %tmp.22 %tmp.24;
+        %tmp.26 = 1;
+        %tmp.27 = add %tmp.25 %tmp.26;
+        lputv %range.1 %tmp.27;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc" 11 2 ]
+        %tmp.29 = lgetv %low;
+        %tmp.30 = getm $.Toybox.Math;
+        %tmp.31 = getv function %tmp.30 :rand;
+        %tmp.32 = invoke %tmp.30 %tmp.31();
+        %tmp.34 = lgetv %range.1;
+        %tmp.35 = mod %tmp.32 %tmp.34;
+        %tmp.36 = add %tmp.29 %tmp.35;
+        ret %tmp.36;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_Instinct_2x_source_Math_mc_7_73_12_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp Instinct 2x/source/Math.mc"; @line = 1; ]
+<init> {
+}

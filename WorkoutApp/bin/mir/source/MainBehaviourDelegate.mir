@@ -1,0 +1,65 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 1; ]
+import Toybox.System;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 3; ]
+class MainBehaviourDelegate extends BlankBehaviourDelegate{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 5; ]
+    function onSelect() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_5_20_7_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc" 6 2 ]
+        %tmp.2 = getv ? :TheController;
+        %tmp.3 = getv function %tmp.2 :onSelect;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        ret %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_5_20_7_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 9; ]
+    function onBack() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_9_18_11_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc" 10 2 ]
+        %tmp.2 = getv ? :TheController;
+        %tmp.3 = getv function %tmp.2 :onBack;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        ret %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_9_18_11_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 13; ]
+    function onPreviousPage() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_13_26_16_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc" 14 2 ]
+        %tmp.1 = getm $.Toybox.System;
+        %tmp.2 = getv function %tmp.1 :println;
+        %tmp.3 = "up";
+        invoke %tmp.1 %tmp.2(%tmp.3);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc" 15 2 ]
+        %tmp.5 = getv ? :TheController;
+        %tmp.6 = getv function %tmp.5 :onUp;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        ret %tmp.7;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_13_26_16_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 18; ]
+    function onNextPage() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_18_22_21_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc" 19 2 ]
+        %tmp.1 = getm $.Toybox.System;
+        %tmp.2 = getv function %tmp.1 :println;
+        %tmp.3 = "down";
+        invoke %tmp.1 %tmp.2(%tmp.3);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc" 20 2 ]
+        %tmp.5 = getv ? :TheController;
+        %tmp.6 = getv function %tmp.5 :onDown;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        ret %tmp.7;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_MainBehaviourDelegate_mc_18_22_21_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/MainBehaviourDelegate.mc"; @line = 1; ]
+<init> {
+}

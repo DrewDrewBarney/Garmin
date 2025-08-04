@@ -1,0 +1,7 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+	<bitmap id="RPS" filename="RPS.png" /> 
+	<bitmap id="Rock" filename="rock.png" /> 
+	<bitmap id="Paper" filename="paper.png" />
+	<bitmap id="Scissors" filename="scissors.png" />
+</drawables>

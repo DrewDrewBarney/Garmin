@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Global.mc" id="6" lineNum="21" parent="globals" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Global.mc" id="6" lineNum="30" parent="globals" pc="268435530" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Global.mc" id="6" lineNum="41" parent="globals" pc="268435612" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Global.mc" id="6" lineNum="56" parent="globals" pc="268435709" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Global.mc" id="6" lineNum="66" parent="globals" pc="268435784" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Global.mc" id="6" lineNum="75" parent="globals" pc="268435854" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Global.mc" id="6" lineNum="87" parent="globals" pc="268435946" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/bin/gen/006-B4532-00/source/Rez.mcgen" id="11" lineNum="7" parent="globals/Rez" pc="268435996" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="12" lineNum="102" parent="globals/CPRViewDelegate" pc="268436016" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="13" lineNum="12" parent="globals/AlertCentre" pc="268436028" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="13" lineNum="18" parent="globals/AlertCentre" pc="268436095" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="13" lineNum="19" parent="globals/AlertCentre" pc="268436120" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="14" lineNum="4" parent="globals/OpeningView" pc="268436146" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="15" lineNum="28" parent="globals/QuickMenuDelegate" pc="268436158" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="16" lineNum="56" parent="globals/OpeningViewDelegate" pc="268436170" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="17" lineNum="4" parent="globals/CPRView" pc="268436182" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRApp.mc" id="18" lineNum="4" parent="globals/CPRApp" pc="268436194" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="19" lineNum="47" parent="globals/CPRstateMachine" pc="268436206" symbol="&lt;globals/CPRstateMachine/&lt;&gt;requestState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="19" lineNum="48" parent="globals/CPRstateMachine" pc="268436208" symbol="&lt;globals/CPRstateMachine/&lt;&gt;requestState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="20" lineNum="229" parent="globals/CPRstateMachine" pc="268436218" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="20" lineNum="230" parent="globals/CPRstateMachine" pc="268436220" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="20" lineNum="231" parent="globals/CPRstateMachine" pc="268436227" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="21" lineNum="250" parent="globals/CPRstateMachine" pc="268436239" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stopSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="21" lineNum="251" parent="globals/CPRstateMachine" pc="268436241" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stopSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="21" lineNum="252" parent="globals/CPRstateMachine" pc="268436264" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stopSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="21" lineNum="253" parent="globals/CPRstateMachine" pc="268436276" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stopSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="21" lineNum="254" parent="globals/CPRstateMachine" pc="268436288" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stopSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="90" parent="globals/CPRstateMachine" pc="268436300" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="92" parent="globals/CPRstateMachine" pc="268436303" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="93" parent="globals/CPRstateMachine" pc="268436314" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="96" parent="globals/CPRstateMachine" pc="268436326" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="97" parent="globals/CPRstateMachine" pc="268436334" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="98" parent="globals/CPRstateMachine" pc="268436348" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="99" parent="globals/CPRstateMachine" pc="268436362" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="100" parent="globals/CPRstateMachine" pc="268436370" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="104" parent="globals/CPRstateMachine" pc="268436377" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="106" parent="globals/CPRstateMachine" pc="268436389" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="108" parent="globals/CPRstateMachine" pc="268436394" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="125" parent="globals/CPRstateMachine" pc="268436409" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="201" parent="globals/CPRstateMachine" pc="268436425" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="210" parent="globals/CPRstateMachine" pc="268436441" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="214" parent="globals/CPRstateMachine" pc="268436457" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="110" parent="globals/CPRstateMachine" pc="268436460" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="130" parent="globals/CPRstateMachine" pc="268436463" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="131" parent="globals/CPRstateMachine" pc="268436485" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="132" parent="globals/CPRstateMachine" pc="268436489" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="134" parent="globals/CPRstateMachine" pc="268436501" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="137" parent="globals/CPRstateMachine" pc="268436516" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="141" parent="globals/CPRstateMachine" pc="268436519" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="142" parent="globals/CPRstateMachine" pc="268436523" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="143" parent="globals/CPRstateMachine" pc="268436534" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="144" parent="globals/CPRstateMachine" pc="268436541" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="145" parent="globals/CPRstateMachine" pc="268436553" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="146" parent="globals/CPRstateMachine" pc="268436560" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="147" parent="globals/CPRstateMachine" pc="268436572" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="149" parent="globals/CPRstateMachine" pc="268436579" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="151" parent="globals/CPRstateMachine" pc="268436584" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="157" parent="globals/CPRstateMachine" pc="268436602" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="160" parent="globals/CPRstateMachine" pc="268436610" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="166" parent="globals/CPRstateMachine" pc="268436627" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="168" parent="globals/CPRstateMachine" pc="268436653" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="174" parent="globals/CPRstateMachine" pc="268436661" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="177" parent="globals/CPRstateMachine" pc="268436687" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="178" parent="globals/CPRstateMachine" pc="268436700" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="179" parent="globals/CPRstateMachine" pc="268436714" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="181" parent="globals/CPRstateMachine" pc="268436741" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="183" parent="globals/CPRstateMachine" pc="268436765" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="189" parent="globals/CPRstateMachine" pc="268436791" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="192" parent="globals/CPRstateMachine" pc="268436814" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="193" parent="globals/CPRstateMachine" pc="268436829" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="195" parent="globals/CPRstateMachine" pc="268436841" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="199" parent="globals/CPRstateMachine" pc="268436855" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="203" parent="globals/CPRstateMachine" pc="268436858" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="204" parent="globals/CPRstateMachine" pc="268436873" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="205" parent="globals/CPRstateMachine" pc="268436885" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="206" parent="globals/CPRstateMachine" pc="268436900" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="208" parent="globals/CPRstateMachine" pc="268436914" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="211" parent="globals/CPRstateMachine" pc="268436917" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="212" parent="globals/CPRstateMachine" pc="268436936" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="215" parent="globals/CPRstateMachine" pc="268436939" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="216" parent="globals/CPRstateMachine" pc="268436958" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="22" lineNum="219" parent="globals/CPRstateMachine" pc="268436962" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="23" lineNum="43" parent="globals/CPRstateMachine" pc="268436978" symbol="cycle"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="23" lineNum="44" parent="globals/CPRstateMachine" pc="268436980" symbol="cycle"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="24" lineNum="224" parent="globals/CPRstateMachine" pc="268436989" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stateDuration&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="24" lineNum="225" parent="globals/CPRstateMachine" pc="268436991" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stateDuration&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="51" parent="globals/CPRstateMachine" pc="268437009" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="52" parent="globals/CPRstateMachine" pc="268437011" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="53" parent="globals/CPRstateMachine" pc="268437020" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="54" parent="globals/CPRstateMachine" pc="268437028" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="56" parent="globals/CPRstateMachine" pc="268437046" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="59" parent="globals/CPRstateMachine" pc="268437051" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="64" parent="globals/CPRstateMachine" pc="268437066" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="68" parent="globals/CPRstateMachine" pc="268437082" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="73" parent="globals/CPRstateMachine" pc="268437098" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="78" parent="globals/CPRstateMachine" pc="268437114" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="82" parent="globals/CPRstateMachine" pc="268437130" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="61" parent="globals/CPRstateMachine" pc="268437133" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="65" parent="globals/CPRstateMachine" pc="268437136" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="66" parent="globals/CPRstateMachine" pc="268437143" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="69" parent="globals/CPRstateMachine" pc="268437146" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="70" parent="globals/CPRstateMachine" pc="268437169" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="71" parent="globals/CPRstateMachine" pc="268437180" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="74" parent="globals/CPRstateMachine" pc="268437183" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="75" parent="globals/CPRstateMachine" pc="268437194" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="76" parent="globals/CPRstateMachine" pc="268437217" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="79" parent="globals/CPRstateMachine" pc="268437220" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="80" parent="globals/CPRstateMachine" pc="268437227" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="83" parent="globals/CPRstateMachine" pc="268437230" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="25" lineNum="84" parent="globals/CPRstateMachine" pc="268437249" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="26" lineNum="235" parent="globals/CPRstateMachine" pc="268437254" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="26" lineNum="236" parent="globals/CPRstateMachine" pc="268437256" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="26" lineNum="237" parent="globals/CPRstateMachine" pc="268437271" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="26" lineNum="238" parent="globals/CPRstateMachine" pc="268437296" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="26" lineNum="245" parent="globals/CPRstateMachine" pc="268437345" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startSession&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="27" lineNum="38" parent="globals/CPRstateMachine" pc="268437364" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="27" lineNum="39" parent="globals/CPRstateMachine" pc="268437367" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" id="27" lineNum="40" parent="globals/CPRstateMachine" pc="268437391" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="28" lineNum="113" parent="globals/CPRViewDelegate" pc="268437427" symbol="onBack"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="28" lineNum="114" parent="globals/CPRViewDelegate" pc="268437429" symbol="onBack"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="28" lineNum="115" parent="globals/CPRViewDelegate" pc="268437436" symbol="onBack"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="127" parent="globals/CPRViewDelegate" pc="268437438" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="128" parent="globals/CPRViewDelegate" pc="268437440" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="130" parent="globals/CPRViewDelegate" pc="268437442" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="136" parent="globals/CPRViewDelegate" pc="268437461" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="131" parent="globals/CPRViewDelegate" pc="268437464" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="132" parent="globals/CPRViewDelegate" pc="268437483" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="133" parent="globals/CPRViewDelegate" pc="268437494" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="134" parent="globals/CPRViewDelegate" pc="268437513" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="137" parent="globals/CPRViewDelegate" pc="268437516" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="138" parent="globals/CPRViewDelegate" pc="268437531" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="29" lineNum="140" parent="globals/CPRViewDelegate" pc="268437535" symbol="select"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="30" lineNum="119" parent="globals/CPRViewDelegate" pc="268437537" symbol="showMenu"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="30" lineNum="120" parent="globals/CPRViewDelegate" pc="268437540" symbol="showMenu"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="30" lineNum="121" parent="globals/CPRViewDelegate" pc="268437582" symbol="showMenu"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="30" lineNum="122" parent="globals/CPRViewDelegate" pc="268437602" symbol="showMenu"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="30" lineNum="123" parent="globals/CPRViewDelegate" pc="268437622" symbol="showMenu"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="30" lineNum="124" parent="globals/CPRViewDelegate" pc="268437630" symbol="showMenu"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="31" lineNum="104" parent="globals/CPRViewDelegate" pc="268437642" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="31" lineNum="105" parent="globals/CPRViewDelegate" pc="268437644" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="32" lineNum="108" parent="globals/CPRViewDelegate" pc="268437661" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="32" lineNum="109" parent="globals/CPRViewDelegate" pc="268437663" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="32" lineNum="110" parent="globals/CPRViewDelegate" pc="268437670" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="33" lineNum="23" parent="globals/AlertCentre" pc="268437672" symbol="eventMessage"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="33" lineNum="24" parent="globals/AlertCentre" pc="268437682" symbol="eventMessage"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="34" lineNum="78" parent="globals/AlertCentre" pc="268437733" symbol="startMetronome"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="34" lineNum="79" parent="globals/AlertCentre" pc="268437743" symbol="startMetronome"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="35" lineNum="27" parent="globals/AlertCentre" pc="268437756" symbol="tonicMessage"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="35" lineNum="29" parent="globals/AlertCentre" pc="268437766" symbol="tonicMessage"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="35" lineNum="30" parent="globals/AlertCentre" pc="268437788" symbol="tonicMessage"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="36" lineNum="87" parent="globals/AlertCentre" pc="268437842" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="36" lineNum="88" parent="globals/AlertCentre" pc="268437852" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="37" lineNum="83" parent="globals/AlertCentre" pc="268437865" symbol="stopMetronome"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="37" lineNum="84" parent="globals/AlertCentre" pc="268437875" symbol="stopMetronome"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="39" lineNum="14" parent="globals/OpeningView" pc="268437888" symbol="onLayout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="39" lineNum="16" parent="globals/OpeningView" pc="268437890" symbol="onLayout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="40" lineNum="9" parent="globals/OpeningView" pc="268437929" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="40" lineNum="10" parent="globals/OpeningView" pc="268437931" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="28" parent="globals/OpeningView" pc="268437944" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="30" parent="globals/OpeningView" pc="268437947" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="32" parent="globals/OpeningView" pc="268437963" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="33" parent="globals/OpeningView" pc="268437975" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="36" parent="globals/OpeningView" pc="268437983" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="38" parent="globals/OpeningView" pc="268438048" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="39" parent="globals/OpeningView" pc="268438055" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="40" parent="globals/OpeningView" pc="268438068" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="41" parent="globals/OpeningView" pc="268438116" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="42" lineNum="42" parent="globals/OpeningView" pc="268438133" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="43" lineNum="36" parent="globals/QuickMenuDelegate" pc="268438176" symbol="onMenuItem"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="43" lineNum="37" parent="globals/QuickMenuDelegate" pc="268438178" symbol="onMenuItem"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="44" lineNum="31" parent="globals/QuickMenuDelegate" pc="268438195" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="44" lineNum="32" parent="globals/QuickMenuDelegate" pc="268438197" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="44" lineNum="33" parent="globals/QuickMenuDelegate" pc="268438209" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="45" lineNum="62" parent="globals/OpeningViewDelegate" pc="268438219" symbol="onBack"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="45" lineNum="63" parent="globals/OpeningViewDelegate" pc="268438221" symbol="onBack"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="46" lineNum="58" parent="globals/OpeningViewDelegate" pc="268438223" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="46" lineNum="59" parent="globals/OpeningViewDelegate" pc="268438225" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="47" lineNum="66" parent="globals/OpeningViewDelegate" pc="268438242" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="47" lineNum="67" parent="globals/OpeningViewDelegate" pc="268438245" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="47" lineNum="68" parent="globals/OpeningViewDelegate" pc="268438269" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="47" lineNum="69" parent="globals/OpeningViewDelegate" pc="268438293" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" id="47" lineNum="70" parent="globals/OpeningViewDelegate" pc="268438312" symbol="onSelect"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="48" lineNum="29" parent="globals/CPRView" pc="268438314" symbol="onShow"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="48" lineNum="30" parent="globals/CPRView" pc="268438316" symbol="onShow"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="48" lineNum="31" parent="globals/CPRView" pc="268438325" symbol="onShow"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="48" lineNum="32" parent="globals/CPRView" pc="268438354" symbol="onShow"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="49" lineNum="20" parent="globals/CPRView" pc="268438370" symbol="onLayout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="49" lineNum="22" parent="globals/CPRView" pc="268438372" symbol="onLayout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="49" lineNum="23" parent="globals/CPRView" pc="268438410" symbol="onLayout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="50" lineNum="15" parent="globals/CPRView" pc="268438449" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="50" lineNum="16" parent="globals/CPRView" pc="268438451" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="38" parent="globals/CPRView" pc="268438464" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="40" parent="globals/CPRView" pc="268438467" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="45" parent="globals/CPRView" pc="268438483" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="47" parent="globals/CPRView" pc="268438496" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="48" parent="globals/CPRView" pc="268438507" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="49" parent="globals/CPRView" pc="268438520" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="50" parent="globals/CPRView" pc="268438560" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="53" parent="globals/CPRView" pc="268438600" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="54" parent="globals/CPRView" pc="268438611" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="55" parent="globals/CPRView" pc="268438617" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="56" parent="globals/CPRView" pc="268438631" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="57" parent="globals/CPRView" pc="268438647" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="58" parent="globals/CPRView" pc="268438664" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="59" parent="globals/CPRView" pc="268438689" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="60" parent="globals/CPRView" pc="268438700" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="61" parent="globals/CPRView" pc="268438707" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="62" parent="globals/CPRView" pc="268438720" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="63" parent="globals/CPRView" pc="268438736" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="64" parent="globals/CPRView" pc="268438750" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="67" parent="globals/CPRView" pc="268438782" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="68" parent="globals/CPRView" pc="268438795" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="70" parent="globals/CPRView" pc="268438811" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="71" parent="globals/CPRView" pc="268438822" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="73" parent="globals/CPRView" pc="268438834" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="75" parent="globals/CPRView" pc="268438849" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="76" parent="globals/CPRView" pc="268438859" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="77" parent="globals/CPRView" pc="268438865" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="78" parent="globals/CPRView" pc="268438879" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="86" parent="globals/CPRView" pc="268438921" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="87" parent="globals/CPRView" pc="268438937" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" id="52" lineNum="88" parent="globals/CPRView" pc="268438942" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="53" lineNum="17" parent="globals/QuickMenu" pc="268438958" symbol="add"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="53" lineNum="18" parent="globals/QuickMenu" pc="268438960" symbol="add"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="54" lineNum="21" parent="globals/QuickMenu" pc="268438979" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="54" lineNum="22" parent="globals/QuickMenu" pc="268438981" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="55" lineNum="11" parent="globals/QuickMenu" pc="268439006" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="55" lineNum="12" parent="globals/QuickMenu" pc="268439008" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="55" lineNum="13" parent="globals/QuickMenu" pc="268439037" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Menus.mc" id="55" lineNum="14" parent="globals/QuickMenu" pc="268439053" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRApp.mc" id="56" lineNum="11" parent="globals/CPRApp" pc="268439085" symbol="onStart"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRApp.mc" id="57" lineNum="19" parent="globals/CPRApp" pc="268439088" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRApp.mc" id="57" lineNum="20" parent="globals/CPRApp" pc="268439090" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRApp.mc" id="58" lineNum="6" parent="globals/CPRApp" pc="268439145" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRApp.mc" id="58" lineNum="7" parent="globals/CPRApp" pc="268439147" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRApp.mc" id="59" lineNum="15" parent="globals/CPRApp" pc="268439160" symbol="onStop"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="60" lineNum="131" parent="globals/AlertCentre/Metronome" pc="268439163" symbol="stop"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="60" lineNum="132" parent="globals/AlertCentre/Metronome" pc="268439165" symbol="stop"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="60" lineNum="133" parent="globals/AlertCentre/Metronome" pc="268439177" symbol="stop"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="61" lineNum="108" parent="globals/AlertCentre/Metronome" pc="268439196" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="61" lineNum="110" parent="globals/AlertCentre/Metronome" pc="268439198" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="61" lineNum="111" parent="globals/AlertCentre/Metronome" pc="268439231" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="62" lineNum="100" parent="globals/AlertCentre/Metronome" pc="268439250" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="62" lineNum="101" parent="globals/AlertCentre/Metronome" pc="268439252" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="114" parent="globals/AlertCentre/Metronome" pc="268439282" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="115" parent="globals/AlertCentre/Metronome" pc="268439284" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="116" parent="globals/AlertCentre/Metronome" pc="268439314" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="119" parent="globals/AlertCentre/Metronome" pc="268439332" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="120" parent="globals/AlertCentre/Metronome" pc="268439347" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="123" parent="globals/AlertCentre/Metronome" pc="268439396" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="124" parent="globals/AlertCentre/Metronome" pc="268439430" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="63" lineNum="127" parent="globals/AlertCentre/Metronome" pc="268439447" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="410" parent="globals/AlertCentre/Alert" pc="268439460" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="412" parent="globals/AlertCentre/Alert" pc="268439463" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="414" parent="globals/AlertCentre/Alert" pc="268439501" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="415" parent="globals/AlertCentre/Alert" pc="268439522" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="417" parent="globals/AlertCentre/Alert" pc="268439570" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="419" parent="globals/AlertCentre/Alert" pc="268439581" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="420" parent="globals/AlertCentre/Alert" pc="268439598" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="422" parent="globals/AlertCentre/Alert" pc="268439622" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="423" parent="globals/AlertCentre/Alert" pc="268439635" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="425" parent="globals/AlertCentre/Alert" pc="268439659" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="426" parent="globals/AlertCentre/Alert" pc="268439676" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="428" parent="globals/AlertCentre/Alert" pc="268439697" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="429" parent="globals/AlertCentre/Alert" pc="268439714" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="431" parent="globals/AlertCentre/Alert" pc="268439745" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="432" parent="globals/AlertCentre/Alert" pc="268439753" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="433" parent="globals/AlertCentre/Alert" pc="268439771" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="64" lineNum="434" parent="globals/AlertCentre/Alert" pc="268439790" symbol="show"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="65" lineNum="356" parent="globals/AlertCentre/Alert" pc="268439842" symbol="onDuty"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="65" lineNum="357" parent="globals/AlertCentre/Alert" pc="268439844" symbol="onDuty"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="384" parent="globals/AlertCentre/Alert" pc="268439867" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="385" parent="globals/AlertCentre/Alert" pc="268439870" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="387" parent="globals/AlertCentre/Alert" pc="268439879" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="388" parent="globals/AlertCentre/Alert" pc="268439887" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="389" parent="globals/AlertCentre/Alert" pc="268439895" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="390" parent="globals/AlertCentre/Alert" pc="268439904" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="391" parent="globals/AlertCentre/Alert" pc="268439933" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="394" parent="globals/AlertCentre/Alert" pc="268439943" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="395" parent="globals/AlertCentre/Alert" pc="268439961" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="398" parent="globals/AlertCentre/Alert" pc="268439968" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="399" parent="globals/AlertCentre/Alert" pc="268439987" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="401" parent="globals/AlertCentre/Alert" pc="268440024" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="66" lineNum="404" parent="globals/AlertCentre/Alert" pc="268440033" symbol="pulsate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="67" lineNum="360" parent="globals/AlertCentre/Alert" pc="268440040" symbol="inPeriod"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="67" lineNum="361" parent="globals/AlertCentre/Alert" pc="268440042" symbol="inPeriod"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="289" parent="globals/AlertCentre/Alert" pc="268440065" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="290" parent="globals/AlertCentre/Alert" pc="268440067" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="292" parent="globals/AlertCentre/Alert" pc="268440084" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="296" parent="globals/AlertCentre/Alert" pc="268440092" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="297" parent="globals/AlertCentre/Alert" pc="268440100" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="298" parent="globals/AlertCentre/Alert" pc="268440115" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="303" parent="globals/AlertCentre/Alert" pc="268440139" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="304" parent="globals/AlertCentre/Alert" pc="268440148" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="305" parent="globals/AlertCentre/Alert" pc="268440163" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="310" parent="globals/AlertCentre/Alert" pc="268440187" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="311" parent="globals/AlertCentre/Alert" pc="268440195" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="312" parent="globals/AlertCentre/Alert" pc="268440210" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="68" lineNum="318" parent="globals/AlertCentre/Alert" pc="268440268" symbol="start"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="364" parent="globals/AlertCentre/Alert" pc="268440280" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="365" parent="globals/AlertCentre/Alert" pc="268440282" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="366" parent="globals/AlertCentre/Alert" pc="268440291" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="367" parent="globals/AlertCentre/Alert" pc="268440296" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="368" parent="globals/AlertCentre/Alert" pc="268440306" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="369" parent="globals/AlertCentre/Alert" pc="268440315" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="372" parent="globals/AlertCentre/Alert" pc="268440320" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="69" lineNum="375" parent="globals/AlertCentre/Alert" pc="268440325" symbol="finished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="328" parent="globals/AlertCentre/Alert" pc="268440328" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="330" parent="globals/AlertCentre/Alert" pc="268440331" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="331" parent="globals/AlertCentre/Alert" pc="268440340" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="332" parent="globals/AlertCentre/Alert" pc="268440349" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="333" parent="globals/AlertCentre/Alert" pc="268440355" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="334" parent="globals/AlertCentre/Alert" pc="268440363" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="339" parent="globals/AlertCentre/Alert" pc="268440393" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="340" parent="globals/AlertCentre/Alert" pc="268440402" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="341" parent="globals/AlertCentre/Alert" pc="268440412" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="342" parent="globals/AlertCentre/Alert" pc="268440427" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="345" parent="globals/AlertCentre/Alert" pc="268440444" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="349" parent="globals/AlertCentre/Alert" pc="268440455" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="70" lineNum="352" parent="globals/AlertCentre/Alert" pc="268440462" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="261" parent="globals/AlertCentre/Alert" pc="268440517" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="264" parent="globals/AlertCentre/Alert" pc="268440519" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="265" parent="globals/AlertCentre/Alert" pc="268440528" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="266" parent="globals/AlertCentre/Alert" pc="268440537" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="267" parent="globals/AlertCentre/Alert" pc="268440546" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="268" parent="globals/AlertCentre/Alert" pc="268440555" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="271" parent="globals/AlertCentre/Alert" pc="268440564" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="271" parent="globals/AlertCentre/Alert" pc="268440576" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="272" parent="globals/AlertCentre/Alert" pc="268440594" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="272" parent="globals/AlertCentre/Alert" pc="268440606" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="273" parent="globals/AlertCentre/Alert" pc="268440624" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="273" parent="globals/AlertCentre/Alert" pc="268440635" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="274" parent="globals/AlertCentre/Alert" pc="268440653" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="274" parent="globals/AlertCentre/Alert" pc="268440664" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="275" parent="globals/AlertCentre/Alert" pc="268440682" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="275" parent="globals/AlertCentre/Alert" pc="268440693" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="276" parent="globals/AlertCentre/Alert" pc="268440711" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="276" parent="globals/AlertCentre/Alert" pc="268440724" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="277" parent="globals/AlertCentre/Alert" pc="268440742" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="277" parent="globals/AlertCentre/Alert" pc="268440755" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="278" parent="globals/AlertCentre/Alert" pc="268440773" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="278" parent="globals/AlertCentre/Alert" pc="268440784" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="279" parent="globals/AlertCentre/Alert" pc="268440802" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="279" parent="globals/AlertCentre/Alert" pc="268440813" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="280" parent="globals/AlertCentre/Alert" pc="268440831" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="280" parent="globals/AlertCentre/Alert" pc="268440842" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="281" parent="globals/AlertCentre/Alert" pc="268440860" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="281" parent="globals/AlertCentre/Alert" pc="268440871" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="282" parent="globals/AlertCentre/Alert" pc="268440889" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="71" lineNum="282" parent="globals/AlertCentre/Alert" pc="268440900" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="72" lineNum="160" parent="globals/AlertCentre/Alerts" pc="268440919" symbol="add"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="72" lineNum="161" parent="globals/AlertCentre/Alerts" pc="268440921" symbol="add"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="72" lineNum="162" parent="globals/AlertCentre/Alerts" pc="268440935" symbol="add"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="73" lineNum="191" parent="globals/AlertCentre/Alerts" pc="268440952" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="73" lineNum="192" parent="globals/AlertCentre/Alerts" pc="268440955" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="73" lineNum="193" parent="globals/AlertCentre/Alerts" pc="268440963" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="73" lineNum="194" parent="globals/AlertCentre/Alerts" pc="268440983" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="73" lineNum="195" parent="globals/AlertCentre/Alerts" pc="268440993" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="73" lineNum="196" parent="globals/AlertCentre/Alerts" pc="268441003" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="73" lineNum="198" parent="globals/AlertCentre/Alerts" pc="268441022" symbol="tick"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="74" lineNum="180" parent="globals/AlertCentre/Alerts" pc="268441054" symbol="remove"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="74" lineNum="181" parent="globals/AlertCentre/Alerts" pc="268441057" symbol="remove"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="74" lineNum="182" parent="globals/AlertCentre/Alerts" pc="268441077" symbol="remove"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="74" lineNum="183" parent="globals/AlertCentre/Alerts" pc="268441087" symbol="remove"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="74" lineNum="184" parent="globals/AlertCentre/Alerts" pc="268441099" symbol="remove"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="74" lineNum="185" parent="globals/AlertCentre/Alerts" pc="268441115" symbol="remove"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="75" lineNum="170" parent="globals/AlertCentre/Alerts" pc="268441130" symbol="exists"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="75" lineNum="171" parent="globals/AlertCentre/Alerts" pc="268441133" symbol="exists"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="75" lineNum="172" parent="globals/AlertCentre/Alerts" pc="268441153" symbol="exists"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="75" lineNum="173" parent="globals/AlertCentre/Alerts" pc="268441163" symbol="exists"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="75" lineNum="174" parent="globals/AlertCentre/Alerts" pc="268441175" symbol="exists"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="75" lineNum="177" parent="globals/AlertCentre/Alerts" pc="268441190" symbol="exists"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="76" lineNum="156" parent="globals/AlertCentre/Alerts" pc="268441192" symbol="startTime"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="76" lineNum="157" parent="globals/AlertCentre/Alerts" pc="268441194" symbol="startTime"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="77" lineNum="209" parent="globals/AlertCentre/Alerts" pc="268441212" symbol="toString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="77" lineNum="210" parent="globals/AlertCentre/Alerts" pc="268441215" symbol="toString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="77" lineNum="211" parent="globals/AlertCentre/Alerts" pc="268441222" symbol="toString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="77" lineNum="212" parent="globals/AlertCentre/Alerts" pc="268441242" symbol="toString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="77" lineNum="213" parent="globals/AlertCentre/Alerts" pc="268441252" symbol="toString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="77" lineNum="215" parent="globals/AlertCentre/Alerts" pc="268441285" symbol="toString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="78" lineNum="151" parent="globals/AlertCentre/Alerts" pc="268441288" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="78" lineNum="152" parent="globals/AlertCentre/Alerts" pc="268441290" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="78" lineNum="153" parent="globals/AlertCentre/Alerts" pc="268441299" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="79" lineNum="165" parent="globals/AlertCentre/Alerts" pc="268441307" symbol="addFirst"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="79" lineNum="166" parent="globals/AlertCentre/Alerts" pc="268441309" symbol="addFirst"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="79" lineNum="167" parent="globals/AlertCentre/Alerts" pc="268441323" symbol="addFirst"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="80" lineNum="205" parent="globals/AlertCentre/Alerts" pc="268441353" symbol="castingShadow"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" id="80" lineNum="206" parent="globals/AlertCentre/Alerts" pc="268441355" symbol="castingShadow"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry field="true" id="40" symbol="ALERT_IDS"/>
+        <entry id="100" symbol="backCol"/>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="15" object="true" symbol="QuickMenuDelegate"/>
+        <entry field="true" id="75" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mImageHandle&gt;"/>
+        <entry id="42" object="true" symbol="Alerts"/>
+        <entry id="16" module="true" symbol="Utilities"/>
+        <entry id="90" method="true" symbol="pulsate"/>
+        <entry field="true" id="68" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mBackCol&gt;"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="96" symbol="&lt;globals/AlertCentre/Alerts/&lt;&gt;mInShadow&gt;"/>
+        <entry field="true" id="46" symbol="mmMetronome"/>
+        <entry field="true" id="8388731" method="true" symbol="startTime"/>
+        <entry id="8388638" module="true" symbol="ActivityRecording"/>
+        <entry field="true" id="20" symbol="cadenceLowAttributes"/>
+        <entry id="13" object="true" symbol="OpeningViewDelegate"/>
+        <entry field="true" id="8388890" symbol="sport"/>
+        <entry field="true" id="84" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mShadowType&gt;"/>
+        <entry id="111" symbol="duty"/>
+        <entry field="true" id="88" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mVibrationStrength&gt;"/>
+        <entry field="true" id="86" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mStartTime&gt;"/>
+        <entry id="107" symbol="metronome"/>
+        <entry field="true" id="45" symbol="mmAlerts"/>
+        <entry field="true" id="81" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mPulseAmplitude&gt;"/>
+        <entry id="8388791" method="true" symbol="remove"/>
+        <entry id="8391787" symbol="resume"/>
+        <entry id="7" module="true" symbol="AlertCentre"/>
+        <entry id="91" method="true" symbol="addFirst"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="33" method="true" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;"/>
+        <entry id="38" method="true" symbol="select"/>
+        <entry id="92" method="true" symbol="castingShadow"/>
+        <entry field="true" id="80" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mPeriod&gt;"/>
+        <entry id="99" symbol="foreCol"/>
+        <entry field="true" id="64" symbol="AppName"/>
+        <entry id="101" symbol="pulsePeriod"/>
+        <entry field="true" id="65" symbol="&lt;globals/AlertCentre/Metronome/&lt;&gt;mMetronomeTimer&gt;"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry field="true" id="50" symbol="&lt;globals/OpeningView/&lt;&gt;mPhone&gt;"/>
+        <entry id="106" symbol="image"/>
+        <entry id="112" symbol="padding"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="8388942" method="true" symbol="add"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry field="true" id="29" symbol="&lt;globals/CPRstateMachine/&lt;&gt;mState&gt;"/>
+        <entry field="true" id="83" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mPulsePhase&gt;"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="11" object="true" symbol="CPRstateMachine"/>
+        <entry id="67" method="true" symbol="inPeriod"/>
+        <entry id="3" module="true" symbol="globals/Rez"/>
+        <entry field="true" id="72" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mFont&gt;"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="104" symbol="vibrationStrength"/>
+        <entry field="true" id="76" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mInShadow&gt;"/>
+        <entry field="true" id="28" symbol="&lt;globals/CPRstateMachine/&lt;&gt;mSession&gt;"/>
+        <entry id="35" method="true" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stateDuration&gt;"/>
+        <entry id="8" object="true" symbol="CPRApp"/>
+        <entry id="89" method="true" symbol="onDuty"/>
+        <entry id="34" method="true" symbol="&lt;globals/CPRstateMachine/&lt;&gt;startSession&gt;"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="8388783" method="true" symbol="toString"/>
+        <entry id="93" method="true" symbol="exists"/>
+        <entry id="102" symbol="pulseAmplitude"/>
+        <entry field="true" id="79" symbol="mParent"/>
+        <entry field="true" id="22" symbol="compressAttributes"/>
+        <entry field="true" id="78" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mPadding&gt;"/>
+        <entry field="true" id="56" symbol="&lt;globals/QuickMenu/&lt;&gt;mDel&gt;"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="58" method="true" symbol="show"/>
+        <entry id="44" method="true" symbol="eventMessage"/>
+        <entry field="true" id="97" symbol="mStartOfAlertsTime"/>
+        <entry field="true" id="30" symbol="&lt;globals/CPRstateMachine/&lt;&gt;mStateStartTime&gt;"/>
+        <entry id="48" method="true" symbol="stopMetronome"/>
+        <entry id="47" method="true" symbol="startMetronome"/>
+        <entry id="36" method="true" symbol="&lt;globals/CPRstateMachine/&lt;&gt;stopSession&gt;"/>
+        <entry id="8388987" method="true" symbol="vibrate"/>
+        <entry field="true" id="52" symbol="&lt;globals/CPRView/&lt;&gt;mAlternate&gt;"/>
+        <entry id="2" module="true" symbol="globals/AlertCentre"/>
+        <entry id="110" symbol="abandon"/>
+        <entry id="39" method="true" symbol="showMenu"/>
+        <entry id="37" method="true" symbol="tick"/>
+        <entry field="true" id="31" symbol="&lt;globals/CPRstateMachine/&lt;&gt;mTickCount&gt;"/>
+        <entry id="103" symbol="tone"/>
+        <entry field="true" id="69" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mBacklight&gt;"/>
+        <entry id="10" object="true" symbol="CPRViewDelegate"/>
+        <entry field="true" id="51" symbol="&lt;globals/QuickMenuDelegate/&lt;&gt;mCallback&gt;"/>
+        <entry id="4" module="true" symbol="globals/Rez/Drawables"/>
+        <entry field="true" id="25" symbol="&lt;globals/CPRstateMachine/&lt;&gt;mCycleIndex&gt;"/>
+        <entry id="32" method="true" symbol="&lt;globals/CPRstateMachine/&lt;&gt;requestState&gt;"/>
+        <entry field="true" id="74" symbol="mID"/>
+        <entry id="8388699" method="true" symbol="stop"/>
+        <entry field="true" id="55" symbol="&lt;globals/CPRView/&lt;&gt;mTick&gt;"/>
+        <entry field="true" id="59" symbol="Cross"/>
+        <entry id="8388985" method="true" symbol="playTone"/>
+        <entry id="85" symbol="none"/>
+        <entry field="true" id="21" symbol="cadenceRightAttributes"/>
+        <entry field="true" id="70" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mCount&gt;"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="108" symbol="tooHigh"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="43" object="true" symbol="Metronome"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="14" object="true" symbol="QuickMenu"/>
+        <entry field="true" id="95" symbol="mCurrentAlert"/>
+        <entry id="98" symbol="shadow"/>
+        <entry field="true" id="27" symbol="&lt;globals/CPRstateMachine/&lt;&gt;mRequestNewState&gt;"/>
+        <entry field="true" id="26" symbol="&lt;globals/CPRstateMachine/&lt;&gt;mDebugCounter&gt;"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="17" symbol="awaitingSessionRecordingAttributes"/>
+        <entry field="true" id="63" symbol="Tick"/>
+        <entry id="8391812" symbol="message"/>
+        <entry field="true" id="60" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="109" symbol="tooLow"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry field="true" id="87" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mTone&gt;"/>
+        <entry field="true" id="77" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mMessage&gt;"/>
+        <entry field="true" id="62" symbol="Phone"/>
+        <entry field="true" id="57" symbol="&lt;globals/QuickMenu/&lt;&gt;mMenu&gt;"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="53" symbol="&lt;globals/CPRView/&lt;&gt;mCross&gt;"/>
+        <entry field="true" id="19" symbol="cadenceHighAttributes"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="82" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mPulsePeriod&gt;"/>
+        <entry field="true" id="23" symbol="readingCadenceAttributes"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="24" method="true" symbol="cycle"/>
+        <entry field="true" id="73" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mForeCol&gt;"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="8388891" symbol="subSport"/>
+        <entry field="true" id="8388892" symbol="name"/>
+        <entry id="8389808" symbol="period"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry field="true" id="18" symbol="breathAttributes"/>
+        <entry field="true" id="61" symbol="Mobile"/>
+        <entry id="9" object="true" symbol="CPRView"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="8389109" method="true" symbol="onMenuItem"/>
+        <entry id="49" method="true" symbol="tonicMessage"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry field="true" id="8388750" symbol="currentCadence"/>
+        <entry id="8388636" module="true" symbol="Attention"/>
+        <entry id="8388698" method="true" symbol="start"/>
+        <entry id="12" object="true" symbol="OpeningView"/>
+        <entry field="true" id="54" symbol="&lt;globals/CPRView/&lt;&gt;mMachine&gt;"/>
+        <entry id="66" method="true" symbol="finished"/>
+        <entry id="41" object="true" symbol="Alert"/>
+        <entry id="8388988" method="true" symbol="backlight"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry field="true" id="71" symbol="&lt;globals/AlertCentre/Alert/&lt;&gt;mDuty&gt;"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry id="105" symbol="pulsePhase"/>
+        <entry field="true" id="94" symbol="&lt;globals/AlertCentre/Alerts/&lt;&gt;mAlerts&gt;"/>
+        <entry id="6" module="true" symbol="globals/Utilities"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268436217" name="state" stackId="1" startPc="268436206"/>
+        <entry endPc="268436976" name="info" stackId="1" startPc="268436303"/>
+        <entry endPc="268436960" name="cadence" stackId="2" startPc="268436394"/>
+        <entry endPc="268436787" name="messageTicks" stackId="3" startPc="268436687"/>
+        <entry arg="true" endPc="268437253" name="state" stackId="1" startPc="268437009"/>
+        <entry endPc="268437425" name="timer" stackId="1" startPc="268437367"/>
+        <entry arg="true" endPc="268437536" name="option" stackId="1" startPc="268437438"/>
+        <entry endPc="268437640" name="menu" stackId="1" startPc="268437540"/>
+        <entry arg="true" endPc="268437732" name="duration" stackId="1" startPc="268437672"/>
+        <entry arg="true" endPc="268437732" name="attributes" stackId="2" startPc="268437672"/>
+        <entry arg="true" endPc="268437841" name="duration" stackId="1" startPc="268437756"/>
+        <entry arg="true" endPc="268437841" name="attributes" stackId="2" startPc="268437756"/>
+        <entry arg="true" endPc="268437928" name="dc" stackId="1" startPc="268437888"/>
+        <entry arg="true" endPc="268438175" name="dc" stackId="1" startPc="268437944"/>
+        <entry endPc="268438174" name="text" stackId="2" startPc="268437947"/>
+        <entry arg="true" endPc="268438194" name="item" stackId="1" startPc="268438176"/>
+        <entry arg="true" endPc="268438218" name="callback" stackId="1" startPc="268438195"/>
+        <entry endPc="268438313" name="view" stackId="1" startPc="268438245"/>
+        <entry endPc="268438313" name="del" stackId="2" startPc="268438245"/>
+        <entry arg="true" endPc="268438448" name="dc" stackId="1" startPc="268438370"/>
+        <entry arg="true" endPc="268438957" name="dc" stackId="1" startPc="268438464"/>
+        <entry endPc="268438956" name="cycle" stackId="2" startPc="268438467"/>
+        <entry endPc="268438920" name="i" stackId="3" startPc="268438507"/>
+        <entry endPc="268438910" name="theta" stackId="4" startPc="268438507"/>
+        <entry endPc="268438910" name="x" stackId="5" startPc="268438507"/>
+        <entry endPc="268438910" name="y" stackId="6" startPc="268438507"/>
+        <entry endPc="268438910" name="col" stackId="7" startPc="268438507"/>
+        <entry endPc="268438956" name="alert" stackId="8" startPc="268438467"/>
+        <entry arg="true" endPc="268438978" name="label" stackId="1" startPc="268438958"/>
+        <entry arg="true" endPc="268438978" name="value" stackId="2" startPc="268438958"/>
+        <entry arg="true" endPc="268439084" name="title" stackId="1" startPc="268439006"/>
+        <entry arg="true" endPc="268439084" name="callback" stackId="2" startPc="268439006"/>
+        <entry arg="true" endPc="268439841" name="dc" stackId="1" startPc="268439460"/>
+        <entry endPc="268439840" name="c" stackId="2" startPc="268439463"/>
+        <entry endPc="268439840" name="dims" stackId="3" startPc="268439463"/>
+        <entry endPc="268439840" name="radius" stackId="4" startPc="268439463"/>
+        <entry endPc="268439837" name="bitmap" stackId="5" startPc="268439753"/>
+        <entry endPc="268440038" name="elapsed" stackId="1" startPc="268439870"/>
+        <entry endPc="268440038" name="phase" stackId="2" startPc="268439870"/>
+        <entry endPc="268440038" name="theta" stackId="3" startPc="268439870"/>
+        <entry arg="true" endPc="268440279" name="inShadow" stackId="1" startPc="268440065"/>
+        <entry arg="true" endPc="268440516" name="inShadow" stackId="1" startPc="268440328"/>
+        <entry endPc="268440516" name="shadowType" stackId="2" startPc="268440331"/>
+        <entry arg="true" endPc="268440918" name="id" stackId="1" startPc="268440517"/>
+        <entry arg="true" endPc="268440918" name="count" stackId="2" startPc="268440517"/>
+        <entry arg="true" endPc="268440918" name="period" stackId="3" startPc="268440517"/>
+        <entry arg="true" endPc="268440918" name="duty" stackId="4" startPc="268440517"/>
+        <entry arg="true" endPc="268440918" name="shadowType" stackId="5" startPc="268440517"/>
+        <entry arg="true" endPc="268440918" name="attributes" stackId="6" startPc="268440517"/>
+        <entry arg="true" endPc="268440951" name="alert" stackId="1" startPc="268440919"/>
+        <entry endPc="268441052" name="i" stackId="1" startPc="268440983"/>
+        <entry endPc="268441042" name="alert" stackId="2" startPc="268440983"/>
+        <entry arg="true" endPc="268441129" name="id" stackId="1" startPc="268441054"/>
+        <entry endPc="268441128" name="i" stackId="2" startPc="268441077"/>
+        <entry endPc="268441118" name="alert" stackId="3" startPc="268441077"/>
+        <entry arg="true" endPc="268441191" name="id" stackId="1" startPc="268441130"/>
+        <entry endPc="268441189" name="i" stackId="2" startPc="268441153"/>
+        <entry endPc="268441179" name="alert" stackId="3" startPc="268441153"/>
+        <entry endPc="268441287" name="result" stackId="1" startPc="268441215"/>
+        <entry endPc="268441284" name="i" stackId="2" startPc="268441242"/>
+        <entry endPc="268441274" name="alert" stackId="3" startPc="268441242"/>
+        <entry arg="true" endPc="268441352" name="alert" stackId="1" startPc="268441307"/>
+    </localVars>
+    <deviceInfo deviceVersion="2b6c471e17df7260da82074f89851bcd69477a40" partNumber="006-B4532-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Phone"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Cross"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Mobile"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Tick"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="67" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/CPRstateMachine" offset="376" parentId="globals" symbolId="CPRstateMachine" type="class"/>
+        <dataEntry label="globals/Rez" offset="555" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/CPRViewDelegate" offset="599" parentId="globals" symbolId="CPRViewDelegate" type="class"/>
+        <dataEntry label="globals/AlertCentre" offset="679" parentId="globals" symbolId="AlertCentre" type="module"/>
+        <dataEntry label="globals/OpeningView" offset="804" parentId="globals" symbolId="OpeningView" type="class"/>
+        <dataEntry label="globals/Utilities" offset="893" parentId="globals" symbolId="Utilities" type="module"/>
+        <dataEntry label="globals/QuickMenuDelegate" offset="919" parentId="globals" symbolId="QuickMenuDelegate" type="class"/>
+        <dataEntry label="globals/OpeningViewDelegate" offset="981" parentId="globals" symbolId="OpeningViewDelegate" type="class"/>
+        <dataEntry label="globals/CPRView" offset="1043" parentId="globals" symbolId="CPRView" type="class"/>
+        <dataEntry label="globals/QuickMenu" offset="1159" parentId="globals" symbolId="QuickMenu" type="class"/>
+        <dataEntry label="globals/CPRApp" offset="1239" parentId="globals" symbolId="CPRApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1310" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1381" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/AlertCentre/Metronome" offset="1416" parentId="AlertCentre" symbolId="Metronome" type="class"/>
+        <dataEntry label="globals/AlertCentre/Alert" offset="1496" parentId="AlertCentre" symbolId="Alert" type="class"/>
+        <dataEntry label="globals/AlertCentre/Alerts" offset="1783" parentId="AlertCentre" symbolId="Alerts" type="class"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="CPRstateMachine">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436015" name="&lt;init&gt;" parent="Rez" startPc="268435996">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436027" name="&lt;init&gt;" parent="CPRViewDelegate" startPc="268436016">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436145" name="&lt;init&gt;" parent="AlertCentre" startPc="268436028">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436157" name="&lt;init&gt;" parent="OpeningView" startPc="268436146">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Utilities">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436169" name="&lt;init&gt;" parent="QuickMenuDelegate" startPc="268436158">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436181" name="&lt;init&gt;" parent="OpeningViewDelegate" startPc="268436170">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436193" name="&lt;init&gt;" parent="CPRView" startPc="268436182">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="QuickMenu">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436205" name="&lt;init&gt;" parent="CPRApp" startPc="268436194">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436217" name="&lt;globals/CPRstateMachine/&lt;&gt;requestState&gt;" parent="CPRstateMachine" startPc="268436206">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436238" name="start" parent="CPRstateMachine" startPc="268436218">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436299" name="&lt;globals/CPRstateMachine/&lt;&gt;stopSession&gt;" parent="CPRstateMachine" startPc="268436239">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436977" name="tick" parent="CPRstateMachine" startPc="268436300">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436988" name="cycle" parent="CPRstateMachine" startPc="268436978">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437008" name="&lt;globals/CPRstateMachine/&lt;&gt;stateDuration&gt;" parent="CPRstateMachine" startPc="268436989">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437253" name="&lt;globals/CPRstateMachine/&lt;&gt;startNewState&gt;" parent="CPRstateMachine" startPc="268437009">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437363" name="&lt;globals/CPRstateMachine/&lt;&gt;startSession&gt;" parent="CPRstateMachine" startPc="268437254">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437426" name="initialize" parent="CPRstateMachine" startPc="268437364">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437437" name="onBack" parent="CPRViewDelegate" startPc="268437427">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437536" name="select" parent="CPRViewDelegate" startPc="268437438">
+            <param id="option"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437641" name="showMenu" parent="CPRViewDelegate" startPc="268437537">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437660" name="initialize" parent="CPRViewDelegate" startPc="268437642">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437671" name="onSelect" parent="CPRViewDelegate" startPc="268437661">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437732" name="eventMessage" parent="AlertCentre" startPc="268437672">
+            <param id="duration"/>
+            <param id="attributes"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Metronome">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437755" name="startMetronome" parent="AlertCentre" startPc="268437733">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437841" name="tonicMessage" parent="AlertCentre" startPc="268437756">
+            <param id="duration"/>
+            <param id="attributes"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Alert">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437864" name="tick" parent="AlertCentre" startPc="268437842">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Alerts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437887" name="stopMetronome" parent="AlertCentre" startPc="268437865">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="OpeningView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437928" name="onLayout" parent="OpeningView" startPc="268437888">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437943" name="initialize" parent="OpeningView" startPc="268437929">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="OpeningView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438175" name="onUpdate" parent="OpeningView" startPc="268437944">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438194" name="onMenuItem" parent="QuickMenuDelegate" startPc="268438176">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438218" name="initialize" parent="QuickMenuDelegate" startPc="268438195">
+            <param id="callback"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438222" name="onBack" parent="OpeningViewDelegate" startPc="268438219">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438241" name="initialize" parent="OpeningViewDelegate" startPc="268438223">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438313" name="onSelect" parent="OpeningViewDelegate" startPc="268438242">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438369" name="onShow" parent="CPRView" startPc="268438314">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438448" name="onLayout" parent="CPRView" startPc="268438370">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438463" name="initialize" parent="CPRView" startPc="268438449">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="CPRView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438957" name="onUpdate" parent="CPRView" startPc="268438464">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438978" name="add" parent="QuickMenu" startPc="268438958">
+            <param id="label"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439005" name="show" parent="QuickMenu" startPc="268438979">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439084" name="initialize" parent="QuickMenu" startPc="268439006">
+            <param id="title"/>
+            <param id="callback"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439087" name="onStart" parent="CPRApp" startPc="268439085">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439144" name="getInitialView" parent="CPRApp" startPc="268439088">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439159" name="initialize" parent="CPRApp" startPc="268439145">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439162" name="onStop" parent="CPRApp" startPc="268439160">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439195" name="stop" parent="Metronome" startPc="268439163">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439249" name="start" parent="Metronome" startPc="268439196">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439281" name="initialize" parent="Metronome" startPc="268439250">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439459" name="tick" parent="Metronome" startPc="268439282">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439841" name="show" parent="Alert" startPc="268439460">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439866" name="onDuty" parent="Alert" startPc="268439842">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440039" name="pulsate" parent="Alert" startPc="268439867">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440064" name="inPeriod" parent="Alert" startPc="268440040">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440279" name="start" parent="Alert" startPc="268440065">
+            <param id="inShadow"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440327" name="finished" parent="Alert" startPc="268440280">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440516" name="tick" parent="Alert" startPc="268440328">
+            <param id="inShadow"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440918" name="initialize" parent="Alert" startPc="268440517">
+            <param id="id"/>
+            <param id="count"/>
+            <param id="period"/>
+            <param id="duty"/>
+            <param id="shadowType"/>
+            <param id="attributes"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440951" name="add" parent="Alerts" startPc="268440919">
+            <param id="alert"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441053" name="tick" parent="Alerts" startPc="268440952">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441129" name="remove" parent="Alerts" startPc="268441054">
+            <param id="id"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441191" name="exists" parent="Alerts" startPc="268441130">
+            <param id="id"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441211" name="startTime" parent="Alerts" startPc="268441192">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441287" name="toString" parent="Alerts" startPc="268441212">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441306" name="initialize" parent="Alerts" startPc="268441288">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441352" name="addFirst" parent="Alerts" startPc="268441307">
+            <param id="alert"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441360" name="castingShadow" parent="Alerts" startPc="268441353">
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

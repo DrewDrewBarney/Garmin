@@ -1,0 +1,275 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 2; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 3; ]
+import Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 4; ]
+import Toybox.Math;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 6; ]
+module Gr {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 6; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 8 7 ]
+        %tmp.1 = 1.0;
+        %tmp.2 = 2;
+        %tmp.3 = div %tmp.1 %tmp.2;
+        putv self :oneHalf %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 9 7 ]
+        %tmp.4 = 1.0;
+        %tmp.5 = 3;
+        %tmp.6 = div %tmp.4 %tmp.5;
+        putv self :oneThird %tmp.6;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 10 7 ]
+        %tmp.7 = 1.0;
+        %tmp.8 = 6;
+        %tmp.9 = div %tmp.7 %tmp.8;
+        putv self :oneSixth %tmp.9;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 11 7 ]
+        %tmp.10 = 5.0;
+        %tmp.11 = 6;
+        %tmp.12 = div %tmp.10 %tmp.11;
+        putv self :fiveSixths %tmp.12;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 12 7 ]
+        %tmp.13 = 2.0;
+        %tmp.14 = 3;
+        %tmp.15 = div %tmp.13 %tmp.14;
+        putv self :twoThirds %tmp.15;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 13 7 ]
+        %tmp.16 = 1.0;
+        %tmp.17 = 4;
+        %tmp.18 = div %tmp.16 %tmp.17;
+        putv self :oneQuarter %tmp.18;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 14 7 ]
+        %tmp.19 = 3.0;
+        %tmp.20 = 4;
+        %tmp.21 = div %tmp.19 %tmp.20;
+        putv self :threeQuarters %tmp.21;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 15 7 ]
+        %tmp.22 = getm $.Toybox.Graphics;
+        %tmp.23 = getv %tmp.22 :TEXT_JUSTIFY_CENTER;
+        %tmp.24 = getm $.Toybox.Graphics;
+        %tmp.25 = getv %tmp.24 :TEXT_JUSTIFY_VCENTER;
+        %tmp.26 = bitor %tmp.23 %tmp.25;
+        putv self :CC %tmp.26;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 8; @position = 7; ]
+    const oneHalf;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 9; @position = 7; ]
+    const oneThird;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 10; @position = 7; ]
+    const oneSixth;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 11; @position = 7; ]
+    const fiveSixths;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 12; @position = 7; ]
+    const twoThirds;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 13; @position = 7; ]
+    const oneQuarter;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 14; @position = 7; ]
+    const threeQuarters;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 15; @position = 7; ]
+    const CC;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 17; @position = 5; ]
+    var cx as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 18; @position = 5; ]
+    var cy as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 19; @position = 5; ]
+    var x12 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 20; @position = 5; ]
+    var y12 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 21; @position = 5; ]
+    var y13 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 23; @position = 5; ]
+    var y16 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 24; @position = 5; ]
+    var y56 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 25; @position = 5; ]
+    var y23 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 26; @position = 5; ]
+    var y14 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 27; @position = 5; ]
+    var y34 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 28; @position = 5; ]
+    var x13 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 29; @position = 5; ]
+    var x23 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 30; @position = 5; ]
+    var x14 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 31; @position = 5; ]
+    var x34 as Number or Float = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 33; @position = 5; ]
+    var width as Number or Float = 100;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 34; @position = 5; ]
+    var height as Number or Float = 100;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 36; ]
+    function initialize(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_36_30_54_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 37 2 ]
+        %tmp.1 = lgetv %dc;
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        putv self :width %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 38 2 ]
+        %tmp.4 = lgetv %dc;
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        putv self :height %tmp.6;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 39 2 ]
+        %tmp.7 = 0.5;
+        %tmp.9 = getv ? :width;
+        %tmp.10 = mul %tmp.7 %tmp.9;
+        putv self :cx %tmp.10;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 40 2 ]
+        %tmp.11 = 0.5;
+        %tmp.13 = getv ? :height;
+        %tmp.14 = mul %tmp.11 %tmp.13;
+        putv self :cy %tmp.14;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 41 2 ]
+        %tmp.16 = getv ? :cx;
+        putv self :x12 %tmp.16;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 42 2 ]
+        %tmp.18 = getv ? :cy;
+        putv self :y12 %tmp.18;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 43 2 ]
+        %tmp.20 = getv ? :oneThird;
+        %tmp.22 = getv ? :height;
+        %tmp.23 = mul %tmp.20 %tmp.22;
+        putv self :y13 %tmp.23;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 44 2 ]
+        %tmp.25 = getv ? :oneHalf;
+        %tmp.27 = getv ? :height;
+        %tmp.28 = mul %tmp.25 %tmp.27;
+        putv self :y12 %tmp.28;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 45 2 ]
+        %tmp.30 = getv ? :twoThirds;
+        %tmp.32 = getv ? :height;
+        %tmp.33 = mul %tmp.30 %tmp.32;
+        putv self :y23 %tmp.33;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 46 2 ]
+        %tmp.35 = getv ? :oneQuarter;
+        %tmp.37 = getv ? :height;
+        %tmp.38 = mul %tmp.35 %tmp.37;
+        putv self :y14 %tmp.38;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 47 2 ]
+        %tmp.40 = getv ? :threeQuarters;
+        %tmp.42 = getv ? :height;
+        %tmp.43 = mul %tmp.40 %tmp.42;
+        putv self :y34 %tmp.43;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 48 2 ]
+        %tmp.45 = getv ? :oneSixth;
+        %tmp.47 = getv ? :height;
+        %tmp.48 = mul %tmp.45 %tmp.47;
+        putv self :y16 %tmp.48;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 49 2 ]
+        %tmp.50 = getv ? :fiveSixths;
+        %tmp.52 = getv ? :height;
+        %tmp.53 = mul %tmp.50 %tmp.52;
+        putv self :y56 %tmp.53;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 50 2 ]
+        %tmp.55 = getv ? :oneThird;
+        %tmp.57 = getv ? :width;
+        %tmp.58 = mul %tmp.55 %tmp.57;
+        putv self :x13 %tmp.58;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 51 2 ]
+        %tmp.60 = getv ? :twoThirds;
+        %tmp.62 = getv ? :width;
+        %tmp.63 = mul %tmp.60 %tmp.62;
+        putv self :x23 %tmp.63;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 52 2 ]
+        %tmp.65 = getv ? :oneQuarter;
+        %tmp.67 = getv ? :width;
+        %tmp.68 = mul %tmp.65 %tmp.67;
+        putv self :x14 %tmp.68;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 53 2 ]
+        %tmp.70 = getv ? :threeQuarters;
+        %tmp.72 = getv ? :width;
+        %tmp.73 = mul %tmp.70 %tmp.72;
+        putv self :x34 %tmp.73;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_36_30_54_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 56; ]
+    function pointToDial(p as Array, rot as Float) as Array {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 58 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_stop" ]
+        %x0.1 = local;
+        %tmp.2 = lgetv %p;
+        %tmp.3 = 0;
+        %tmp.4 = agetv %tmp.2 %tmp.3;
+        lputv %x0.1 %tmp.4;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 59 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_stop" ]
+        %y0.2 = local;
+        %tmp.6 = lgetv %p;
+        %tmp.7 = 1;
+        %tmp.8 = agetv %tmp.6 %tmp.7;
+        lputv %y0.2 %tmp.8;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 60 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_stop" ]
+        %theta.3 = local;
+        %tmp.9 = 2;
+        %tmp.10 = getm $.Toybox.Math;
+        %tmp.11 = getv %tmp.10 :PI;
+        %tmp.12 = mul %tmp.9 %tmp.11;
+        %tmp.14 = lgetv %rot;
+        %tmp.15 = mul %tmp.12 %tmp.14;
+        lputv %theta.3 %tmp.15;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 62 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_stop" ]
+        %x1.4 = local;
+        %tmp.16 = 0.5;
+        %tmp.17 = 1;
+        %tmp.18 = getm $.Toybox.Math;
+        %tmp.19 = getv function %tmp.18 :cos;
+        %tmp.21 = lgetv %theta.3;
+        %tmp.22 = invoke %tmp.18 %tmp.19(%tmp.21);
+        %tmp.24 = lgetv %x0.1;
+        %tmp.25 = mul %tmp.22 %tmp.24;
+        %tmp.26 = getm $.Toybox.Math;
+        %tmp.27 = getv function %tmp.26 :sin;
+        %tmp.29 = lgetv %theta.3;
+        %tmp.30 = invoke %tmp.26 %tmp.27(%tmp.29);
+        %tmp.32 = lgetv %y0.2;
+        %tmp.33 = mul %tmp.30 %tmp.32;
+        %tmp.34 = add %tmp.25 %tmp.33;
+        %tmp.35 = add %tmp.17 %tmp.34;
+        %tmp.36 = mul %tmp.16 %tmp.35;
+        %tmp.38 = getv ? :width;
+        %tmp.39 = mul %tmp.36 %tmp.38;
+        lputv %x1.4 %tmp.39;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 63 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_stop" ]
+        %y1.5 = local;
+        %tmp.40 = 0.5;
+        %tmp.41 = 1;
+        %tmp.42 = getm $.Toybox.Math;
+        %tmp.43 = getv function %tmp.42 :sin;
+        %tmp.45 = lgetv %theta.3;
+        %tmp.46 = invoke %tmp.42 %tmp.43(%tmp.45);
+        %tmp.48 = lgetv %x0.1;
+        %tmp.49 = mul %tmp.46 %tmp.48;
+        %tmp.50 = getm $.Toybox.Math;
+        %tmp.51 = getv function %tmp.50 :cos;
+        %tmp.53 = lgetv %theta.3;
+        %tmp.54 = invoke %tmp.50 %tmp.51(%tmp.53);
+        %tmp.56 = lgetv %y0.2;
+        %tmp.57 = mul %tmp.54 %tmp.56;
+        %tmp.58 = sub %tmp.49 %tmp.57;
+        %tmp.59 = add %tmp.41 %tmp.58;
+        %tmp.60 = mul %tmp.40 %tmp.59;
+        %tmp.62 = getv ? :height;
+        %tmp.63 = mul %tmp.60 %tmp.62;
+        lputv %y1.5 %tmp.63;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc" 65 2 ]
+        %tmp.64 = newa 2;
+        %tmp.66 = lgetv %x1.4;
+        %tmp.67 = dup %tmp.64;
+        %tmp.68 = aputv %tmp.67 0 %tmp.66;
+        %tmp.70 = lgetv %y1.5;
+        %tmp.71 = dup %tmp.68;
+        %tmp.72 = aputv %tmp.71 1 %tmp.70;
+        ret %tmp.72;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Gr_mc_56_56_66_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Gr.mc"; @line = 2; ]
+<init> {
+}

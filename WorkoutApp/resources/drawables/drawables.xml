@@ -1,0 +1,5 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+    <bitmap id="Flash_64_64" filename="flash_64_64.png" />
+	
+</drawables>

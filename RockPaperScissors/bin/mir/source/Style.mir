@@ -1,0 +1,41 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 1; ]
+import Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 3; ]
+module Style {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 3; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc" 5 7 ]
+        %tmp.1 = getm $.Toybox.Graphics;
+        %tmp.2 = getv %tmp.1 :COLOR_TRANSPARENT;
+        putv self :noColor %tmp.2;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 5; @position = 7; ]
+    const noColor;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 7; ]
+    module Regular {
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 7; ]
+        <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc" 8 8 ]
+            %tmp.3 = getm $.Toybox.Graphics;
+            %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+            putv self :color %tmp.4;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc" 9 8 ]
+            %tmp.5 = getm $.Toybox.Graphics;
+            %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+            putv self :backgroundColor %tmp.6;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc" 10 8 ]
+            %tmp.7 = getm $.Toybox.Graphics;
+            %tmp.8 = getv %tmp.7 :FONT_LARGE;
+            putv self :font %tmp.8;
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 8; @position = 8; ]
+        const color;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 9; @position = 8; ]
+        const backgroundColor;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 10; @position = 8; ]
+        const font;
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Style.mc"; @line = 1; ]
+<init> {
+}

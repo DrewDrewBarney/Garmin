@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="1" lineNum="5" parent="globals/RacePacerApp" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="2" lineNum="26" parent="globals" pc="268435472" symbol="getApp"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="2" lineNum="27" parent="globals" pc="268435482" symbol="getApp"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/bin/gen/006-B3992-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435493" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="4" lineNum="7" parent="globals/RacePacerView" pc="268435513" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="5" lineNum="12" parent="globals/RacePacerApp" pc="268435525" symbol="onStart"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="6" lineNum="20" parent="globals/RacePacerApp" pc="268435528" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="6" lineNum="21" parent="globals/RacePacerApp" pc="268435530" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="7" lineNum="7" parent="globals/RacePacerApp" pc="268435560" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="7" lineNum="8" parent="globals/RacePacerApp" pc="268435562" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerApp.mc" id="8" lineNum="16" parent="globals/RacePacerApp" pc="268435575" symbol="onStop"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="19" parent="globals/RacePacerView" pc="268435578" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="24" parent="globals/RacePacerView" pc="268435581" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="25" parent="globals/RacePacerView" pc="268435584" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="27" parent="globals/RacePacerView" pc="268435587" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="28" parent="globals/RacePacerView" pc="268435598" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="31" parent="globals/RacePacerView" pc="268435625" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="32" parent="globals/RacePacerView" pc="268435636" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="36" parent="globals/RacePacerView" pc="268435663" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="37" parent="globals/RacePacerView" pc="268435667" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="38" parent="globals/RacePacerView" pc="268435686" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="41" parent="globals/RacePacerView" pc="268435693" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="43" parent="globals/RacePacerView" pc="268435700" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="9" lineNum="45" parent="globals/RacePacerView" pc="268435714" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="10" lineNum="12" parent="globals/RacePacerView" pc="268435717" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="10" lineNum="13" parent="globals/RacePacerView" pc="268435719" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="10" lineNum="15" parent="globals/RacePacerView" pc="268435731" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="50" parent="globals/RacePacerView" pc="268435740" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="51" parent="globals/RacePacerView" pc="268435743" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="52" parent="globals/RacePacerView" pc="268435755" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="53" parent="globals/RacePacerView" pc="268435763" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="54" parent="globals/RacePacerView" pc="268435767" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="55" parent="globals/RacePacerView" pc="268435771" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="56" parent="globals/RacePacerView" pc="268435786" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="58" parent="globals/RacePacerView" pc="268435801" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" id="11" lineNum="59" parent="globals/RacePacerView" pc="268435818" symbol="onUpdate"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="9" symbol="AppName"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="6" object="true" symbol="RacePacerView"/>
+        <entry id="8389137" method="true" symbol="compute"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="8" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="8388732" symbol="elapsedTime"/>
+        <entry field="true" id="8388734" symbol="elapsedDistance"/>
+        <entry id="5" object="true" symbol="RacePacerApp"/>
+        <entry field="true" id="7" symbol="&lt;globals/RacePacerView/&lt;&gt;fAhead&gt;"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435716" name="info" stackId="1" startPc="268435578"/>
+        <entry endPc="268435716" name="distance" stackId="2" startPc="268435581"/>
+        <entry endPc="268435716" name="time" stackId="3" startPc="268435581"/>
+        <entry endPc="268435716" name="targetPace" stackId="4" startPc="268435581"/>
+        <entry endPc="268435716" name="targetSpeed" stackId="5" startPc="268435581"/>
+        <entry endPc="268435716" name="targetDistance" stackId="6" startPc="268435581"/>
+        <entry endPc="268435716" name="error" stackId="7" startPc="268435581"/>
+        <entry arg="true" endPc="268435854" name="dc" stackId="1" startPc="268435740"/>
+        <entry endPc="268435853" name="justification" stackId="2" startPc="268435743"/>
+        <entry endPc="268435853" name="font" stackId="3" startPc="268435743"/>
+        <entry endPc="268435853" name="x" stackId="4" startPc="268435743"/>
+        <entry endPc="268435853" name="y" stackId="5" startPc="268435743"/>
+    </localVars>
+    <deviceInfo deviceVersion="3ec88d10900803ee2943328b35e298d1bb9907df" partNumber="006-B3992-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="49" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/RacePacerApp" offset="116" parentId="globals" symbolId="RacePacerApp" type="class"/>
+        <dataEntry label="globals/Rez" offset="187" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/RacePacerView" offset="231" parentId="globals" symbolId="RacePacerView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="302" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="337" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="RacePacerApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435492" name="getApp" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435512" name="&lt;init&gt;" parent="Rez" startPc="268435493">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="RacePacerView" startPc="268435513">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435527" name="onStart" parent="RacePacerApp" startPc="268435525">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435559" name="getInitialView" parent="RacePacerApp" startPc="268435528">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435574" name="initialize" parent="RacePacerApp" startPc="268435560">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435577" name="onStop" parent="RacePacerApp" startPc="268435575">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435716" name="compute" parent="RacePacerView" startPc="268435578">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435739" name="initialize" parent="RacePacerView" startPc="268435717">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435854" name="onUpdate" parent="RacePacerView" startPc="268435740">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

@@ -1,0 +1,316 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 2; ]
+import Toybox.Math;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 4; ]
+class Sequences{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 4; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 6 12 ]
+        %tmp.1 = newd 0;
+        putv self :fSequences %tmp.1;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 6; @position = 12; ]
+    protected
+    var fSequences as Dictionary;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 10; ]
+    function getKey(sequence as Array, shorten as Number) as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_10_64_18_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 11 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_10_64_18_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_10_64_18_1_stop" ]
+        %key.1 = local;
+        %tmp.1 = 0;
+        lputv %key.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 12 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_10_64_18_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_10_64_18_1_stop" ]
+        %power.2 = local;
+        %tmp.2 = 1;
+        lputv %power.2 %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 13 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_end" ]
+        %i.3 = local;
+        %tmp.4 = lgetv %shorten;
+        lputv %i.3 %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_test:
+        %tmp.6 = lgetv %i.3;
+        %tmp.7 = lgetv %sequence;
+        %tmp.8 = getv function %tmp.7 :size;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        %tmp.10 = lt %tmp.6 %tmp.9;
+        bf %tmp.10 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_51_16_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 14 3 ]
+        %tmp.12 = lgetv %key.1;
+        %tmp.14 = lgetv %sequence;
+        %tmp.16 = lgetv %i.3;
+        %tmp.17 = agetv %tmp.14 %tmp.16;
+        %tmp.19 = lgetv %power.2;
+        %tmp.20 = mul %tmp.17 %tmp.19;
+        %tmp.21 = add %tmp.12 %tmp.20;
+        lputv %key.1 %tmp.21;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 15 3 ]
+        %tmp.22 = lgetv %power.2;
+        %tmp.23 = 10;
+        %tmp.24 = mul %tmp.22 %tmp.23;
+        lputv %power.2 %tmp.24;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_51_16_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 13 ]
+        %tmp.27 = lgetv %i.3;
+        %tmp.28 = add %tmp.27 1;
+        lputv %i.3 %tmp.28;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_13_2_16_2_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 17 2 ]
+        %tmp.30 = lgetv %key.1;
+        ret %tmp.30;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_10_64_18_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 33; ]
+    function getHistogram(key as Number) as Array {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_33_46_36_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 34 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_33_46_36_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_33_46_36_1_stop" ]
+        %histogram.1 = local;
+        %tmp.2 = getv ? :fSequences;
+        %tmp.4 = lgetv %key;
+        %tmp.5 = agetv %tmp.2 %tmp.4;
+        lputv %histogram.1 %tmp.5;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 35 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_begin:
+        %tmp.7 = lgetv %histogram.1;
+        bf %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_true:
+        %tmp.9 = lgetv %histogram.1;
+        push %tmp.9;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_false:
+        %tmp.10 = newa 3;
+        %tmp.11 = 0;
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = 0;
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        %tmp.17 = 0;
+        %tmp.18 = dup %tmp.16;
+        %tmp.19 = aputv %tmp.18 2 %tmp.17;
+        push %tmp.19;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_end:
+        %tmp.20 = phi [%tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_begin] [%tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_true] [%tmp.19 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_false] [%tmp.20 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_35_9_35_39_end];
+        ret %tmp.20;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_33_46_36_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 38; ]
+    function add(sequence as Array, move as Number) as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_38_56_44_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 39 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_38_56_44_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_38_56_44_1_stop" ]
+        %key.1 = local;
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :getKey;
+        %tmp.4 = lgetv %sequence;
+        %tmp.5 = 0;
+        %tmp.6 = invoke %tmp.1 %tmp.2(%tmp.4, %tmp.5);
+        lputv %key.1 %tmp.6;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 40 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_38_56_44_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_38_56_44_1_stop" ]
+        %histogram.2 = local;
+        %tmp.7 = self;
+        %tmp.8 = getv function %tmp.7 :getHistogram;
+        %tmp.10 = lgetv %key.1;
+        %tmp.11 = invoke %tmp.7 %tmp.8(%tmp.10);
+        lputv %histogram.2 %tmp.11;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 41 2 ]
+        %tmp.12 = lgetv %histogram.2;
+        %tmp.13 = lgetv %histogram.2;
+        %tmp.15 = lgetv %move;
+        %tmp.16 = agetv %tmp.13 %tmp.15;
+        %tmp.17 = 1;
+        %tmp.18 = add %tmp.16 %tmp.17;
+        %tmp.20 = lgetv %move;
+        aputv %tmp.12 %tmp.20 dup %tmp.18;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 42 2 ]
+        %tmp.21 = getv self :fSequences;
+        %tmp.23 = lgetv %histogram.2;
+        %tmp.25 = lgetv %key.1;
+        aputv %tmp.21 %tmp.25 %tmp.23;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_38_56_44_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 46; ]
+    function mostProbable(histogram as Array) as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_46_52_56_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 47 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_46_52_56_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_46_52_56_1_stop" ]
+        %max.1 = local;
+        %tmp.1 = 0;
+        lputv %max.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 48 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_46_52_56_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_46_52_56_1_stop" ]
+        %iMax.2 = local;
+        %tmp.2 = 0;
+        lputv %iMax.2 %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 49 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_end" ]
+        %i.3 = local;
+        %tmp.3 = 0;
+        lputv %i.3 %tmp.3;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_test:
+        %tmp.5 = lgetv %i.3;
+        %tmp.6 = lgetv %histogram;
+        %tmp.7 = getv function %tmp.6 :size;
+        %tmp.8 = invoke %tmp.6 %tmp.7();
+        %tmp.9 = lt %tmp.5 %tmp.8;
+        bf %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_46_54_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 50 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_50_3_53_3_if_stmt:
+        %tmp.11 = lgetv %max.1;
+        %tmp.13 = lgetv %histogram;
+        %tmp.15 = lgetv %i.3;
+        %tmp.16 = agetv %tmp.13 %tmp.15;
+        %tmp.17 = lt %tmp.11 %tmp.16;
+        bf %tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_50_3_53_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_50_3_53_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_50_26_53_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 51 4 ]
+        %tmp.19 = lgetv %histogram;
+        %tmp.21 = lgetv %i.3;
+        %tmp.22 = agetv %tmp.19 %tmp.21;
+        lputv %max.1 %tmp.22;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 52 4 ]
+        %tmp.24 = lgetv %i.3;
+        lputv %iMax.2 %tmp.24;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_50_26_53_3_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_50_3_53_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_50_3_53_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_46_54_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 49 ]
+        %tmp.27 = lgetv %i.3;
+        %tmp.28 = add %tmp.27 1;
+        lputv %i.3 %tmp.28;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_49_2_54_2_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 55 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_begin:
+        %tmp.30 = lgetv %max.1;
+        %tmp.31 = 0;
+        %tmp.32 = gt %tmp.30 %tmp.31;
+        bf %tmp.32 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_true:
+        %tmp.34 = lgetv %iMax.2;
+        push %tmp.34;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_false:
+        %tmp.35 = -1;
+        push %tmp.35;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_end:
+        %tmp.36 = phi [%tmp.32 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_begin] [%tmp.34 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_true] [%tmp.35 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_false] [%tmp.36 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_55_9_55_27_end];
+        ret %tmp.36;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_46_52_56_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 58; ]
+    function predict(sequence as Array) as Number {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_58_46_70_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 59 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_58_46_70_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_58_46_70_1_stop" ]
+        %size.1 = local;
+        %tmp.1 = lgetv %sequence;
+        %tmp.2 = getv function %tmp.1 :size;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %size.1 %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 60 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_end" ]
+        %i.2 = local;
+        %tmp.4 = 0;
+        lputv %i.2 %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_test:
+        %tmp.6 = lgetv %i.2;
+        %tmp.8 = lgetv %size.1;
+        %tmp.9 = lt %tmp.6 %tmp.8;
+        bf %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 61 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_stop" ]
+        %key.3 = local;
+        %tmp.10 = self;
+        %tmp.11 = getv function %tmp.10 :getKey;
+        %tmp.13 = lgetv %sequence;
+        %tmp.15 = lgetv %i.2;
+        %tmp.16 = invoke %tmp.10 %tmp.11(%tmp.13, %tmp.15);
+        lputv %key.3 %tmp.16;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 62 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_stop" ]
+        %histogram.4 = local;
+        %tmp.17 = self;
+        %tmp.18 = getv function %tmp.17 :getHistogram;
+        %tmp.20 = lgetv %key.3;
+        %tmp.21 = invoke %tmp.17 %tmp.18(%tmp.20);
+        lputv %histogram.4 %tmp.21;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 63 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_stop" ]
+        %found.5 = local;
+        %tmp.22 = self;
+        %tmp.23 = getv function %tmp.22 :mostProbable;
+        %tmp.25 = lgetv %histogram.4;
+        %tmp.26 = invoke %tmp.22 %tmp.23(%tmp.25);
+        lputv %found.5 %tmp.26;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 64 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_64_3_66_3_if_stmt:
+        %tmp.28 = lgetv %found.5;
+        %tmp.29 = -1;
+        %tmp.30 = gt %tmp.28 %tmp.29;
+        bf %tmp.30 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_64_3_66_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_64_3_66_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_64_18_66_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 65 4 ]
+        %tmp.32 = lgetv %found.5;
+        ret %tmp.32;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_64_18_66_3_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_64_3_66_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_64_3_66_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_33_67_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 60 ]
+        %tmp.35 = lgetv %i.2;
+        %tmp.36 = add %tmp.35 1;
+        lputv %i.2 %tmp.36;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_60_2_67_2_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 69 2 ]
+        %tmp.37 = getm $.Toybox.Math;
+        %tmp.38 = getv function %tmp.37 :rand;
+        %tmp.39 = invoke %tmp.37 %tmp.38();
+        %tmp.40 = 3;
+        %tmp.41 = mod %tmp.39 %tmp.40;
+        ret %tmp.41;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_58_46_70_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 73; ]
+    function toString() as String {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_73_30_75_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc" 74 2 ]
+        %tmp.2 = getv ? :fSequences;
+        %tmp.3 = getv function %tmp.2 :toString;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        ret %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Sequences_mc_73_30_75_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Sequences.mc"; @line = 1; ]
+<init> {
+}

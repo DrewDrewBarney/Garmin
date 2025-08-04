@@ -1,0 +1,11 @@
+			var attributes = {
+				:tone => null,
+				:vibrationStrength => null,
+				:message => msg,
+				:font =>font,
+				:foreCol => foreCol,
+				:backCol => backCol,
+				:pulsePeriod => period,
+				:pulseAmplitude => amplitude,
+				:shadowType => :none
+			};

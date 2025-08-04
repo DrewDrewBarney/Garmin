@@ -1,0 +1,210 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 1; ]
+using Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 2; ]
+using Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 4; ]
+class OpeningView extends WatchUi.View{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 6; @position = 13; ]
+    private
+    var mPhone;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 9; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_9_26_11_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 10 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_9_26_11_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 14; ]
+    function onLayout(dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_14_26_17_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 16 8 ]
+        %tmp.1 = getm $.Toybox.WatchUi;
+        %tmp.2 = getv function %tmp.1 :loadResource;
+        %tmp.4 = getv ? :Rez;
+        %tmp.5 = getv %tmp.4 :Drawables;
+        %tmp.6 = getv %tmp.5 :Mobile;
+        %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
+        putv self :mPhone %tmp.7;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_14_26_17_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 22; ]
+    function onShow() {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 28; ]
+    function onUpdate(dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_28_26_44_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 30 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :onUpdate;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 32 8 ]
+        %tmp.6 = lgetv %dc;
+        %tmp.7 = getv function %tmp.6 :setColor;
+        %tmp.8 = getm $.Toybox.Graphics;
+        %tmp.9 = getv %tmp.8 :COLOR_BLACK;
+        %tmp.10 = getm $.Toybox.Graphics;
+        %tmp.11 = getv %tmp.10 :COLOR_BLACK;
+        invoke %tmp.6 %tmp.7(%tmp.9, %tmp.11);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 33 8 ]
+        %tmp.12 = lgetv %dc;
+        %tmp.13 = getv function %tmp.12 :clear;
+        invoke %tmp.12 %tmp.13();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 36 8 ]
+        %tmp.14 = lgetv %dc;
+        %tmp.15 = getv function %tmp.14 :drawBitmap;
+        %tmp.16 = 0.5;
+        %tmp.17 = lgetv %dc;
+        %tmp.18 = getv function %tmp.17 :getWidth;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.21 = getv ? :mPhone;
+        %tmp.22 = getv function %tmp.21 :getWidth;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        %tmp.24 = sub %tmp.19 %tmp.23;
+        %tmp.25 = mul %tmp.16 %tmp.24;
+        %tmp.26 = 0.7;
+        %tmp.27 = lgetv %dc;
+        %tmp.28 = getv function %tmp.27 :getHeight;
+        %tmp.29 = invoke %tmp.27 %tmp.28();
+        %tmp.31 = getv ? :mPhone;
+        %tmp.32 = getv function %tmp.31 :getHeight;
+        %tmp.33 = invoke %tmp.31 %tmp.32();
+        %tmp.34 = sub %tmp.29 %tmp.33;
+        %tmp.35 = mul %tmp.26 %tmp.34;
+        %tmp.37 = getv ? :mPhone;
+        invoke %tmp.14 %tmp.15(%tmp.25, %tmp.35, %tmp.37);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 38 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_28_26_44_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_28_26_44_4_stop" ]
+        %text.1 = local;
+        %tmp.38 = "ENSURE HELP\nIS ON THE WAY\nBEFORE STARTING\nCPR";
+        lputv %text.1 %tmp.38;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 39 8 ]
+        %tmp.39 = lgetv %dc;
+        %tmp.40 = getv function %tmp.39 :setColor;
+        %tmp.41 = getm $.Toybox.Graphics;
+        %tmp.42 = getv %tmp.41 :COLOR_BLACK;
+        %tmp.43 = getm $.Toybox.Graphics;
+        %tmp.44 = getv %tmp.43 :COLOR_TRANSPARENT;
+        invoke %tmp.39 %tmp.40(%tmp.42, %tmp.44);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 40 8 ]
+        %tmp.45 = lgetv %dc;
+        %tmp.46 = getv function %tmp.45 :drawText;
+        %tmp.47 = 0.5;
+        %tmp.48 = lgetv %dc;
+        %tmp.49 = getv function %tmp.48 :getWidth;
+        %tmp.50 = invoke %tmp.48 %tmp.49();
+        %tmp.51 = mul %tmp.47 %tmp.50;
+        %tmp.52 = 2;
+        %tmp.53 = add %tmp.51 %tmp.52;
+        %tmp.54 = 0.666;
+        %tmp.55 = lgetv %dc;
+        %tmp.56 = getv function %tmp.55 :getHeight;
+        %tmp.57 = invoke %tmp.55 %tmp.56();
+        %tmp.58 = mul %tmp.54 %tmp.57;
+        %tmp.59 = 2;
+        %tmp.60 = add %tmp.58 %tmp.59;
+        %tmp.61 = getm $.Toybox.Graphics;
+        %tmp.62 = getv %tmp.61 :FONT_TINY;
+        %tmp.64 = lgetv %text.1;
+        %tmp.66 = getv ? :CC;
+        invoke %tmp.45 %tmp.46(%tmp.53, %tmp.60, %tmp.62, %tmp.64, %tmp.66);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 41 2 ]
+        %tmp.67 = lgetv %dc;
+        %tmp.68 = getv function %tmp.67 :setColor;
+        %tmp.69 = getm $.Toybox.Graphics;
+        %tmp.70 = getv %tmp.69 :COLOR_WHITE;
+        %tmp.71 = getm $.Toybox.Graphics;
+        %tmp.72 = getv %tmp.71 :COLOR_TRANSPARENT;
+        invoke %tmp.67 %tmp.68(%tmp.70, %tmp.72);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 42 8 ]
+        %tmp.73 = lgetv %dc;
+        %tmp.74 = getv function %tmp.73 :drawText;
+        %tmp.75 = 0.5;
+        %tmp.76 = lgetv %dc;
+        %tmp.77 = getv function %tmp.76 :getWidth;
+        %tmp.78 = invoke %tmp.76 %tmp.77();
+        %tmp.79 = mul %tmp.75 %tmp.78;
+        %tmp.80 = 0.666;
+        %tmp.81 = lgetv %dc;
+        %tmp.82 = getv function %tmp.81 :getHeight;
+        %tmp.83 = invoke %tmp.81 %tmp.82();
+        %tmp.84 = mul %tmp.80 %tmp.83;
+        %tmp.85 = getm $.Toybox.Graphics;
+        %tmp.86 = getv %tmp.85 :FONT_TINY;
+        %tmp.88 = lgetv %text.1;
+        %tmp.90 = getv ? :CC;
+        invoke %tmp.73 %tmp.74(%tmp.79, %tmp.84, %tmp.86, %tmp.88, %tmp.90);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_28_26_44_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 49; ]
+    function onHide() {
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 56; ]
+class OpeningViewDelegate extends WatchUi.BehaviorDelegate{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 56; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 56; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 58; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_58_22_60_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 59 2 ]
+        %tmp.1 = getm $.Toybox.WatchUi;
+        %tmp.2 = getv %tmp.1 :BehaviorDelegate;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_58_22_60_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 62; ]
+    function onBack() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_62_21_64_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 63 2 ]
+        %tmp.1 = true;
+        ret %tmp.1;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_62_21_64_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 66; ]
+    function onSelect() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_66_23_71_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 67 5 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_66_23_71_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_66_23_71_4_stop" ]
+        %view.1 = local;
+        %tmp.4 = getv ? :CPRView;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %view.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 68 5 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_66_23_71_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_66_23_71_4_stop" ]
+        %del.2 = local;
+        %tmp.8 = getv ? :CPRViewDelegate;
+        %tmp.5 = newc %tmp.8 ();
+        lputv %del.2 %tmp.5;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 69 2 ]
+        %tmp.9 = getm $.Toybox.WatchUi;
+        %tmp.10 = getv function %tmp.9 :switchToView;
+        %tmp.12 = lgetv %view.1;
+        %tmp.14 = lgetv %del.2;
+        %tmp.15 = getm $.Toybox.WatchUi;
+        %tmp.16 = getv %tmp.15 :SLIDE_LEFT;
+        invoke %tmp.9 %tmp.10(%tmp.12, %tmp.14, %tmp.16);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc" 70 2 ]
+        %tmp.17 = true;
+        ret %tmp.17;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_OpeningView_mc_66_23_71_4_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/OpeningView.mc"; @line = 1; ]
+<init> {
+}

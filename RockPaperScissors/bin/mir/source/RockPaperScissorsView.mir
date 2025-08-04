@@ -1,0 +1,57 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 2; ]
+import Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 3; ]
+import Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 4; ]
+import Toybox.System;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 6; ]
+class RockPaperScissorsView extends WatchUi.View{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 8; @position = 12; ]
+    protected
+    var fDisplayMachine as DisplayMachine or Null = null;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 10; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_RockPaperScissorsView_mc_10_26_12_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc" 11 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_RockPaperScissorsView_mc_10_26_12_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 15; ]
+    function onLayout(dc as Dc) as Void {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 22; ]
+    function onShow() as Void {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 26; ]
+    function onUpdate(dc as Dc) as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_RockPaperScissorsView_mc_26_40_29_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc" 27 2 ]
+        %tmp.2 = getv ? :Gr;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc" 28 2 ]
+        %tmp.7 = getv ? :DisplayMachine;
+        %tmp.8 = getv function %tmp.7 :onUpdate;
+        %tmp.10 = lgetv %dc;
+        invoke %tmp.7 %tmp.8(%tmp.10);
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_RockPaperScissorsView_mc_26_40_29_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 34; ]
+    function onHide() as Void {
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/RockPaperScissorsView.mc"; @line = 1; ]
+<init> {
+}

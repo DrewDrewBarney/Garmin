@@ -1,0 +1,1539 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 1; ]
+using Toybox.Time;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 2; ]
+using Toybox.Timer;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 3; ]
+using Toybox.System;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 4; ]
+using Toybox.Attention;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 5; ]
+using Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 6; ]
+using Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 10; ]
+module AlertCentre {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 10; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 12 7 ]
+        %tmp.1 = newd 5;
+        %tmp.3 = const :metronome;
+        %tmp.4 = "metronome";
+        %tmp.5 = dup %tmp.1;
+        %tmp.6 = aputv %tmp.5 %tmp.3 %tmp.4;
+        %tmp.8 = const :eventMessage;
+        %tmp.9 = "eventMessage";
+        %tmp.10 = dup %tmp.6;
+        %tmp.11 = aputv %tmp.10 %tmp.8 %tmp.9;
+        %tmp.13 = const :tonicMessage;
+        %tmp.14 = "tonicMessage";
+        %tmp.15 = dup %tmp.11;
+        %tmp.16 = aputv %tmp.15 %tmp.13 %tmp.14;
+        %tmp.18 = const :tooHigh;
+        %tmp.19 = "tooHigh";
+        %tmp.20 = dup %tmp.16;
+        %tmp.21 = aputv %tmp.20 %tmp.18 %tmp.19;
+        %tmp.23 = const :tooLow;
+        %tmp.24 = "tooLow";
+        %tmp.25 = dup %tmp.21;
+        %tmp.26 = aputv %tmp.25 %tmp.23 %tmp.24;
+        putv self :ALERT_IDS %tmp.26;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 18 5 ]
+        %tmp.30 = getv ? :Alerts;
+        %tmp.27 = newc %tmp.30 ();
+        putv self :mmAlerts %tmp.27;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 19 5 ]
+        %tmp.34 = getv ? :Metronome;
+        %tmp.31 = newc %tmp.34 ();
+        putv self :mmMetronome %tmp.31;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 12; @position = 7; ]
+    const ALERT_IDS;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 18; @position = 5; ]
+    var mmAlerts;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 19; @position = 5; ]
+    var mmMetronome;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 23; ]
+    function eventMessage(duration, attributes) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_23_44_25_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 24 2 ]
+        %tmp.2 = getv ? :mmAlerts;
+        %tmp.3 = getv function %tmp.2 :addFirst;
+        %tmp.7 = getv ? :Alert;
+        %tmp.9 = const :eventMessage;
+        %tmp.10 = 1;
+        %tmp.12 = lgetv %duration;
+        %tmp.14 = lgetv %duration;
+        %tmp.16 = const :none;
+        %tmp.18 = lgetv %attributes;
+        %tmp.4 = newc %tmp.7 (%tmp.9, %tmp.10, %tmp.12, %tmp.14, %tmp.16, %tmp.18);
+        invoke %tmp.2 %tmp.3(%tmp.4);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_23_44_25_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 27; ]
+    function tonicMessage(duration, attributes) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_27_44_32_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 29 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_29_2_31_2_if_stmt:
+        %tmp.2 = getv ? :mmAlerts;
+        %tmp.3 = getv function %tmp.2 :exists;
+        %tmp.5 = const :tonicMessage;
+        %tmp.6 = invoke %tmp.2 %tmp.3(%tmp.5);
+        %tmp.7 = not %tmp.6;
+        bf %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_29_2_31_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_29_2_31_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_29_38_31_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 30 3 ]
+        %tmp.9 = getv ? :mmAlerts;
+        %tmp.10 = getv function %tmp.9 :addFirst;
+        %tmp.14 = getv ? :Alert;
+        %tmp.16 = const :tonicMessage;
+        %tmp.17 = 1;
+        %tmp.19 = lgetv %duration;
+        %tmp.21 = lgetv %duration;
+        %tmp.23 = const :none;
+        %tmp.25 = lgetv %attributes;
+        %tmp.11 = newc %tmp.14 (%tmp.16, %tmp.17, %tmp.19, %tmp.21, %tmp.23, %tmp.25);
+        invoke %tmp.9 %tmp.10(%tmp.11);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_29_38_31_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_29_2_31_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_29_2_31_2_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_27_44_32_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 78; ]
+    function startMetronome() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_78_26_80_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 79 2 ]
+        %tmp.2 = getv ? :mmMetronome;
+        %tmp.3 = getv function %tmp.2 :start;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_78_26_80_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 83; ]
+    function stopMetronome() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_83_25_85_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 84 2 ]
+        %tmp.2 = getv ? :mmMetronome;
+        %tmp.3 = getv function %tmp.2 :stop;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_83_25_85_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 87; ]
+    function tick() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_87_16_89_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 88 2 ]
+        %tmp.2 = getv ? :mmAlerts;
+        %tmp.3 = getv function %tmp.2 :tick;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_87_16_89_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 96; ]
+    class Metronome{
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 96; ]
+        <init> {
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 96; ]
+        static
+        <init> {
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 98; @position = 14; ]
+        private
+        var mMetronomeTimer;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 100; ]
+        function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_100_23_103_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 101 3 ]
+            %tmp.3 = getm $.Toybox.Timer;
+            %tmp.4 = getv function ? %tmp.3 :Timer;
+            %tmp.1 = newc %tmp.4 ();
+            putv self :mMetronomeTimer %tmp.1;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_100_23_103_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 108; ]
+        function start() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_108_18_112_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 110 3 ]
+            %tmp.2 = getv ? :mMetronomeTimer;
+            %tmp.3 = getv function %tmp.2 :start;
+            %tmp.4 = self;
+            %tmp.5 = getv function %tmp.4 :method;
+            %tmp.7 = const :tick;
+            %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+            %tmp.10 = getv ? :CPR_PERIOD;
+            %tmp.11 = true;
+            invoke %tmp.2 %tmp.3(%tmp.8, %tmp.10, %tmp.11);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 111 3 ]
+            %tmp.12 = getm $.Toybox.System;
+            %tmp.13 = getv function %tmp.12 :println;
+            %tmp.14 = "metronome started.";
+            invoke %tmp.12 %tmp.13(%tmp.14);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_108_18_112_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 114; ]
+        function tick() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_114_17_128_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 115 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_3_117_3_if_stmt:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_7_115_58_begin:
+            %tmp.2 = getm $.Toybox.Attention;
+            %tmp.4 = const :playTone;
+            %tmp.5 = canhazplz %tmp.2 %tmp.4;
+            bf %tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_3_117_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_34_115_58_true:
+            %tmp.7 = getv ? :mmAlerts;
+            %tmp.8 = getv function %tmp.7 :castingShadow;
+            %tmp.9 = invoke %tmp.7 %tmp.8();
+            %tmp.10 = not %tmp.9;
+            push %tmp.10;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_34_115_58_end:
+            %tmp.11 = phi [%tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_7_115_58_begin] [%tmp.10 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_34_115_58_true] [%tmp.11 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_34_115_58_end];
+            bf %tmp.11 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_3_117_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_3_117_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_60_117_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 116 4 ]
+            %tmp.12 = getm $.Toybox.Attention;
+            %tmp.13 = getv function %tmp.12 :playTone;
+            %tmp.14 = getm $.Toybox.Attention;
+            %tmp.15 = getv %tmp.14 :TONE_LOUD_BEEP;
+            invoke %tmp.12 %tmp.13(%tmp.15);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_60_117_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_3_117_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_115_3_117_3_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 119 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_119_3_121_3_if_stmt:
+            %tmp.17 = getm $.Toybox.Attention;
+            %tmp.19 = const :vibrate;
+            %tmp.20 = canhazplz %tmp.17 %tmp.19;
+            bf %tmp.20 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_119_3_121_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_119_3_121_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_119_30_121_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 120 4 ]
+            %tmp.21 = getm $.Toybox.Attention;
+            %tmp.22 = getv function %tmp.21 :vibrate;
+            %tmp.23 = newa 1;
+            %tmp.26 = getm $.Toybox.Attention;
+            %tmp.27 = getv function ? %tmp.26 :VibeProfile;
+            %tmp.28 = 100;
+            %tmp.29 = 5;
+            %tmp.24 = newc %tmp.27 (%tmp.28, %tmp.29);
+            %tmp.30 = dup %tmp.23;
+            %tmp.31 = aputv %tmp.30 0 %tmp.24;
+            invoke %tmp.21 %tmp.22(%tmp.31);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_119_30_121_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_119_3_121_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_119_3_121_3_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 123 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_3_125_3_if_stmt:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_7_123_63_begin:
+            %tmp.33 = getm $.Toybox.Attention;
+            %tmp.35 = const :backlight;
+            %tmp.36 = canhazplz %tmp.33 %tmp.35;
+            bf %tmp.36 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_3_125_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_35_123_63_true:
+            %tmp.37 = getm $.Toybox.System;
+            %tmp.38 = getv function %tmp.37 :getDeviceSettings;
+            %tmp.39 = invoke %tmp.37 %tmp.38();
+            %tmp.40 = getv %tmp.39 :requiresBurnInProtection;
+            %tmp.41 = not %tmp.40;
+            push %tmp.41;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_35_123_63_end:
+            %tmp.42 = phi [%tmp.36 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_7_123_63_begin] [%tmp.41 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_35_123_63_true] [%tmp.42 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_35_123_63_end];
+            bf %tmp.42 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_3_125_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_3_125_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_88_125_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 124 4 ]
+            %tmp.43 = getm $.Toybox.Attention;
+            %tmp.44 = getv function %tmp.43 :backlight;
+            %tmp.45 = true;
+            invoke %tmp.43 %tmp.44(%tmp.45);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_88_125_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_3_125_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_123_3_125_3_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 127 3 ]
+            %tmp.47 = getv ? :mmAlerts;
+            %tmp.48 = getv function %tmp.47 :startTime;
+            invoke %tmp.47 %tmp.48();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_114_17_128_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 131; ]
+        function stop() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_131_17_134_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 132 3 ]
+            %tmp.2 = getv ? :mMetronomeTimer;
+            %tmp.3 = getv function %tmp.2 :stop;
+            invoke %tmp.2 %tmp.3();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 133 3 ]
+            %tmp.4 = getm $.Toybox.System;
+            %tmp.5 = getv function %tmp.4 :println;
+            %tmp.6 = "metronome stopped";
+            invoke %tmp.4 %tmp.5(%tmp.6);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_131_17_134_2_stop:
+        }
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 144; ]
+    class Alerts{
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 144; ]
+        <init> {
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 144; ]
+        static
+        <init> {
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 145; @position = 6; ]
+        var mCurrentAlert;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 146; @position = 6; ]
+        var mStartOfAlertsTime;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 148; @position = 14; ]
+        private
+        var mAlerts;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 149; @position = 14; ]
+        private
+        var mInShadow;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 151; ]
+        function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_151_23_154_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 152 3 ]
+            %tmp.1 = newa 0;
+            putv self :mAlerts %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 153 3 ]
+            %tmp.2 = self;
+            %tmp.3 = getv function %tmp.2 :startTime;
+            invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_151_23_154_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 156; ]
+        function startTime() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_156_22_158_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 157 3 ]
+            %tmp.1 = getm $.Toybox.System;
+            %tmp.2 = getv function %tmp.1 :getTimer;
+            %tmp.3 = invoke %tmp.1 %tmp.2();
+            putv self :mStartOfAlertsTime %tmp.3;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_156_22_158_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 160; ]
+        function add(alert) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_160_21_163_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 161 3 ]
+            %tmp.1 = lgetv %alert;
+            %tmp.2 = lgetv %self;
+            %tmp.3 = getv function %tmp.2 :weak;
+            %tmp.4 = invoke %tmp.2 %tmp.3();
+            putv %tmp.1 :mParent %tmp.4;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 162 3 ]
+            %tmp.6 = getv ? :mAlerts;
+            %tmp.7 = getv function %tmp.6 :add;
+            %tmp.9 = lgetv %alert;
+            invoke %tmp.6 %tmp.7(%tmp.9);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_160_21_163_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 165; ]
+        function addFirst(alert) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_165_26_168_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 166 3 ]
+            %tmp.1 = lgetv %alert;
+            %tmp.2 = lgetv %self;
+            %tmp.3 = getv function %tmp.2 :weak;
+            %tmp.4 = invoke %tmp.2 %tmp.3();
+            putv %tmp.1 :mParent %tmp.4;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 167 3 ]
+            %tmp.5 = newa 1;
+            %tmp.7 = lgetv %alert;
+            %tmp.8 = dup %tmp.5;
+            %tmp.9 = aputv %tmp.8 0 %tmp.7;
+            %tmp.10 = getv function %tmp.9 :addAll;
+            %tmp.12 = getv ? :mAlerts;
+            %tmp.13 = invoke %tmp.9 %tmp.10(%tmp.12);
+            putv self :mAlerts %tmp.13;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_165_26_168_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 170; ]
+        function exists(id) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_170_21_178_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 171 3 ]
+            for @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_init:
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_end" ]
+            %i.1 = local;
+            %tmp.1 = 0;
+            lputv %i.1 %tmp.1;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_test:
+            %tmp.3 = lgetv %i.1;
+            %tmp.5 = getv ? :mAlerts;
+            %tmp.6 = getv function %tmp.5 :size;
+            %tmp.7 = invoke %tmp.5 %tmp.6();
+            %tmp.8 = lt %tmp.3 %tmp.7;
+            bf %tmp.8 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_44_176_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 172 4 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_44_176_3_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_44_176_3_stop" ]
+            %alert.2 = local;
+            %tmp.10 = getv ? :mAlerts;
+            %tmp.12 = lgetv %i.1;
+            %tmp.13 = agetv %tmp.10 %tmp.12;
+            lputv %alert.2 %tmp.13;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 173 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_173_4_175_4_if_stmt:
+            %tmp.14 = lgetv %alert.2;
+            %tmp.15 = getv %tmp.14 :mID;
+            %tmp.17 = lgetv %id;
+            %tmp.18 = eq %tmp.15 %tmp.17;
+            bf %tmp.18 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_173_4_175_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_173_4_175_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_173_24_175_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 174 5 ]
+            %tmp.19 = true;
+            ret %tmp.19;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_173_24_175_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_173_4_175_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_173_4_175_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_44_176_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 171 ]
+            %tmp.22 = lgetv %i.1;
+            %tmp.23 = add %tmp.22 1;
+            lputv %i.1 %tmp.23;
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_171_3_176_3_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 177 3 ]
+            %tmp.24 = false;
+            ret %tmp.24;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_170_21_178_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 180; ]
+        function remove(id) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_180_21_188_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 181 3 ]
+            for @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_init:
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_end" ]
+            %i.1 = local;
+            %tmp.1 = 0;
+            lputv %i.1 %tmp.1;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_test:
+            %tmp.3 = lgetv %i.1;
+            %tmp.5 = getv ? :mAlerts;
+            %tmp.6 = getv function %tmp.5 :size;
+            %tmp.7 = invoke %tmp.5 %tmp.6();
+            %tmp.8 = lt %tmp.3 %tmp.7;
+            bf %tmp.8 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_44_187_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 182 4 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_44_187_3_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_44_187_3_stop" ]
+            %alert.2 = local;
+            %tmp.10 = getv ? :mAlerts;
+            %tmp.12 = lgetv %i.1;
+            %tmp.13 = agetv %tmp.10 %tmp.12;
+            lputv %alert.2 %tmp.13;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 183 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_183_4_186_4_if_stmt:
+            %tmp.14 = lgetv %alert.2;
+            %tmp.15 = getv %tmp.14 :mID;
+            %tmp.17 = lgetv %id;
+            %tmp.18 = eq %tmp.15 %tmp.17;
+            bf %tmp.18 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_183_4_186_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_183_4_186_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_183_24_186_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 184 5 ]
+            %tmp.20 = getv ? :mAlerts;
+            %tmp.21 = getv function %tmp.20 :remove;
+            %tmp.23 = lgetv %alert.2;
+            invoke %tmp.20 %tmp.21(%tmp.23);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 185 5 ]
+            ret ?;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_183_24_186_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_183_4_186_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_183_4_186_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_44_187_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 181 ]
+            %tmp.26 = lgetv %i.1;
+            %tmp.27 = add %tmp.26 1;
+            lputv %i.1 %tmp.27;
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_181_3_187_3_for_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_180_21_188_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 191; ]
+        function tick() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_191_17_203_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 192 3 ]
+            %tmp.1 = false;
+            putv self :mInShadow %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 193 3 ]
+            for @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_init:
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_end" ]
+            %i.1 = local;
+            %tmp.2 = 0;
+            lputv %i.1 %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_test:
+            %tmp.4 = lgetv %i.1;
+            %tmp.6 = getv ? :mAlerts;
+            %tmp.7 = getv function %tmp.6 :size;
+            %tmp.8 = invoke %tmp.6 %tmp.7();
+            %tmp.9 = lt %tmp.4 %tmp.8;
+            bf %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_45_201_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 194 4 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_45_201_3_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_45_201_3_stop" ]
+            %alert.2 = local;
+            %tmp.11 = getv ? :mAlerts;
+            %tmp.13 = lgetv %i.1;
+            %tmp.14 = agetv %tmp.11 %tmp.13;
+            lputv %alert.2 %tmp.14;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 195 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_4_200_4_if_stmt:
+            %tmp.15 = lgetv %alert.2;
+            %tmp.16 = getv function %tmp.15 :finished;
+            %tmp.17 = invoke %tmp.15 %tmp.16();
+            bf %tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_4_200_4_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_4_200_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_25_197_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 196 5 ]
+            %tmp.19 = getv ? :mAlerts;
+            %tmp.20 = getv function %tmp.19 :remove;
+            %tmp.22 = lgetv %alert.2;
+            invoke %tmp.19 %tmp.20(%tmp.22);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_25_197_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_4_200_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_4_200_4_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_197_11_200_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 198 5 ]
+            %tmp.23 = lgetv %alert.2;
+            %tmp.24 = getv function %tmp.23 :tick;
+            %tmp.26 = getv ? :mInShadow;
+            %tmp.27 = invoke %tmp.23 %tmp.24(%tmp.26);
+            putv self :mInShadow %tmp.27;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_197_11_200_4_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_195_4_200_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_45_201_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 193 ]
+            %tmp.30 = lgetv %i.1;
+            %tmp.31 = add %tmp.30 1;
+            lputv %i.1 %tmp.31;
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_193_3_201_3_for_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_191_17_203_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 205; ]
+        function castingShadow() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_205_26_207_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 206 3 ]
+            %tmp.2 = getv ? :mInShadow;
+            ret %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_205_26_207_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 209; ]
+        function toString() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_209_21_216_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 210 3 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_209_21_216_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_209_21_216_2_stop" ]
+            %result.1 = local;
+            %tmp.1 = "";
+            lputv %result.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 211 3 ]
+            for @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_init:
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_end" ]
+            %i.2 = local;
+            %tmp.2 = 0;
+            lputv %i.2 %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_test:
+            %tmp.4 = lgetv %i.2;
+            %tmp.6 = getv ? :mAlerts;
+            %tmp.7 = getv function %tmp.6 :size;
+            %tmp.8 = invoke %tmp.6 %tmp.7();
+            %tmp.9 = lt %tmp.4 %tmp.8;
+            bf %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_45_214_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 212 4 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_45_214_3_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_45_214_3_stop" ]
+            %alert.3 = local;
+            %tmp.11 = getv ? :mAlerts;
+            %tmp.13 = lgetv %i.2;
+            %tmp.14 = agetv %tmp.11 %tmp.13;
+            lputv %alert.3 %tmp.14;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 213 4 ]
+            %tmp.15 = lgetv %result.1;
+            %tmp.17 = getv ? :ALERT_IDS;
+            %tmp.18 = lgetv %alert.3;
+            %tmp.19 = getv %tmp.18 :mID;
+            %tmp.20 = agetv %tmp.17 %tmp.19;
+            %tmp.21 = " ";
+            %tmp.22 = add %tmp.20 %tmp.21;
+            %tmp.23 = add %tmp.15 %tmp.22;
+            lputv %result.1 %tmp.23;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_45_214_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 211 ]
+            %tmp.26 = lgetv %i.2;
+            %tmp.27 = add %tmp.26 1;
+            lputv %i.2 %tmp.27;
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_211_3_214_3_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 215 3 ]
+            %tmp.29 = lgetv %result.1;
+            ret %tmp.29;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_209_21_216_2_stop:
+        }
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 230; ]
+    class Alert{
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 230; ]
+        <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 251 14 ]
+            %tmp.30 = getm $.Toybox.Graphics;
+            %tmp.31 = getv %tmp.30 :FONT_LARGE;
+            putv self :mFont %tmp.31;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 253 14 ]
+            %tmp.32 = getm $.Toybox.Graphics;
+            %tmp.33 = getv %tmp.32 :COLOR_BLACK;
+            putv self :mForeCol %tmp.33;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 254 14 ]
+            %tmp.34 = getm $.Toybox.Graphics;
+            %tmp.35 = getv %tmp.34 :COLOR_WHITE;
+            putv self :mBackCol %tmp.35;
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 230; ]
+        static
+        <init> {
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 231; @position = 6; ]
+        var mID;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 232; @position = 6; ]
+        var mParent;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 235; @position = 14; ]
+        private
+        var mInShadow = false;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 236; @position = 14; ]
+        private
+        var mStartTime = 0;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 239; @position = 14; ]
+        private
+        var mCount = 0;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 240; @position = 14; ]
+        private
+        var mPeriod = 0;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 241; @position = 14; ]
+        private
+        var mDuty = 0;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 242; @position = 14; ]
+        private
+        var mShadowType = :none;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 244; @position = 14; ]
+        private
+        var mBacklight = null;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 245; @position = 14; ]
+        private
+        var mTone = null;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 246; @position = 14; ]
+        private
+        var mVibrationStrength = null;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 248; @position = 14; ]
+        private
+        var mImageHandle = null;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 250; @position = 14; ]
+        private
+        var mMessage = null;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 251; @position = 14; ]
+        private
+        var mFont;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 252; @position = 14; ]
+        private
+        var mPadding = 0;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 253; @position = 14; ]
+        private
+        var mForeCol;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 254; @position = 14; ]
+        private
+        var mBackCol;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 255; @position = 14; ]
+        private
+        var mPulsePeriod = 10e10;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 256; @position = 14; ]
+        private
+        var mPulseAmplitude = 0;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 257; @position = 14; ]
+        private
+        var mPulsePhase;
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 261; ]
+        function initialize(id, count, period, duty, shadowType, attributes) as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_261_70_284_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 264 3 ]
+            %tmp.2 = lgetv %id;
+            putv self :mID %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 265 3 ]
+            %tmp.4 = lgetv %count;
+            putv self :mCount %tmp.4;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 266 3 ]
+            %tmp.6 = lgetv %period;
+            putv self :mPeriod %tmp.6;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 267 3 ]
+            %tmp.8 = lgetv %duty;
+            putv self :mDuty %tmp.8;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 268 3 ]
+            %tmp.10 = lgetv %shadowType;
+            putv self :mShadowType %tmp.10;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 271 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_271_3_271_77_if_stmt:
+            %tmp.12 = lgetv %attributes;
+            %tmp.14 = const :backlight;
+            %tmp.15 = agetv %tmp.12 %tmp.14;
+            %tmp.16 = null;
+            %tmp.17 = ne %tmp.15 %tmp.16;
+            bf %tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_271_3_271_77_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_271_3_271_77_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_271_38_271_77_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 271 40 ]
+            %tmp.19 = lgetv %attributes;
+            %tmp.21 = const :backlight;
+            %tmp.22 = agetv %tmp.19 %tmp.21;
+            putv self :mBacklight %tmp.22;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_271_38_271_77_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_271_3_271_77_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_271_3_271_77_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 272 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_272_3_272_62_if_stmt:
+            %tmp.24 = lgetv %attributes;
+            %tmp.26 = const :tone;
+            %tmp.27 = agetv %tmp.24 %tmp.26;
+            %tmp.28 = null;
+            %tmp.29 = ne %tmp.27 %tmp.28;
+            bf %tmp.29 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_272_3_272_62_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_272_3_272_62_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_272_33_272_62_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 272 35 ]
+            %tmp.31 = lgetv %attributes;
+            %tmp.33 = const :tone;
+            %tmp.34 = agetv %tmp.31 %tmp.33;
+            putv self :mTone %tmp.34;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_272_33_272_62_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_272_3_272_62_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_272_3_272_62_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 273 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_273_3_273_93_if_stmt:
+            %tmp.36 = lgetv %attributes;
+            %tmp.38 = const :vibrationStrength;
+            %tmp.39 = agetv %tmp.36 %tmp.38;
+            bf %tmp.39 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_273_3_273_93_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_273_3_273_93_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_273_38_273_93_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 273 40 ]
+            %tmp.41 = lgetv %attributes;
+            %tmp.43 = const :vibrationStrength;
+            %tmp.44 = agetv %tmp.41 %tmp.43;
+            putv self :mVibrationStrength %tmp.44;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_273_38_273_93_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_273_3_273_93_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_273_3_273_93_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 274 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_274_3_274_63_if_stmt:
+            %tmp.46 = lgetv %attributes;
+            %tmp.48 = const :message;
+            %tmp.49 = agetv %tmp.46 %tmp.48;
+            bf %tmp.49 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_274_3_274_63_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_274_3_274_63_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_274_28_274_63_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 274 30 ]
+            %tmp.51 = lgetv %attributes;
+            %tmp.53 = const :message;
+            %tmp.54 = agetv %tmp.51 %tmp.53;
+            putv self :mMessage %tmp.54;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_274_28_274_63_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_274_3_274_63_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_274_3_274_63_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 275 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_275_3_275_54_if_stmt:
+            %tmp.56 = lgetv %attributes;
+            %tmp.58 = const :font;
+            %tmp.59 = agetv %tmp.56 %tmp.58;
+            bf %tmp.59 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_275_3_275_54_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_275_3_275_54_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_275_25_275_54_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 275 27 ]
+            %tmp.61 = lgetv %attributes;
+            %tmp.63 = const :font;
+            %tmp.64 = agetv %tmp.61 %tmp.63;
+            putv self :mFont %tmp.64;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_275_25_275_54_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_275_3_275_54_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_275_3_275_54_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 276 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_276_3_276_68_if_stmt:
+            %tmp.66 = lgetv %attributes;
+            %tmp.68 = const :foreCol;
+            %tmp.69 = agetv %tmp.66 %tmp.68;
+            %tmp.70 = 0;
+            %tmp.71 = ne %tmp.69 %tmp.70;
+            bf %tmp.71 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_276_3_276_68_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_276_3_276_68_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_276_33_276_68_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 276 35 ]
+            %tmp.73 = lgetv %attributes;
+            %tmp.75 = const :foreCol;
+            %tmp.76 = agetv %tmp.73 %tmp.75;
+            putv self :mForeCol %tmp.76;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_276_33_276_68_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_276_3_276_68_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_276_3_276_68_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 277 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_277_3_277_68_if_stmt:
+            %tmp.78 = lgetv %attributes;
+            %tmp.80 = const :backCol;
+            %tmp.81 = agetv %tmp.78 %tmp.80;
+            %tmp.82 = 0;
+            %tmp.83 = ne %tmp.81 %tmp.82;
+            bf %tmp.83 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_277_3_277_68_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_277_3_277_68_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_277_33_277_68_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 277 35 ]
+            %tmp.85 = lgetv %attributes;
+            %tmp.87 = const :backCol;
+            %tmp.88 = agetv %tmp.85 %tmp.87;
+            putv self :mBackCol %tmp.88;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_277_33_277_68_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_277_3_277_68_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_277_3_277_68_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 278 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_278_3_278_63_if_stmt:
+            %tmp.90 = lgetv %attributes;
+            %tmp.92 = const :padding;
+            %tmp.93 = agetv %tmp.90 %tmp.92;
+            bf %tmp.93 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_278_3_278_63_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_278_3_278_63_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_278_28_278_63_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 278 30 ]
+            %tmp.95 = lgetv %attributes;
+            %tmp.97 = const :padding;
+            %tmp.98 = agetv %tmp.95 %tmp.97;
+            putv self :mPadding %tmp.98;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_278_28_278_63_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_278_3_278_63_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_278_3_278_63_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 279 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_279_3_279_75_if_stmt:
+            %tmp.100 = lgetv %attributes;
+            %tmp.102 = const :pulsePeriod;
+            %tmp.103 = agetv %tmp.100 %tmp.102;
+            bf %tmp.103 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_279_3_279_75_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_279_3_279_75_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_279_32_279_75_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 279 34 ]
+            %tmp.105 = lgetv %attributes;
+            %tmp.107 = const :pulsePeriod;
+            %tmp.108 = agetv %tmp.105 %tmp.107;
+            putv self :mPulsePeriod %tmp.108;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_279_32_279_75_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_279_3_279_75_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_279_3_279_75_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 280 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_280_3_280_84_if_stmt:
+            %tmp.110 = lgetv %attributes;
+            %tmp.112 = const :pulseAmplitude;
+            %tmp.113 = agetv %tmp.110 %tmp.112;
+            bf %tmp.113 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_280_3_280_84_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_280_3_280_84_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_280_35_280_84_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 280 37 ]
+            %tmp.115 = lgetv %attributes;
+            %tmp.117 = const :pulseAmplitude;
+            %tmp.118 = agetv %tmp.115 %tmp.117;
+            putv self :mPulseAmplitude %tmp.118;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_280_35_280_84_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_280_3_280_84_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_280_3_280_84_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 281 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_281_3_281_72_if_stmt:
+            %tmp.120 = lgetv %attributes;
+            %tmp.122 = const :pulsePhase;
+            %tmp.123 = agetv %tmp.120 %tmp.122;
+            bf %tmp.123 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_281_3_281_72_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_281_3_281_72_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_281_31_281_72_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 281 33 ]
+            %tmp.125 = lgetv %attributes;
+            %tmp.127 = const :pulsePhase;
+            %tmp.128 = agetv %tmp.125 %tmp.127;
+            putv self :mPulsePhase %tmp.128;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_281_31_281_72_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_281_3_281_72_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_281_3_281_72_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 282 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_282_3_282_63_if_stmt:
+            %tmp.130 = lgetv %attributes;
+            %tmp.132 = const :image;
+            %tmp.133 = agetv %tmp.130 %tmp.132;
+            bf %tmp.133 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_282_3_282_63_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_282_3_282_63_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_282_26_282_63_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 282 28 ]
+            %tmp.135 = lgetv %attributes;
+            %tmp.137 = const :image;
+            %tmp.138 = agetv %tmp.135 %tmp.137;
+            putv self :mImageHandle %tmp.138;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_282_26_282_63_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_282_3_282_63_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_282_3_282_63_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_261_70_284_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 289; ]
+        function start(inShadow) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_289_26_325_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 290 3 ]
+            %tmp.1 = getm $.Toybox.System;
+            %tmp.2 = getv function %tmp.1 :getTimer;
+            %tmp.3 = invoke %tmp.1 %tmp.2();
+            putv self :mStartTime %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 292 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_292_3_323_3_if_stmt:
+            %tmp.5 = lgetv %inShadow;
+            bf %tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_292_3_323_3_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_292_3_323_3_if_true:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_292_3_323_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_292_3_323_3_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_294_10_323_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 296 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_296_4_300_4_if_stmt:
+            %tmp.7 = getv ? :mBacklight;
+            bf %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_296_4_300_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_296_4_300_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_296_19_300_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 297 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_297_5_299_5_if_stmt:
+            %tmp.9 = getm $.Toybox.Attention;
+            %tmp.11 = const :backlight;
+            %tmp.12 = canhazplz %tmp.9 %tmp.11;
+            bf %tmp.12 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_297_5_299_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_297_5_299_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_297_34_299_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 298 6 ]
+            %tmp.13 = getm $.Toybox.Attention;
+            %tmp.14 = getv function %tmp.13 :backlight;
+            %tmp.16 = getv ? :mBacklight;
+            invoke %tmp.13 %tmp.14(%tmp.16);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_297_34_299_5_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_297_5_299_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_297_5_299_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_296_19_300_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_296_4_300_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_296_4_300_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 303 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_303_4_307_4_if_stmt:
+            %tmp.18 = getv ? :mTone;
+            %tmp.19 = null;
+            %tmp.20 = ne %tmp.18 %tmp.19;
+            bf %tmp.20 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_303_4_307_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_303_4_307_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_303_22_307_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 304 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_304_5_306_5_if_stmt:
+            %tmp.22 = getm $.Toybox.Attention;
+            %tmp.24 = const :playTone;
+            %tmp.25 = canhazplz %tmp.22 %tmp.24;
+            bf %tmp.25 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_304_5_306_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_304_5_306_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_304_33_306_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 305 6 ]
+            %tmp.26 = getm $.Toybox.Attention;
+            %tmp.27 = getv function %tmp.26 :playTone;
+            %tmp.29 = getv ? :mTone;
+            %tmp.30 = as %tmp.29 { (!Null) };
+            invoke %tmp.26 %tmp.27(%tmp.30);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_304_33_306_5_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_304_5_306_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_304_5_306_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_303_22_307_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_303_4_307_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_303_4_307_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 310 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_310_4_315_4_if_stmt:
+            %tmp.32 = getv ? :mVibrationStrength;
+            bf %tmp.32 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_310_4_315_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_310_4_315_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_310_27_315_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 311 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_311_5_314_5_if_stmt:
+            %tmp.34 = getm $.Toybox.Attention;
+            %tmp.36 = const :vibrate;
+            %tmp.37 = canhazplz %tmp.34 %tmp.36;
+            bf %tmp.37 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_311_5_314_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_311_5_314_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_311_32_314_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 312 6 ]
+            %tmp.38 = getm $.Toybox.Attention;
+            %tmp.39 = getv function %tmp.38 :vibrate;
+            %tmp.40 = newa 1;
+            %tmp.43 = getm $.Toybox.Attention;
+            %tmp.44 = getv function ? %tmp.43 :VibeProfile;
+            %tmp.46 = getv ? :mVibrationStrength;
+            %tmp.48 = getv ? :mDuty;
+            %tmp.41 = newc %tmp.44 (%tmp.46, %tmp.48);
+            %tmp.49 = dup %tmp.40;
+            %tmp.50 = aputv %tmp.49 0 %tmp.41;
+            invoke %tmp.38 %tmp.39(%tmp.50);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_311_32_314_5_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_311_5_314_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_311_5_314_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_310_27_315_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_310_4_315_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_310_4_315_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 318 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_318_4_322_4_if_stmt:
+            %tmp.52 = getv ? :mMessage;
+            bf %tmp.52 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_318_4_322_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_318_4_322_4_if_true:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_318_4_322_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_318_4_322_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_294_10_323_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_292_3_323_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_289_26_325_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 328; ]
+        function tick(inShadow) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_328_25_353_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 330 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_3_347_3_if_stmt:
+            %tmp.1 = self;
+            %tmp.2 = getv function %tmp.1 :inPeriod;
+            %tmp.3 = invoke %tmp.1 %tmp.2();
+            bf %tmp.3 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_3_347_3_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_3_347_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_18_338_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 331 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_331_4_337_4_if_stmt:
+            %tmp.4 = self;
+            %tmp.5 = getv function %tmp.4 :onDuty;
+            %tmp.6 = invoke %tmp.4 %tmp.5();
+            bf %tmp.6 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_331_4_337_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_331_4_337_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_331_17_337_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 332 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_332_5_336_5_if_stmt:
+            %tmp.8 = lgetv %inShadow;
+            %tmp.9 = not %tmp.8;
+            bf %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_332_5_336_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_332_5_336_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_332_19_336_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 333 6 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_333_6_335_6_if_stmt:
+            %tmp.11 = getv ? :mMessage;
+            bf %tmp.11 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_333_6_335_6_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_333_6_335_6_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_333_19_335_6_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 334 7 ]
+            %tmp.12 = getv self :mParent;
+            %tmp.13 = getv function %tmp.12 :get;
+            %tmp.14 = invoke %tmp.12 %tmp.13();
+            %tmp.16 = self;
+            putv %tmp.14 :mCurrentAlert %tmp.16;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_333_19_335_6_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_333_6_335_6_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_333_6_335_6_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_332_19_336_5_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_332_5_336_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_332_5_336_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_331_17_337_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_331_4_337_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_331_4_337_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_18_338_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_3_347_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_3_347_3_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_338_10_347_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 339 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_4_346_4_if_stmt:
+            %tmp.18 = getv ? :mCount;
+            %tmp.19 = null;
+            %tmp.20 = ne %tmp.18 %tmp.19;
+            bf %tmp.20 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_4_346_4_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_4_346_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_23_344_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 340 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_340_5_343_5_if_stmt:
+            %tmp.22 = getv ? :mCount;
+            %tmp.23 = as %tmp.22 { (!Null) };
+            %tmp.24 = 0;
+            %tmp.25 = gt %tmp.23 %tmp.24;
+            bf %tmp.25 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_340_5_343_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_340_5_343_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_340_20_343_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 341 6 ]
+            %tmp.28 = getv ? :mCount;
+            %tmp.29 = as %tmp.28 { (!Null) };
+            %tmp.30 = sub %tmp.29 1;
+            putv self :mCount dup %tmp.30;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 342 6 ]
+            %tmp.31 = self;
+            %tmp.32 = getv function %tmp.31 :start;
+            %tmp.34 = lgetv %inShadow;
+            invoke %tmp.31 %tmp.32(%tmp.34);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_340_20_343_5_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_340_5_343_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_340_5_343_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_23_344_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_4_346_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_4_346_4_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_344_11_346_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 345 5 ]
+            %tmp.35 = self;
+            %tmp.36 = getv function %tmp.35 :start;
+            %tmp.38 = lgetv %inShadow;
+            invoke %tmp.35 %tmp.36(%tmp.38);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_344_11_346_4_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_339_4_346_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_338_10_347_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_330_3_347_3_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 349 3 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_328_25_353_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_328_25_353_2_stop" ]
+            %shadowType.1 = local;
+            %tmp.40 = getv ? :mShadowType;
+            lputv %shadowType.1 %tmp.40;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 352 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_10_352_95_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_10_352_58_begin:
+            %tmp.42 = lgetv %inShadow;
+            %tmp.43 = dup %tmp.42;
+            bt %tmp.43 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_22_352_58_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_22_352_58_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_23_352_57_begin:
+            %tmp.45 = lgetv %shadowType.1;
+            %tmp.47 = const :period;
+            %tmp.48 = eq %tmp.45 %tmp.47;
+            %tmp.49 = dup %tmp.48;
+            bf %tmp.49 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_48_352_57_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_48_352_57_true:
+            %tmp.50 = self;
+            %tmp.51 = getv function %tmp.50 :inPeriod;
+            %tmp.52 = invoke %tmp.50 %tmp.51();
+            %tmp.53 = and %tmp.48 %tmp.52;
+            push %tmp.53;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_48_352_57_end:
+            %tmp.54 = phi [%tmp.49 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_23_352_57_begin] [%tmp.53 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_48_352_57_true] [%tmp.54 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_48_352_57_end];
+            %tmp.55 = or %tmp.42 %tmp.54;
+            push %tmp.55;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_22_352_58_end:
+            %tmp.56 = phi [%tmp.43 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_10_352_58_begin] [%tmp.55 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_22_352_58_false] [%tmp.56 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_22_352_58_end];
+            %tmp.57 = dup %tmp.56;
+            bt %tmp.57 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_63_352_95_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_63_352_95_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_64_352_94_begin:
+            %tmp.59 = lgetv %shadowType.1;
+            %tmp.61 = const :duty;
+            %tmp.62 = eq %tmp.59 %tmp.61;
+            %tmp.63 = dup %tmp.62;
+            bf %tmp.63 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_87_352_94_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_87_352_94_true:
+            %tmp.64 = self;
+            %tmp.65 = getv function %tmp.64 :onDuty;
+            %tmp.66 = invoke %tmp.64 %tmp.65();
+            %tmp.67 = and %tmp.62 %tmp.66;
+            push %tmp.67;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_87_352_94_end:
+            %tmp.68 = phi [%tmp.63 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_64_352_94_begin] [%tmp.67 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_87_352_94_true] [%tmp.68 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_87_352_94_end];
+            %tmp.69 = or %tmp.56 %tmp.68;
+            push %tmp.69;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_63_352_95_end:
+            %tmp.70 = phi [%tmp.57 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_10_352_95_begin] [%tmp.69 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_63_352_95_false] [%tmp.70 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_352_63_352_95_end];
+            ret %tmp.70;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_328_25_353_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 356; ]
+        function onDuty() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_356_19_358_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 357 3 ]
+            %tmp.1 = getm $.Toybox.System;
+            %tmp.2 = getv function %tmp.1 :getTimer;
+            %tmp.3 = invoke %tmp.1 %tmp.2();
+            %tmp.5 = getv ? :mStartTime;
+            %tmp.6 = sub %tmp.3 %tmp.5;
+            %tmp.8 = getv ? :mDuty;
+            %tmp.9 = lte %tmp.6 %tmp.8;
+            ret %tmp.9;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_356_19_358_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 360; ]
+        function inPeriod() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_360_21_362_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 361 3 ]
+            %tmp.1 = getm $.Toybox.System;
+            %tmp.2 = getv function %tmp.1 :getTimer;
+            %tmp.3 = invoke %tmp.1 %tmp.2();
+            %tmp.5 = getv ? :mStartTime;
+            %tmp.6 = sub %tmp.3 %tmp.5;
+            %tmp.8 = getv ? :mPeriod;
+            %tmp.9 = lte %tmp.6 %tmp.8;
+            ret %tmp.9;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_360_21_362_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 364; ]
+        function finished() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_364_21_378_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 365 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_3_376_3_if_stmt:
+            %tmp.2 = getv ? :mCount;
+            %tmp.3 = null;
+            %tmp.4 = eq %tmp.2 %tmp.3;
+            bf %tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_3_376_3_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_3_376_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_22_367_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 366 4 ]
+            %tmp.5 = false;
+            ret %tmp.5;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_22_367_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_3_376_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_3_376_3_if_false:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 367 10 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_10_376_3_if_stmt:
+            %tmp.7 = getv ? :mCount;
+            %tmp.8 = as %tmp.7 { (!Null) };
+            %tmp.9 = 0;
+            %tmp.10 = eq %tmp.8 %tmp.9;
+            bf %tmp.10 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_10_376_3_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_10_376_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_26_374_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 368 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_4_373_4_if_stmt:
+            %tmp.11 = self;
+            %tmp.12 = getv function %tmp.11 :onDuty;
+            %tmp.13 = invoke %tmp.11 %tmp.12();
+            bf %tmp.13 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_4_373_4_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_4_373_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_17_370_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 369 5 ]
+            %tmp.14 = false;
+            ret %tmp.14;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_17_370_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_4_373_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_4_373_4_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_370_11_373_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 372 5 ]
+            %tmp.15 = true;
+            ret %tmp.15;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_370_11_373_4_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_368_4_373_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_26_374_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_10_376_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_10_376_3_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_374_10_376_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 375 4 ]
+            %tmp.16 = false;
+            ret %tmp.16;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_374_10_376_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_367_10_376_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_365_3_376_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_364_21_378_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 384; ]
+        function pulsate() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 385 3 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_stop" ]
+            %elapsed.1 = local;
+            %tmp.1 = 0;
+            lputv %elapsed.1 %tmp.1;
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_stop" ]
+            %phase.2 = local;
+            %tmp.2 = 0;
+            lputv %phase.2 %tmp.2;
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_stop" ]
+            %theta.3 = local;
+            %tmp.3 = 0;
+            lputv %theta.3 %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 387 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_3_405_3_if_stmt:
+            %tmp.5 = getv ? :mPulseAmplitude;
+            bf %tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_3_405_3_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_3_405_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_23_403_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 388 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_4_402_4_if_stmt:
+            %tmp.7 = getv ? :mPulsePeriod;
+            bf %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_4_402_4_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_4_402_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_21_400_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 389 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_5_397_5_if_stmt:
+            %tmp.9 = getv ? :mPulsePhase;
+            %tmp.10 = null;
+            %tmp.11 = eq %tmp.9 %tmp.10;
+            bf %tmp.11 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_5_397_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_5_397_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_29_393_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 390 6 ]
+            %tmp.12 = getm $.Toybox.System;
+            %tmp.13 = getv function %tmp.12 :getTimer;
+            %tmp.14 = invoke %tmp.12 %tmp.13();
+            %tmp.16 = getv ? :mParent;
+            %tmp.17 = getv function %tmp.16 :get;
+            %tmp.18 = invoke %tmp.16 %tmp.17();
+            %tmp.19 = getv %tmp.18 :mStartOfAlertsTime;
+            %tmp.20 = sub %tmp.14 %tmp.19;
+            lputv %elapsed.1 %tmp.20;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 391 6 ]
+            %tmp.22 = getv ? :Math;
+            %tmp.23 = getv %tmp.22 :PI;
+            lputv %phase.2 %tmp.23;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_29_393_5_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_5_397_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_5_397_5_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_393_12_397_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 394 6 ]
+            %tmp.24 = getm $.Toybox.System;
+            %tmp.25 = getv function %tmp.24 :getTimer;
+            %tmp.26 = invoke %tmp.24 %tmp.25();
+            %tmp.28 = getv ? :mStartTime;
+            %tmp.29 = sub %tmp.26 %tmp.28;
+            lputv %elapsed.1 %tmp.29;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 395 6 ]
+            %tmp.31 = getv ? :mPulsePhase;
+            lputv %phase.2 %tmp.31;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_393_12_397_5_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_389_5_397_5_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 398 5 ]
+            %tmp.33 = lgetv %phase.2;
+            %tmp.34 = 2;
+            %tmp.36 = getv ? :Math;
+            %tmp.37 = getv %tmp.36 :PI;
+            %tmp.38 = mul %tmp.34 %tmp.37;
+            %tmp.40 = lgetv %elapsed.1;
+            %tmp.41 = mul %tmp.38 %tmp.40;
+            %tmp.43 = getv ? :mPulsePeriod;
+            %tmp.44 = div %tmp.41 %tmp.43;
+            %tmp.45 = add %tmp.33 %tmp.44;
+            lputv %theta.3 %tmp.45;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 399 5 ]
+            %tmp.46 = 1;
+            %tmp.48 = getv ? :mPulseAmplitude;
+            %tmp.49 = 0.5;
+            %tmp.50 = mul %tmp.48 %tmp.49;
+            %tmp.51 = 1;
+            %tmp.53 = getv ? :Math;
+            %tmp.54 = getv function %tmp.53 :cos;
+            %tmp.56 = lgetv %theta.3;
+            %tmp.57 = invoke %tmp.53 %tmp.54(%tmp.56);
+            %tmp.58 = add %tmp.51 %tmp.57;
+            %tmp.59 = mul %tmp.50 %tmp.58;
+            %tmp.60 = add %tmp.46 %tmp.59;
+            ret %tmp.60;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_21_400_4_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_4_402_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_4_402_4_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_400_11_402_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 401 5 ]
+            %tmp.61 = 1f;
+            ret %tmp.61;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_400_11_402_4_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_388_4_402_4_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_23_403_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_3_405_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_3_405_3_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_403_10_405_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 404 4 ]
+            %tmp.62 = 1f;
+            ret %tmp.62;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_403_10_405_3_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_387_3_405_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_384_20_406_2_stop:
+        }
+        [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 410; ]
+        function show(dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 412 3 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_stop" ]
+            %c.1 = local;
+            %tmp.1 = newa 2;
+            %tmp.2 = 0.5;
+            %tmp.3 = lgetv %dc;
+            %tmp.4 = getv function %tmp.3 :getWidth;
+            %tmp.5 = invoke %tmp.3 %tmp.4();
+            %tmp.6 = mul %tmp.2 %tmp.5;
+            %tmp.7 = dup %tmp.1;
+            %tmp.8 = aputv %tmp.7 0 %tmp.6;
+            %tmp.9 = 0.5;
+            %tmp.10 = lgetv %dc;
+            %tmp.11 = getv function %tmp.10 :getHeight;
+            %tmp.12 = invoke %tmp.10 %tmp.11();
+            %tmp.13 = mul %tmp.9 %tmp.12;
+            %tmp.14 = dup %tmp.8;
+            %tmp.15 = aputv %tmp.14 1 %tmp.13;
+            lputv %c.1 %tmp.15;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 414 3 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_stop" ]
+            %dims.2 = local;
+            %tmp.16 = lgetv %dc;
+            %tmp.17 = getv function %tmp.16 :getTextDimensions;
+            %tmp.19 = getv ? :mMessage;
+            %tmp.21 = getv ? :mFont;
+            %tmp.22 = invoke %tmp.16 %tmp.17(%tmp.19, %tmp.21);
+            lputv %dims.2 %tmp.22;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 415 3 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_stop" ]
+            %radius.3 = local;
+            %tmp.23 = 0.5;
+            %tmp.25 = getv ? :Math;
+            %tmp.26 = getv function %tmp.25 :sqrt;
+            %tmp.28 = lgetv %dims.2;
+            %tmp.29 = 0;
+            %tmp.30 = agetv %tmp.28 %tmp.29;
+            %tmp.32 = lgetv %dims.2;
+            %tmp.33 = 0;
+            %tmp.34 = agetv %tmp.32 %tmp.33;
+            %tmp.35 = mul %tmp.30 %tmp.34;
+            %tmp.37 = lgetv %dims.2;
+            %tmp.38 = 1;
+            %tmp.39 = agetv %tmp.37 %tmp.38;
+            %tmp.41 = lgetv %dims.2;
+            %tmp.42 = 1;
+            %tmp.43 = agetv %tmp.41 %tmp.42;
+            %tmp.44 = mul %tmp.39 %tmp.43;
+            %tmp.45 = add %tmp.35 %tmp.44;
+            %tmp.46 = invoke %tmp.25 %tmp.26(%tmp.45);
+            %tmp.47 = mul %tmp.23 %tmp.46;
+            %tmp.49 = getv ? :mPadding;
+            %tmp.50 = add %tmp.47 %tmp.49;
+            lputv %radius.3 %tmp.50;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 417 3 ]
+            %tmp.51 = lgetv %radius.3;
+            %tmp.52 = self;
+            %tmp.53 = getv function %tmp.52 :pulsate;
+            %tmp.54 = invoke %tmp.52 %tmp.53();
+            %tmp.55 = mul %tmp.51 %tmp.54;
+            lputv %radius.3 %tmp.55;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 419 3 ]
+            %tmp.56 = lgetv %dc;
+            %tmp.57 = getv function %tmp.56 :setColor;
+            %tmp.58 = getm $.Toybox.Graphics;
+            %tmp.59 = getv %tmp.58 :COLOR_WHITE;
+            %tmp.60 = getm $.Toybox.Graphics;
+            %tmp.61 = getv %tmp.60 :COLOR_TRANSPARENT;
+            invoke %tmp.56 %tmp.57(%tmp.59, %tmp.61);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 420 3 ]
+            %tmp.62 = lgetv %dc;
+            %tmp.63 = getv function %tmp.62 :fillCircle;
+            %tmp.65 = lgetv %c.1;
+            %tmp.66 = 0;
+            %tmp.67 = agetv %tmp.65 %tmp.66;
+            %tmp.69 = lgetv %c.1;
+            %tmp.70 = 1;
+            %tmp.71 = agetv %tmp.69 %tmp.70;
+            %tmp.73 = lgetv %radius.3;
+            %tmp.74 = 6;
+            %tmp.75 = add %tmp.73 %tmp.74;
+            invoke %tmp.62 %tmp.63(%tmp.67, %tmp.71, %tmp.75);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 422 3 ]
+            %tmp.76 = lgetv %dc;
+            %tmp.77 = getv function %tmp.76 :setColor;
+            %tmp.78 = getm $.Toybox.Graphics;
+            %tmp.79 = getv %tmp.78 :COLOR_BLACK;
+            %tmp.80 = getm $.Toybox.Graphics;
+            %tmp.81 = getv %tmp.80 :COLOR_TRANSPARENT;
+            invoke %tmp.76 %tmp.77(%tmp.79, %tmp.81);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 423 3 ]
+            %tmp.82 = lgetv %dc;
+            %tmp.83 = getv function %tmp.82 :fillCircle;
+            %tmp.85 = lgetv %c.1;
+            %tmp.86 = 0;
+            %tmp.87 = agetv %tmp.85 %tmp.86;
+            %tmp.89 = lgetv %c.1;
+            %tmp.90 = 1;
+            %tmp.91 = agetv %tmp.89 %tmp.90;
+            %tmp.93 = lgetv %radius.3;
+            %tmp.94 = 3;
+            %tmp.95 = add %tmp.93 %tmp.94;
+            invoke %tmp.82 %tmp.83(%tmp.87, %tmp.91, %tmp.95);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 425 3 ]
+            %tmp.96 = lgetv %dc;
+            %tmp.97 = getv function %tmp.96 :setColor;
+            %tmp.99 = getv ? :mBackCol;
+            %tmp.100 = getm $.Toybox.Graphics;
+            %tmp.101 = getv %tmp.100 :COLOR_TRANSPARENT;
+            invoke %tmp.96 %tmp.97(%tmp.99, %tmp.101);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 426 3 ]
+            %tmp.102 = lgetv %dc;
+            %tmp.103 = getv function %tmp.102 :fillCircle;
+            %tmp.105 = lgetv %c.1;
+            %tmp.106 = 0;
+            %tmp.107 = agetv %tmp.105 %tmp.106;
+            %tmp.109 = lgetv %c.1;
+            %tmp.110 = 1;
+            %tmp.111 = agetv %tmp.109 %tmp.110;
+            %tmp.113 = lgetv %radius.3;
+            invoke %tmp.102 %tmp.103(%tmp.107, %tmp.111, %tmp.113);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 428 3 ]
+            %tmp.114 = lgetv %dc;
+            %tmp.115 = getv function %tmp.114 :setColor;
+            %tmp.117 = getv ? :mForeCol;
+            %tmp.118 = getm $.Toybox.Graphics;
+            %tmp.119 = getv %tmp.118 :COLOR_TRANSPARENT;
+            invoke %tmp.114 %tmp.115(%tmp.117, %tmp.119);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 429 3 ]
+            %tmp.120 = lgetv %dc;
+            %tmp.121 = getv function %tmp.120 :drawText;
+            %tmp.123 = lgetv %c.1;
+            %tmp.124 = 0;
+            %tmp.125 = agetv %tmp.123 %tmp.124;
+            %tmp.127 = lgetv %c.1;
+            %tmp.128 = 1;
+            %tmp.129 = agetv %tmp.127 %tmp.128;
+            %tmp.131 = getv ? :mFont;
+            %tmp.133 = getv ? :mMessage;
+            %tmp.134 = getm $.Toybox.Graphics;
+            %tmp.135 = getv %tmp.134 :TEXT_JUSTIFY_CENTER;
+            %tmp.136 = getm $.Toybox.Graphics;
+            %tmp.137 = getv %tmp.136 :TEXT_JUSTIFY_VCENTER;
+            %tmp.138 = bitor %tmp.135 %tmp.137;
+            invoke %tmp.120 %tmp.121(%tmp.125, %tmp.129, %tmp.131, %tmp.133, %tmp.138);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 431 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_3_435_3_if_stmt:
+            %tmp.140 = getv ? :mImageHandle;
+            bf %tmp.140 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_3_435_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_3_435_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_20_435_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 432 4 ]
+            %tmp.141 = getm $.Toybox.System;
+            %tmp.142 = getv function %tmp.141 :println;
+            %tmp.143 = "image";
+            invoke %tmp.141 %tmp.142(%tmp.143);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 433 4 ]
+            [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_20_435_3_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_20_435_3_stop" ]
+            %bitmap.4 = local;
+            %tmp.144 = getm $.Toybox.WatchUi;
+            %tmp.145 = getv function %tmp.144 :loadResource;
+            %tmp.147 = getv ? :mImageHandle;
+            %tmp.148 = invoke %tmp.144 %tmp.145(%tmp.147);
+            lputv %bitmap.4 %tmp.148;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc" 434 4 ]
+            %tmp.149 = lgetv %dc;
+            %tmp.150 = getv function %tmp.149 :drawBitmap;
+            %tmp.151 = 0.5;
+            %tmp.152 = lgetv %dc;
+            %tmp.153 = getv function %tmp.152 :getWidth;
+            %tmp.154 = invoke %tmp.152 %tmp.153();
+            %tmp.155 = lgetv %bitmap.4;
+            %tmp.156 = getv function %tmp.155 :getWidth;
+            %tmp.157 = invoke %tmp.155 %tmp.156();
+            %tmp.158 = sub %tmp.154 %tmp.157;
+            %tmp.159 = mul %tmp.151 %tmp.158;
+            %tmp.160 = lgetv %dc;
+            %tmp.161 = getv function %tmp.160 :getHeight;
+            %tmp.162 = invoke %tmp.160 %tmp.161();
+            %tmp.163 = lgetv %bitmap.4;
+            %tmp.164 = getv function %tmp.163 :getHeight;
+            %tmp.165 = invoke %tmp.163 %tmp.164();
+            %tmp.166 = sub %tmp.162 %tmp.165;
+            %tmp.168 = lgetv %bitmap.4;
+            invoke %tmp.149 %tmp.150(%tmp.159, %tmp.166, %tmp.168);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_20_435_3_stop:
+            goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_3_435_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_431_3_435_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_AlertCentre_mc_410_19_437_2_stop:
+        }
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/AlertCentre.mc"; @line = 1; ]
+<init> {
+}

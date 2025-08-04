@@ -1,0 +1,22 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Utilities.mc"; @line = 1; ]
+using Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Utilities.mc"; @line = 2; ]
+using Toybox.Math;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Utilities.mc"; @line = 4; ]
+module Utilities {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Utilities.mc"; @line = 4; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Utilities.mc" 6 7 ]
+        %tmp.1 = getm $.Toybox.Graphics;
+        %tmp.2 = getv %tmp.1 :TEXT_JUSTIFY_CENTER;
+        %tmp.3 = getm $.Toybox.Graphics;
+        %tmp.4 = getv %tmp.3 :TEXT_JUSTIFY_VCENTER;
+        %tmp.5 = bitor %tmp.2 %tmp.4;
+        putv self :VV %tmp.5;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Utilities.mc"; @line = 6; @position = 7; ]
+    const VV;
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Utilities.mc"; @line = 1; ]
+<init> {
+}

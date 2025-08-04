@@ -1,0 +1,56 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc"; @line = 3; ]
+module Sequences {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc"; @line = 8; ]
+    function add(sequence as Array) as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_8_40_15_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc" 10 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_8_40_15_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_8_40_15_1_stop" ]
+        %key.1 = local;
+        %tmp.1 = 0;
+        lputv %key.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc" 11 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_end" ]
+        %i.2 = local;
+        %tmp.2 = 0;
+        lputv %i.2 %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_test:
+        %tmp.4 = lgetv %i.2;
+        %tmp.5 = lgetv %sequence;
+        %tmp.6 = getv function %tmp.5 :size;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        %tmp.8 = lt %tmp.4 %tmp.7;
+        bf %tmp.8 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_45_13_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc" 12 3 ]
+        %tmp.10 = lgetv %key.1;
+        %tmp.12 = lgetv %sequence;
+        %tmp.14 = lgetv %i.2;
+        %tmp.15 = agetv %tmp.12 %tmp.14;
+        %tmp.16 = 2;
+        %tmp.18 = lgetv %i.2;
+        %tmp.19 = mul %tmp.16 %tmp.18;
+        %tmp.20 = shl %tmp.15 %tmp.19;
+        %tmp.21 = add %tmp.10 %tmp.20;
+        lputv %key.1 %tmp.21;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_45_13_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc" 11 ]
+        %tmp.24 = lgetv %i.2;
+        %tmp.25 = add %tmp.24 1;
+        lputv %i.2 %tmp.25;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_11_2_13_2_for_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Combinations_mc_8_40_15_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Combinations.mc"; @line = 1; ]
+<init> {
+}

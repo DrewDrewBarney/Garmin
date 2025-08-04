@@ -1,0 +1,166 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 3; ]
+class Ring{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 3; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 8 12 ]
+        %tmp.1 = newa 0;
+        putv self :fItems %tmp.1;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 5; @position = 12; ]
+    protected
+    var fBufferSize as Number = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 6; @position = 12; ]
+    protected
+    var fSize as Number = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 7; @position = 12; ]
+    protected
+    var fHead as Number = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 8; @position = 12; ]
+    protected
+    var fItems as Array;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 10; ]
+    function initialize(bufferSize as Number) as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_10_42_18_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 11 2 ]
+        %tmp.2 = lgetv %bufferSize;
+        putv self :fBufferSize %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 12 2 ]
+        %tmp.3 = 0;
+        putv self :fSize %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 13 2 ]
+        %tmp.4 = -1;
+        putv self :fHead %tmp.4;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 14 2 ]
+        %tmp.5 = newa 0;
+        putv self :fItems %tmp.5;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 15 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_end" ]
+        %i.1 = local;
+        %tmp.6 = 0;
+        lputv %i.1 %tmp.6;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_test:
+        %tmp.8 = lgetv %i.1;
+        %tmp.10 = getv ? :fBufferSize;
+        %tmp.11 = lt %tmp.8 %tmp.10;
+        bf %tmp.11 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_39_17_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 16 3 ]
+        %tmp.13 = getv ? :fItems;
+        %tmp.14 = getv function %tmp.13 :add;
+        %tmp.16 = lgetv %i.1;
+        invoke %tmp.13 %tmp.14(%tmp.16);
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_39_17_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 15 ]
+        %tmp.19 = lgetv %i.1;
+        %tmp.20 = add %tmp.19 1;
+        lputv %i.1 %tmp.20;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_15_2_17_2_for_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_10_42_18_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 20; ]
+    function add(item as Object) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_20_29_24_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 21 2 ]
+        %tmp.2 = getv ? :fHead;
+        %tmp.3 = 1;
+        %tmp.4 = add %tmp.2 %tmp.3;
+        %tmp.6 = getv ? :fBufferSize;
+        %tmp.7 = mod %tmp.4 %tmp.6;
+        putv self :fHead %tmp.7;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 22 2 ]
+        %tmp.8 = getv self :fItems;
+        %tmp.10 = lgetv %item;
+        %tmp.12 = getv ? :fHead;
+        aputv %tmp.8 %tmp.12 %tmp.10;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 23 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_begin:
+        %tmp.14 = getv ? :fSize;
+        %tmp.16 = getv ? :fBufferSize;
+        %tmp.17 = lt %tmp.14 %tmp.16;
+        bf %tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_true:
+        %tmp.19 = getv ? :fSize;
+        %tmp.20 = 1;
+        %tmp.21 = add %tmp.19 %tmp.20;
+        push %tmp.21;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_false:
+        %tmp.23 = getv ? :fSize;
+        push %tmp.23;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_end:
+        %tmp.24 = phi [%tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_begin] [%tmp.21 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_true] [%tmp.23 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_false] [%tmp.24 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_23_10_23_42_end];
+        putv self :fSize %tmp.24;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_20_29_24_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 26; ]
+    function getItems() as Array {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_26_29_33_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 27 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_26_29_33_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_26_29_33_1_stop" ]
+        %result.1 = local;
+        %tmp.1 = newa 0;
+        lputv %result.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 28 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_end" ]
+        %i.2 = local;
+        %tmp.2 = 0;
+        lputv %i.2 %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_test:
+        %tmp.4 = lgetv %i.2;
+        %tmp.6 = getv ? :fSize;
+        %tmp.7 = lt %tmp.4 %tmp.6;
+        bf %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_35_31_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 29 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_35_31_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_35_31_2_stop" ]
+        %p.3 = local;
+        %tmp.9 = getv ? :fBufferSize;
+        %tmp.11 = getv ? :fHead;
+        %tmp.12 = add %tmp.9 %tmp.11;
+        %tmp.14 = getv ? :fSize;
+        %tmp.15 = sub %tmp.12 %tmp.14;
+        %tmp.16 = 1;
+        %tmp.17 = add %tmp.15 %tmp.16;
+        %tmp.19 = lgetv %i.2;
+        %tmp.20 = add %tmp.17 %tmp.19;
+        %tmp.22 = getv ? :fBufferSize;
+        %tmp.23 = mod %tmp.20 %tmp.22;
+        lputv %p.3 %tmp.23;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 30 3 ]
+        %tmp.24 = lgetv %result.1;
+        %tmp.25 = getv function %tmp.24 :add;
+        %tmp.27 = getv ? :fItems;
+        %tmp.29 = lgetv %p.3;
+        %tmp.30 = agetv %tmp.27 %tmp.29;
+        invoke %tmp.24 %tmp.25(%tmp.30);
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_35_31_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 28 ]
+        %tmp.33 = lgetv %i.2;
+        %tmp.34 = add %tmp.33 1;
+        lputv %i.2 %tmp.34;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_28_2_31_2_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc" 32 2 ]
+        %tmp.36 = lgetv %result.1;
+        ret %tmp.36;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RockPaperScissors_source_Ring_mc_26_29_33_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RockPaperScissors/source/Ring.mc"; @line = 1; ]
+<init> {
+}

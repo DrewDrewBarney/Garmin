@@ -1,0 +1,7 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Delegates.mc"; @line = 1; ]
+using Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Delegates.mc"; @line = 2; ]
+using Toybox.System;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/Delegates.mc"; @line = 1; ]
+<init> {
+}

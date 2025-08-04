@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../../eclipse-workspace/MarathonPlan"
+		},
+		{
+			"name": "TestGarminOnVSC",
+			"path": "TestGarminOnVSC"
+		},
+		{
+			"name": "RacePacer",
+			"path": "RacePacer"
+		}
+	],
+	"settings": {
+		"terminal.integrated.fontFamily": "monospace"
+	}
+}

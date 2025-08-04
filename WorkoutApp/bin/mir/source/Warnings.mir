@@ -1,0 +1,101 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc"; @line = 1; ]
+import Toybox.Attention;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc"; @line = 3; ]
+module Warnings {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc"; @line = 5; ]
+    function alertEndOfStep() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_5_26_12_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 6 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_6_2_8_2_if_stmt:
+        %tmp.2 = getm $.Toybox.Attention;
+        %tmp.4 = const :playTone;
+        %tmp.5 = canhazplz %tmp.2 %tmp.4;
+        bf %tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_6_2_8_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_6_2_8_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_6_30_8_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 7 3 ]
+        %tmp.6 = getm $.Toybox.Attention;
+        %tmp.7 = getv function %tmp.6 :playTone;
+        %tmp.8 = getm $.Toybox.Attention;
+        %tmp.9 = getv %tmp.8 :TONE_LOUD_BEEP;
+        invoke %tmp.6 %tmp.7(%tmp.9);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_6_30_8_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_6_2_8_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_6_2_8_2_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 9 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_9_2_11_2_if_stmt:
+        %tmp.11 = getm $.Toybox.Attention;
+        %tmp.13 = const :vibrate;
+        %tmp.14 = canhazplz %tmp.11 %tmp.13;
+        bf %tmp.14 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_9_2_11_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_9_2_11_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_9_29_11_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 10 3 ]
+        %tmp.15 = getm $.Toybox.Attention;
+        %tmp.16 = getv function %tmp.15 :vibrate;
+        %tmp.17 = newa 1;
+        %tmp.20 = getm $.Toybox.Attention;
+        %tmp.21 = getv function ? %tmp.20 :VibeProfile;
+        %tmp.22 = 100;
+        %tmp.23 = 100;
+        %tmp.18 = newc %tmp.21 (%tmp.22, %tmp.23);
+        %tmp.24 = dup %tmp.17;
+        %tmp.25 = aputv %tmp.24 0 %tmp.18;
+        invoke %tmp.15 %tmp.16(%tmp.25);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_9_29_11_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_9_2_11_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_9_2_11_2_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_5_26_12_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc"; @line = 14; ]
+    function alertStartOfStep() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_14_28_21_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 15 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_15_2_17_2_if_stmt:
+        %tmp.2 = getm $.Toybox.Attention;
+        %tmp.4 = const :playTone;
+        %tmp.5 = canhazplz %tmp.2 %tmp.4;
+        bf %tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_15_2_17_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_15_2_17_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_15_30_17_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 16 3 ]
+        %tmp.6 = getm $.Toybox.Attention;
+        %tmp.7 = getv function %tmp.6 :playTone;
+        %tmp.8 = getm $.Toybox.Attention;
+        %tmp.9 = getv %tmp.8 :TONE_INTERVAL_ALERT;
+        invoke %tmp.6 %tmp.7(%tmp.9);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_15_30_17_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_15_2_17_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_15_2_17_2_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 18 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_18_2_20_2_if_stmt:
+        %tmp.11 = getm $.Toybox.Attention;
+        %tmp.13 = const :vibrate;
+        %tmp.14 = canhazplz %tmp.11 %tmp.13;
+        bf %tmp.14 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_18_2_20_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_18_2_20_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_18_29_20_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc" 19 3 ]
+        %tmp.15 = getm $.Toybox.Attention;
+        %tmp.16 = getv function %tmp.15 :vibrate;
+        %tmp.17 = newa 1;
+        %tmp.20 = getm $.Toybox.Attention;
+        %tmp.21 = getv function ? %tmp.20 :VibeProfile;
+        %tmp.22 = 100;
+        %tmp.23 = 1000;
+        %tmp.18 = newc %tmp.21 (%tmp.22, %tmp.23);
+        %tmp.24 = dup %tmp.17;
+        %tmp.25 = aputv %tmp.24 0 %tmp.18;
+        invoke %tmp.15 %tmp.16(%tmp.25);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_18_29_20_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_18_2_20_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_18_2_20_2_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_Warnings_mc_14_28_21_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/Warnings.mc"; @line = 1; ]
+<init> {
+}

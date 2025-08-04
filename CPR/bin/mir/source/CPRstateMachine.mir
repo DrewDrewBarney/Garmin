@@ -1,0 +1,743 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 1; ]
+using Toybox.Activity;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 2; ]
+using Toybox.ActivityRecording;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 3; ]
+using Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 4; ]
+using Toybox.Timer;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 10; @position = 6; ]
+const DEBUG = false;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 16; ]
+enum {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 17; @position = 1; ]
+    CPR_STATE_IDLE,
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 18; @position = 1; ]
+    CPR_STATE_READY,
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 19; @position = 1; ]
+    CPR_STATE_COMPRESS,
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 20; @position = 1; ]
+    CPR_STATE_BREATH,
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 21; @position = 1; ]
+    CPR_STATE_DONE
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 28; ]
+class CPRstateMachine{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 28; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 31 13 ]
+        %tmp.2 = getv ? :CPR_STATE_IDLE;
+        putv self :mState %tmp.2;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 28; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 30; @position = 13; ]
+    private
+    var mSession;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 31; @position = 13; ]
+    private
+    var mState;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 32; @position = 13; ]
+    private
+    var mRequestNewState;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 33; @position = 13; ]
+    private
+    var mStateStartTime = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 34; @position = 13; ]
+    private
+    var mCycleIndex = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 35; @position = 13; ]
+    private
+    var mTickCount = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 36; @position = 13; ]
+    private
+    var mDebugCounter = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 38; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_38_22_41_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 39 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_38_22_41_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_38_22_41_1_stop" ]
+        %timer.1 = local;
+        %tmp.3 = getm $.Toybox.Timer;
+        %tmp.4 = getv function ? %tmp.3 :Timer;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %timer.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 40 5 ]
+        %tmp.5 = lgetv %timer.1;
+        %tmp.6 = getv function %tmp.5 :start;
+        %tmp.7 = self;
+        %tmp.8 = getv function %tmp.7 :method;
+        %tmp.10 = const :tick;
+        %tmp.11 = invoke %tmp.7 %tmp.8(%tmp.10);
+        %tmp.13 = getv ? :CLOCK_PERIOD;
+        %tmp.14 = getv function %tmp.13 :toNumber;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        %tmp.16 = true;
+        invoke %tmp.5 %tmp.6(%tmp.11, %tmp.15, %tmp.16);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_38_22_41_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 43; ]
+    function cycle() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_43_17_45_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 44 2 ]
+        %tmp.1 = 1;
+        %tmp.3 = getv ? :mCycleIndex;
+        %tmp.4 = add %tmp.1 %tmp.3;
+        ret %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_43_17_45_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 47; ]
+    private
+    function requestState(state) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_47_37_49_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 48 2 ]
+        %tmp.2 = lgetv %state;
+        putv self :mRequestNewState %tmp.2;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_47_37_49_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 51; ]
+    private
+    function startNewState(state) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_51_38_88_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 52 2 ]
+        %tmp.2 = lgetv %state;
+        putv self :mState %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 53 2 ]
+        %tmp.3 = 0;
+        putv self :mTickCount %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 54 2 ]
+        %tmp.5 = getv ? :System;
+        %tmp.6 = getv function %tmp.5 :getTimer;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        putv self :mStateStartTime %tmp.7;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 56 2 ]
+        %tmp.9 = getv ? :mState;
+        push %tmp.9;
+        switch %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 59 3 ]
+        %tmp.10 = dup %tmp.9;
+        %tmp.12 = getv ? :CPR_STATE_IDLE;
+        %tmp.13 = getv function %tmp.10 :equals;
+        %tmp.14 = invoke %tmp.10 %tmp.13 (%tmp.12);
+        bt %tmp.14 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_59_3_61_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 64 3 ]
+        %tmp.15 = dup %tmp.9;
+        %tmp.17 = getv ? :CPR_STATE_READY;
+        %tmp.18 = getv function %tmp.15 :equals;
+        %tmp.19 = invoke %tmp.15 %tmp.18 (%tmp.17);
+        bt %tmp.19 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_64_3_66_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 68 3 ]
+        %tmp.20 = dup %tmp.9;
+        %tmp.22 = getv ? :CPR_STATE_COMPRESS;
+        %tmp.23 = getv function %tmp.20 :equals;
+        %tmp.24 = invoke %tmp.20 %tmp.23 (%tmp.22);
+        bt %tmp.24 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_68_3_71_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 73 3 ]
+        %tmp.25 = dup %tmp.9;
+        %tmp.27 = getv ? :CPR_STATE_BREATH;
+        %tmp.28 = getv function %tmp.25 :equals;
+        %tmp.29 = invoke %tmp.25 %tmp.28 (%tmp.27);
+        bt %tmp.29 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_73_3_76_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 78 3 ]
+        %tmp.30 = dup %tmp.9;
+        %tmp.32 = getv ? :CPR_STATE_DONE;
+        %tmp.33 = getv function %tmp.30 :equals;
+        %tmp.34 = invoke %tmp.30 %tmp.33 (%tmp.32);
+        bt %tmp.34 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_78_3_80_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 82 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_59_3_61_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 61 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_64_3_66_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 65 4 ]
+        %tmp.35 = self;
+        %tmp.36 = getv function %tmp.35 :start;
+        invoke %tmp.35 %tmp.36();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 66 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_68_3_71_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 69 4 ]
+        %tmp.38 = getv ? :AlertCentre;
+        %tmp.39 = getv function %tmp.38 :eventMessage;
+        %tmp.40 = 4;
+        %tmp.42 = getv ? :CPR_PERIOD;
+        %tmp.43 = mul %tmp.40 %tmp.42;
+        %tmp.45 = getv ? :compressAttributes;
+        invoke %tmp.38 %tmp.39(%tmp.43, %tmp.45);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 70 4 ]
+        %tmp.47 = getv ? :AlertCentre;
+        %tmp.48 = getv function %tmp.47 :startMetronome;
+        invoke %tmp.47 %tmp.48();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 71 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_73_3_76_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 74 4 ]
+        %tmp.50 = getv ? :AlertCentre;
+        %tmp.51 = getv function %tmp.50 :stopMetronome;
+        invoke %tmp.50 %tmp.51();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 75 4 ]
+        %tmp.53 = getv ? :AlertCentre;
+        %tmp.54 = getv function %tmp.53 :eventMessage;
+        %tmp.55 = 2;
+        %tmp.57 = getv ? :RESP_PERIOD;
+        %tmp.58 = mul %tmp.55 %tmp.57;
+        %tmp.60 = getv ? :breathAttributes;
+        invoke %tmp.53 %tmp.54(%tmp.58, %tmp.60);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 76 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_78_3_80_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 79 4 ]
+        %tmp.61 = self;
+        %tmp.62 = getv function %tmp.61 :stopSession;
+        invoke %tmp.61 %tmp.62();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 80 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_82_3_84_8_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_defaultCodeBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 83 4 ]
+        %tmp.64 = getv ? :System;
+        %tmp.65 = getv function %tmp.64 :println;
+        %tmp.66 = "unknown CPR_STATE_///";
+        invoke %tmp.64 %tmp.65(%tmp.66);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 84 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_56_2_87_2_switchStmtEnd:
+        pop;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_51_38_88_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 90; ]
+    function tick() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_90_24_220_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 92 5 ]
+        %tmp.2 = getv ? :AlertCentre;
+        %tmp.3 = getv function %tmp.2 :tick;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 93 5 ]
+        %tmp.5 = getv ? :WatchUi;
+        %tmp.6 = getv function %tmp.5 :requestUpdate;
+        invoke %tmp.5 %tmp.6();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 96 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_96_2_102_2_if_stmt:
+        %tmp.8 = getv ? :mRequestNewState;
+        bf %tmp.8 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_96_2_102_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_96_2_102_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_96_23_102_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 97 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_97_3_101_3_if_stmt:
+        %tmp.10 = getv ? :mRequestNewState;
+        %tmp.12 = getv ? :mState;
+        %tmp.13 = ne %tmp.10 %tmp.12;
+        bf %tmp.13 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_97_3_101_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_97_3_101_3_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_97_34_101_3_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 98 4 ]
+        %tmp.14 = self;
+        %tmp.15 = getv function %tmp.14 :startNewState;
+        %tmp.17 = getv ? :mRequestNewState;
+        invoke %tmp.14 %tmp.15(%tmp.17);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 99 4 ]
+        %tmp.18 = null;
+        putv self :mRequestNewState %tmp.18;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 100 4 ]
+        ret ?;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_97_34_101_3_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_97_3_101_3_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_97_3_101_3_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_96_23_102_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_96_2_102_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_96_2_102_2_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 104 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_90_24_220_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_90_24_220_1_stop" ]
+        %info.1 = local;
+        %tmp.19 = getm $.Toybox.Activity;
+        %tmp.20 = getv function %tmp.19 :getActivityInfo;
+        %tmp.21 = invoke %tmp.19 %tmp.20();
+        lputv %info.1 %tmp.21;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 106 2 ]
+        %tmp.23 = getv ? :mState;
+        push %tmp.23;
+        switch %tmp.23 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 108 3 ]
+        %tmp.24 = dup %tmp.23;
+        %tmp.26 = getv ? :CPR_STATE_IDLE;
+        %tmp.27 = getv function %tmp.24 :equals;
+        %tmp.28 = invoke %tmp.24 %tmp.27 (%tmp.26);
+        bt %tmp.28 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_108_3_110_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 125 3 ]
+        %tmp.29 = dup %tmp.23;
+        %tmp.31 = getv ? :CPR_STATE_COMPRESS;
+        %tmp.32 = getv function %tmp.29 :equals;
+        %tmp.33 = invoke %tmp.29 %tmp.32 (%tmp.31);
+        bt %tmp.33 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_125_3_199_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 201 3 ]
+        %tmp.34 = dup %tmp.23;
+        %tmp.36 = getv ? :CPR_STATE_BREATH;
+        %tmp.37 = getv function %tmp.34 :equals;
+        %tmp.38 = invoke %tmp.34 %tmp.37 (%tmp.36);
+        bt %tmp.38 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_201_3_208_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 210 3 ]
+        %tmp.39 = dup %tmp.23;
+        %tmp.41 = getv ? :CPR_STATE_DONE;
+        %tmp.42 = getv function %tmp.39 :equals;
+        %tmp.43 = invoke %tmp.39 %tmp.42 (%tmp.41);
+        bt %tmp.43 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_210_3_212_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 214 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_108_3_110_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 110 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_125_3_199_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 128 4 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtBegin" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd" ]
+        %cadence.2 = local;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 130 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_4_138_4_if_stmt:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_8_130_59_begin:
+        %tmp.45 = lgetv %info.1;
+        %tmp.47 = const :currentCadence;
+        %tmp.48 = canhazplz %tmp.45 %tmp.47;
+        bf %tmp.48 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_4_138_4_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_36_130_59_true:
+        %tmp.49 = lgetv %info.1;
+        %tmp.50 = as %tmp.49 { (interface { var currentCadence; }) };
+        %tmp.51 = getv %tmp.50 :currentCadence;
+        %tmp.52 = null;
+        %tmp.53 = ne %tmp.51 %tmp.52;
+        push %tmp.53;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_36_130_59_end:
+        %tmp.54 = phi [%tmp.48 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_8_130_59_begin] [%tmp.53 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_36_130_59_true] [%tmp.54 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_36_130_59_end];
+        bf %tmp.54 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_4_138_4_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_4_138_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_64_136_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 131 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_5_135_5_if_stmt:
+        %tmp.56 = getv ? :DEBUG;
+        %tmp.57 = true;
+        %tmp.58 = eq %tmp.56 %tmp.57;
+        bf %tmp.58 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_5_135_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_5_135_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_23_133_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 132 6 ]
+        %tmp.59 = lgetv %info.1;
+        %tmp.60 = as %tmp.59 { (interface { var currentCadence; }) };
+        %tmp.61 = getv %tmp.60 :currentCadence;
+        lputv %cadence.2 %tmp.61;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_23_133_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_5_135_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_5_135_5_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_133_12_135_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 134 6 ]
+        %tmp.62 = 2;
+        %tmp.63 = lgetv %info.1;
+        %tmp.64 = as %tmp.63 { (interface { var currentCadence; }) };
+        %tmp.65 = getv %tmp.64 :currentCadence;
+        %tmp.66 = mul %tmp.62 %tmp.65;
+        lputv %cadence.2 %tmp.66;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_133_12_135_5_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_131_5_135_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_64_136_4_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_4_138_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_4_138_4_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_136_11_138_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 137 5 ]
+        %tmp.67 = 0;
+        lputv %cadence.2 %tmp.67;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_136_11_138_4_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_130_4_138_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 141 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_141_4_152_4_if_stmt:
+        %tmp.69 = getv ? :DEBUG;
+        %tmp.70 = true;
+        %tmp.71 = eq %tmp.69 %tmp.70;
+        bf %tmp.71 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_141_4_152_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_141_4_152_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_141_22_152_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 142 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_5_150_5_if_stmt:
+        %tmp.73 = getv ? :mDebugCounter;
+        %tmp.74 = 100;
+        %tmp.75 = lt %tmp.73 %tmp.74;
+        bf %tmp.75 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_5_150_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_5_150_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_29_144_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 143 6 ]
+        %tmp.76 = 30;
+        lputv %cadence.2 %tmp.76;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_29_144_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_5_150_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_5_150_5_if_false:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 144 12 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_12_150_5_if_stmt:
+        %tmp.78 = getv ? :mDebugCounter;
+        %tmp.79 = 200;
+        %tmp.80 = lt %tmp.78 %tmp.79;
+        bf %tmp.80 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_12_150_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_12_150_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_36_146_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 145 6 ]
+        %tmp.81 = 60;
+        lputv %cadence.2 %tmp.81;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_36_146_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_12_150_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_12_150_5_if_false:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 146 12 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_12_150_5_if_stmt:
+        %tmp.83 = getv ? :mDebugCounter;
+        %tmp.84 = 300;
+        %tmp.85 = lt %tmp.83 %tmp.84;
+        bf %tmp.85 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_12_150_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_12_150_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_36_148_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 147 6 ]
+        %tmp.86 = 110;
+        lputv %cadence.2 %tmp.86;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_36_148_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_12_150_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_12_150_5_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_148_12_150_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 149 6 ]
+        %tmp.87 = 130;
+        lputv %cadence.2 %tmp.87;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_148_12_150_5_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_146_12_150_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_144_12_150_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_142_5_150_5_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 151 5 ]
+        %tmp.90 = getv ? :mDebugCounter;
+        %tmp.91 = add %tmp.90 1;
+        putv self :mDebugCounter dup %tmp.91;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_141_22_152_4_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_141_4_152_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_141_4_152_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 157 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_4_190_4_if_stmt:
+        %tmp.93 = lgetv %cadence.2;
+        %tmp.94 = 30;
+        %tmp.95 = gt %tmp.93 %tmp.94;
+        bf %tmp.95 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_4_190_4_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_4_190_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_21_187_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 160 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_5_184_5_if_stmt:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_9_160_40_begin:
+        %tmp.97 = lgetv %cadence.2;
+        %tmp.98 = 120;
+        %tmp.99 = gt %tmp.97 %tmp.98;
+        bf %tmp.99 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_5_184_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_26_160_40_true:
+        %tmp.100 = self;
+        %tmp.101 = getv function %tmp.100 :stateDuration;
+        %tmp.102 = invoke %tmp.100 %tmp.101();
+        push %tmp.102;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_26_160_40_end:
+        %tmp.103 = phi [%tmp.99 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_9_160_40_begin] [%tmp.102 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_26_160_40_true] [%tmp.103 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_26_160_40_end];
+        bf %tmp.103 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_5_184_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_5_184_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_42_168_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 166 6 ]
+        %tmp.105 = getv ? :AlertCentre;
+        %tmp.106 = getv function %tmp.105 :tonicMessage;
+        %tmp.108 = getv ? :CLOCK_PERIOD;
+        %tmp.110 = getv ? :cadenceHighAttributes;
+        invoke %tmp.105 %tmp.106(%tmp.108, %tmp.110);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_42_168_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_5_184_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_5_184_5_if_false:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 168 12 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_12_184_5_if_stmt:
+        %tmp.112 = lgetv %cadence.2;
+        %tmp.113 = 100;
+        %tmp.114 = lt %tmp.112 %tmp.113;
+        bf %tmp.114 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_12_184_5_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_12_184_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_30_176_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 174 6 ]
+        %tmp.116 = getv ? :AlertCentre;
+        %tmp.117 = getv function %tmp.116 :tonicMessage;
+        %tmp.119 = getv ? :CLOCK_PERIOD;
+        %tmp.121 = getv ? :cadenceLowAttributes;
+        invoke %tmp.116 %tmp.117(%tmp.119, %tmp.121);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_30_176_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_12_184_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_12_184_5_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_176_12_184_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 177 6 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_176_12_184_5_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_176_12_184_5_stop" ]
+        %messageTicks.3 = local;
+        %tmp.122 = 6000;
+        %tmp.124 = getv ? :CLOCK_PERIOD;
+        %tmp.125 = div %tmp.122 %tmp.124;
+        %tmp.126 = getv function %tmp.125 :toNumber;
+        %tmp.127 = invoke %tmp.125 %tmp.126();
+        lputv %messageTicks.3 %tmp.127;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 178 6 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_6_182_6_if_stmt:
+        %tmp.129 = getv ? :mTickCount;
+        %tmp.131 = lgetv %messageTicks.3;
+        %tmp.132 = div %tmp.129 %tmp.131;
+        %tmp.133 = 2;
+        %tmp.134 = mod %tmp.132 %tmp.133;
+        bf %tmp.134 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_6_182_6_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_6_182_6_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_42_180_6_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 179 7 ]
+        %tmp.136 = getv ? :cadenceRightAttributes;
+        %tmp.137 = getv function %tmp.136 :put;
+        %tmp.139 = const :message;
+        %tmp.140 = "KEEP\nGOING";
+        invoke %tmp.136 %tmp.137(%tmp.139, %tmp.140);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_42_180_6_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_6_182_6_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_6_182_6_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_180_13_182_6_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 181 7 ]
+        %tmp.142 = getv ? :cadenceRightAttributes;
+        %tmp.143 = getv function %tmp.142 :put;
+        %tmp.145 = const :message;
+        %tmp.146 = "GOOD\nJOB";
+        invoke %tmp.142 %tmp.143(%tmp.145, %tmp.146);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_180_13_182_6_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_178_6_182_6_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 183 6 ]
+        %tmp.148 = getv ? :AlertCentre;
+        %tmp.149 = getv function %tmp.148 :tonicMessage;
+        %tmp.151 = getv ? :CLOCK_PERIOD;
+        %tmp.153 = getv ? :cadenceRightAttributes;
+        invoke %tmp.148 %tmp.149(%tmp.151, %tmp.153);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_176_12_184_5_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_168_12_184_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_160_5_184_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_21_187_4_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_4_190_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_4_190_4_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_187_11_190_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 189 5 ]
+        %tmp.155 = getv ? :AlertCentre;
+        %tmp.156 = getv function %tmp.155 :tonicMessage;
+        %tmp.158 = getv ? :CLOCK_PERIOD;
+        %tmp.160 = getv ? :compressAttributes;
+        invoke %tmp.155 %tmp.156(%tmp.158, %tmp.160);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_187_11_190_4_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_157_4_190_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 192 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_192_4_196_4_if_stmt:
+        %tmp.161 = self;
+        %tmp.162 = getv function %tmp.161 :stateDuration;
+        %tmp.163 = invoke %tmp.161 %tmp.162();
+        %tmp.164 = 30;
+        %tmp.166 = getv ? :CPR_PERIOD;
+        %tmp.167 = mul %tmp.164 %tmp.166;
+        %tmp.168 = gt %tmp.163 %tmp.167;
+        bf %tmp.168 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_192_4_196_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_192_4_196_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_192_42_196_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 193 5 ]
+        %tmp.170 = getv ? :mSession;
+        %tmp.171 = getv function %tmp.170 :addLap;
+        invoke %tmp.170 %tmp.171();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 195 5 ]
+        %tmp.172 = self;
+        %tmp.173 = getv function %tmp.172 :requestState;
+        %tmp.175 = getv ? :CPR_STATE_BREATH;
+        invoke %tmp.172 %tmp.173(%tmp.175);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_192_42_196_4_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_192_4_196_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_192_4_196_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 199 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_201_3_208_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 203 4 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_203_4_207_4_if_stmt:
+        %tmp.176 = self;
+        %tmp.177 = getv function %tmp.176 :stateDuration;
+        %tmp.178 = invoke %tmp.176 %tmp.177();
+        %tmp.179 = 2;
+        %tmp.181 = getv ? :RESP_PERIOD;
+        %tmp.182 = mul %tmp.179 %tmp.181;
+        %tmp.183 = gt %tmp.178 %tmp.182;
+        bf %tmp.183 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_203_4_207_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_203_4_207_4_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_203_42_207_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 204 5 ]
+        %tmp.185 = getv ? :mSession;
+        %tmp.186 = getv function %tmp.185 :addLap;
+        invoke %tmp.185 %tmp.186();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 205 5 ]
+        %tmp.189 = getv ? :mCycleIndex;
+        %tmp.190 = add %tmp.189 1;
+        putv self :mCycleIndex dup %tmp.190;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 206 5 ]
+        %tmp.191 = self;
+        %tmp.192 = getv function %tmp.191 :requestState;
+        %tmp.194 = getv ? :CPR_STATE_COMPRESS;
+        invoke %tmp.191 %tmp.192(%tmp.194);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_203_42_207_4_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_203_4_207_4_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_203_4_207_4_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 208 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_210_3_212_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 211 4 ]
+        %tmp.196 = getv ? :System;
+        %tmp.197 = getv function %tmp.196 :println;
+        %tmp.198 = "Done...";
+        invoke %tmp.196 %tmp.197(%tmp.198);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 212 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_214_3_216_8_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_defaultCodeBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 215 4 ]
+        %tmp.200 = getv ? :System;
+        %tmp.201 = getv function %tmp.200 :println;
+        %tmp.202 = "unknown CPR_STATE_///";
+        invoke %tmp.200 %tmp.201(%tmp.202);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 216 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_106_2_218_2_switchStmtEnd:
+        pop;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 219 2 ]
+        %tmp.205 = getv ? :mTickCount;
+        %tmp.206 = add %tmp.205 1;
+        putv self :mTickCount dup %tmp.206;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_90_24_220_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 224; ]
+    private
+    function stateDuration() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_224_33_226_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 225 2 ]
+        %tmp.2 = getv ? :System;
+        %tmp.3 = getv function %tmp.2 :getTimer;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        %tmp.6 = getv ? :mStateStartTime;
+        %tmp.7 = sub %tmp.4 %tmp.6;
+        ret %tmp.7;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_224_33_226_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 229; ]
+    function start() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_229_17_232_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 230 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :startSession;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 231 2 ]
+        %tmp.3 = self;
+        %tmp.4 = getv function %tmp.3 :requestState;
+        %tmp.6 = getv ? :CPR_STATE_COMPRESS;
+        invoke %tmp.3 %tmp.4(%tmp.6);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_229_17_232_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 235; ]
+    private
+    function startSession() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_235_33_248_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 236 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_236_2_247_2_if_stmt:
+        %tmp.2 = getv ? :Toybox;
+        %tmp.4 = const :ActivityRecording;
+        %tmp.5 = canhazplz %tmp.2 %tmp.4;
+        bf %tmp.5 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_236_2_247_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_236_2_247_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_236_37_247_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 237 6 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_6_246_8_if_stmt:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_10_237_56_begin:
+        %tmp.7 = getv ? :mSession;
+        %tmp.8 = null;
+        %tmp.9 = eq %tmp.7 %tmp.8;
+        bt %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_6_246_8_if_true;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_30_237_56_false:
+        %tmp.11 = getv ? :mSession;
+        %tmp.12 = as %tmp.11 { (!Null) };
+        %tmp.13 = getv function %tmp.12 :isRecording;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        %tmp.15 = false;
+        %tmp.16 = eq %tmp.14 %tmp.15;
+        push %tmp.16;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_30_237_56_end:
+        %tmp.17 = phi [%tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_10_237_56_begin] [%tmp.16 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_30_237_56_false] [%tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_30_237_56_end];
+        bf %tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_6_246_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_6_246_8_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_63_246_8_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 238 4 ]
+        %tmp.18 = getm $.Toybox.ActivityRecording;
+        %tmp.19 = getv function %tmp.18 :createSession;
+        %tmp.20 = newd 3;
+        %tmp.22 = const :name;
+        %tmp.23 = "C_P_R";
+        %tmp.24 = dup %tmp.20;
+        %tmp.25 = aputv %tmp.24 %tmp.22 %tmp.23;
+        %tmp.27 = const :sport;
+        %tmp.28 = getm $.Toybox.ActivityRecording;
+        %tmp.29 = getv %tmp.28 :SPORT_GENERIC;
+        %tmp.30 = dup %tmp.25;
+        %tmp.31 = aputv %tmp.30 %tmp.27 %tmp.29;
+        %tmp.33 = const :subSport;
+        %tmp.34 = getm $.Toybox.ActivityRecording;
+        %tmp.35 = getv %tmp.34 :SUB_SPORT_GENERIC;
+        %tmp.36 = dup %tmp.31;
+        %tmp.37 = aputv %tmp.36 %tmp.33 %tmp.35;
+        %tmp.38 = invoke %tmp.18 %tmp.19(%tmp.37);
+        putv self :mSession %tmp.38;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 245 12 ]
+        %tmp.40 = getv ? :mSession;
+        %tmp.41 = getv function %tmp.40 :start;
+        invoke %tmp.40 %tmp.41();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_63_246_8_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_6_246_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_237_6_246_8_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_236_37_247_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_236_2_247_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_236_2_247_2_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_235_33_248_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 250; ]
+    private
+    function stopSession() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_250_31_256_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 251 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_2_255_2_if_stmt:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_6_251_49_begin:
+        %tmp.2 = getv ? :mSession;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_2_255_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_28_251_49_true:
+        %tmp.6 = getv ? :mSession;
+        %tmp.7 = as %tmp.6 { (!Null) };
+        %tmp.8 = getv function %tmp.7 :isRecording;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        push %tmp.9;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_28_251_49_end:
+        %tmp.10 = phi [%tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_6_251_49_begin] [%tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_28_251_49_true] [%tmp.10 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_28_251_49_end];
+        bf %tmp.10 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_2_255_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_2_255_2_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_52_255_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 252 3 ]
+        %tmp.12 = getv ? :mSession;
+        %tmp.13 = getv function %tmp.12 :stop;
+        invoke %tmp.12 %tmp.13();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 253 3 ]
+        %tmp.15 = getv ? :mSession;
+        %tmp.16 = getv function %tmp.15 :save;
+        invoke %tmp.15 %tmp.16();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc" 254 3 ]
+        %tmp.17 = null;
+        putv self :mSession %tmp.17;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_52_255_2_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_2_255_2_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_251_2_255_2_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRstateMachine_mc_250_31_256_1_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRstateMachine.mc"; @line = 1; ]
+<init> {
+}

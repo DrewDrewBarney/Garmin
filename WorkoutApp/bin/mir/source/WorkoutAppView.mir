@@ -1,0 +1,1834 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 1; ]
+import Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 2; ]
+import Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 3; ]
+import Toybox.Activity;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 4; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 5; ]
+import Toybox.Timer;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 6; ]
+import Toybox.Position;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 8; ]
+class WorkoutAppView extends WatchUi.View{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 8; ]
+    <init> {
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 19 7 ]
+        %tmp.1 = getm $.Toybox.Graphics;
+        %tmp.2 = getv %tmp.1 :COLOR_BLUE;
+        putv self :distanceAheadColor %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 22 13 ]
+        %tmp.4 = getv ? :ParseWorkout;
+        %tmp.5 = getv %tmp.4 :NONE;
+        putv self :fWorkoutStatus %tmp.5;
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 10; @position = 14; ]
+    private
+    var fTimer as Timer.Timer or Null = null;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 13; @position = 7; ]
+    const markWidth = 0.03;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 14; @position = 7; ]
+    const markLength = 0.25;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 15; @position = 7; ]
+    const pointerWidth = 0.2;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 16; @position = 7; ]
+    const pointerLength = 0.5;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 19; @position = 7; ]
+    const distanceAheadColor;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 22; @position = 13; ]
+    private
+    var fWorkoutStatus;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 23; @position = 13; ]
+    private
+    var progressGauge as GT.Gauge or Null = null;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 24; @position = 13; ]
+    private
+    var intensityNeedleGauge as GT.NeedleGauge or Null = null;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 25; @position = 13; ]
+    private
+    var aheadNeedleGauge as GT.NeedleGauge or Null = null;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 26; @position = 13; ]
+    private
+    var fFlash = null;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 27; @position = 13; ]
+    private
+    var fCounter = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 29; ]
+    function makePointer(width as Float, length as Float) as Array {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_29_63_31_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 30 2 ]
+        %tmp.1 = newa 3;
+        %tmp.2 = newa 2;
+        %tmp.4 = lgetv %width;
+        %tmp.5 = sub 0 %tmp.4;
+        %tmp.6 = dup %tmp.2;
+        %tmp.7 = aputv %tmp.6 0 %tmp.5;
+        %tmp.8 = 1;
+        %tmp.10 = lgetv %length;
+        %tmp.11 = sub %tmp.8 %tmp.10;
+        %tmp.12 = dup %tmp.7;
+        %tmp.13 = aputv %tmp.12 1 %tmp.11;
+        %tmp.14 = dup %tmp.1;
+        %tmp.15 = aputv %tmp.14 0 %tmp.13;
+        %tmp.16 = newa 2;
+        %tmp.17 = 0;
+        %tmp.18 = dup %tmp.16;
+        %tmp.19 = aputv %tmp.18 0 %tmp.17;
+        %tmp.20 = 1;
+        %tmp.21 = dup %tmp.19;
+        %tmp.22 = aputv %tmp.21 1 %tmp.20;
+        %tmp.23 = dup %tmp.15;
+        %tmp.24 = aputv %tmp.23 1 %tmp.22;
+        %tmp.25 = newa 2;
+        %tmp.27 = lgetv %width;
+        %tmp.28 = dup %tmp.25;
+        %tmp.29 = aputv %tmp.28 0 %tmp.27;
+        %tmp.30 = 1;
+        %tmp.32 = lgetv %length;
+        %tmp.33 = sub %tmp.30 %tmp.32;
+        %tmp.34 = dup %tmp.29;
+        %tmp.35 = aputv %tmp.34 1 %tmp.33;
+        %tmp.36 = dup %tmp.24;
+        %tmp.37 = aputv %tmp.36 2 %tmp.35;
+        ret %tmp.37;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_29_63_31_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 33; ]
+    function makeMark(width as Float, length as Float) as Array {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_33_60_35_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 34 2 ]
+        %tmp.1 = newa 4;
+        %tmp.2 = newa 2;
+        %tmp.4 = lgetv %width;
+        %tmp.5 = sub 0 %tmp.4;
+        %tmp.6 = dup %tmp.2;
+        %tmp.7 = aputv %tmp.6 0 %tmp.5;
+        %tmp.8 = 1;
+        %tmp.10 = lgetv %length;
+        %tmp.11 = sub %tmp.8 %tmp.10;
+        %tmp.12 = dup %tmp.7;
+        %tmp.13 = aputv %tmp.12 1 %tmp.11;
+        %tmp.14 = dup %tmp.1;
+        %tmp.15 = aputv %tmp.14 0 %tmp.13;
+        %tmp.16 = newa 2;
+        %tmp.18 = lgetv %width;
+        %tmp.19 = sub 0 %tmp.18;
+        %tmp.20 = dup %tmp.16;
+        %tmp.21 = aputv %tmp.20 0 %tmp.19;
+        %tmp.22 = 1;
+        %tmp.23 = dup %tmp.21;
+        %tmp.24 = aputv %tmp.23 1 %tmp.22;
+        %tmp.25 = dup %tmp.15;
+        %tmp.26 = aputv %tmp.25 1 %tmp.24;
+        %tmp.27 = newa 2;
+        %tmp.29 = lgetv %width;
+        %tmp.30 = dup %tmp.27;
+        %tmp.31 = aputv %tmp.30 0 %tmp.29;
+        %tmp.32 = 1;
+        %tmp.33 = dup %tmp.31;
+        %tmp.34 = aputv %tmp.33 1 %tmp.32;
+        %tmp.35 = dup %tmp.26;
+        %tmp.36 = aputv %tmp.35 2 %tmp.34;
+        %tmp.37 = newa 2;
+        %tmp.39 = lgetv %width;
+        %tmp.40 = dup %tmp.37;
+        %tmp.41 = aputv %tmp.40 0 %tmp.39;
+        %tmp.42 = 1;
+        %tmp.44 = lgetv %length;
+        %tmp.45 = sub %tmp.42 %tmp.44;
+        %tmp.46 = dup %tmp.41;
+        %tmp.47 = aputv %tmp.46 1 %tmp.45;
+        %tmp.48 = dup %tmp.36;
+        %tmp.49 = aputv %tmp.48 3 %tmp.47;
+        ret %tmp.49;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_33_60_35_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 38; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_38_26_47_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 39 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 41 2 ]
+        %tmp.6 = getm $.Toybox.Timer;
+        %tmp.7 = getv function ? %tmp.6 :Timer;
+        %tmp.4 = newc %tmp.7 ();
+        putv self :fTimer %tmp.4;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 42 2 ]
+        %tmp.9 = getv ? :fTimer;
+        %tmp.10 = getv function %tmp.9 :start;
+        %tmp.11 = self;
+        %tmp.12 = getv function %tmp.11 :method;
+        %tmp.14 = const :tick1000;
+        %tmp.15 = invoke %tmp.11 %tmp.12(%tmp.14);
+        %tmp.16 = 1000;
+        %tmp.17 = true;
+        invoke %tmp.9 %tmp.10(%tmp.15, %tmp.16, %tmp.17);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 43 2 ]
+        %tmp.21 = getv ? :GT;
+        %tmp.22 = getv function ? %tmp.21 :Gauge;
+        %tmp.23 = 0.5;
+        %tmp.24 = 0.125;
+        %tmp.25 = sub %tmp.23 %tmp.24;
+        %tmp.26 = 0.5;
+        %tmp.27 = 0.125;
+        %tmp.28 = add %tmp.26 %tmp.27;
+        %tmp.29 = getm $.Toybox.Graphics;
+        %tmp.30 = getv %tmp.29 :ARC_COUNTER_CLOCKWISE;
+        %tmp.31 = 30;
+        %tmp.18 = newc %tmp.22 (%tmp.25, %tmp.28, %tmp.30, %tmp.31);
+        putv self :progressGauge %tmp.18;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 44 2 ]
+        %tmp.35 = getv ? :GT;
+        %tmp.36 = getv function ? %tmp.35 :NeedleGauge;
+        %tmp.37 = -0.25;
+        %tmp.38 = 0.25;
+        %tmp.39 = 0.75;
+        %tmp.40 = 1.25;
+        %tmp.32 = newc %tmp.36 (%tmp.37, %tmp.38, %tmp.39, %tmp.40);
+        putv self :intensityNeedleGauge %tmp.32;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 45 2 ]
+        %tmp.44 = getv ? :GT;
+        %tmp.45 = getv function ? %tmp.44 :NeedleGauge;
+        %tmp.46 = -0.25;
+        %tmp.47 = 0.25;
+        %tmp.48 = -25;
+        %tmp.49 = 25;
+        %tmp.41 = newc %tmp.45 (%tmp.46, %tmp.47, %tmp.48, %tmp.49);
+        putv self :aheadNeedleGauge %tmp.41;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 46 2 ]
+        %tmp.50 = getm $.Toybox.WatchUi;
+        %tmp.51 = getv function %tmp.50 :loadResource;
+        %tmp.53 = getv ? :Rez;
+        %tmp.54 = getv %tmp.53 :Drawables;
+        %tmp.55 = getv %tmp.54 :Flash_64_64;
+        %tmp.56 = invoke %tmp.50 %tmp.51(%tmp.55);
+        putv self :fFlash %tmp.56;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_38_26_47_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 50; ]
+    function tick1000() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_50_31_61_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 52 8 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_52_8_54_8_if_stmt:
+        %tmp.2 = getv ? :Web;
+        %tmp.3 = getv function %tmp.2 :getData;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        bf %tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_52_8_54_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_52_8_54_8_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_52_26_54_8_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 53 12 ]
+        %tmp.6 = getv ? :ParseWorkout;
+        %tmp.7 = getv function %tmp.6 :findActiveStep;
+        %tmp.9 = getv ? :Web;
+        %tmp.10 = getv function %tmp.9 :getData;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = invoke %tmp.6 %tmp.7(%tmp.11);
+        putv self :fWorkoutStatus %tmp.12;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_52_26_54_8_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_52_8_54_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_52_8_54_8_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 56 2 ]
+        %tmp.14 = getv ? :WorkoutStep;
+        %tmp.15 = getv function %tmp.14 :tick1000;
+        invoke %tmp.14 %tmp.15();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 58 2 ]
+        %tmp.16 = getm $.Toybox.WatchUi;
+        %tmp.17 = getv function %tmp.16 :requestUpdate;
+        invoke %tmp.16 %tmp.17();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 60 2 ]
+        %tmp.20 = getv ? :fCounter;
+        %tmp.21 = add %tmp.20 1;
+        putv self :fCounter dup %tmp.21;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_50_31_61_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 64; ]
+    function showSelectButton() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_64_28_67_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 65 2 ]
+        %tmp.2 = getv ? :GT;
+        %tmp.3 = getv function %tmp.2 :setColor;
+        %tmp.4 = getm $.Toybox.Graphics;
+        %tmp.5 = getv %tmp.4 :COLOR_WHITE;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 66 2 ]
+        %tmp.7 = getv ? :GT;
+        %tmp.8 = getv function %tmp.7 :fillPolyOnDial;
+        %tmp.9 = self;
+        %tmp.10 = getv function %tmp.9 :makePointer;
+        %tmp.11 = 0.1;
+        %tmp.12 = 0.1;
+        %tmp.13 = invoke %tmp.9 %tmp.10(%tmp.11, %tmp.12);
+        %tmp.14 = newd 1;
+        %tmp.15 = "rot";
+        %tmp.16 = 0.1735;
+        %tmp.17 = dup %tmp.14;
+        %tmp.18 = aputv %tmp.17 %tmp.15 %tmp.16;
+        invoke %tmp.7 %tmp.8(%tmp.13, %tmp.18);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_64_28_67_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 69; ]
+    function drawDial(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_69_28_73_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 70 2 ]
+        %tmp.2 = getv ? :GT;
+        %tmp.3 = getv function %tmp.2 :setDc;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 71 8 ]
+        %tmp.7 = getv ? :GT;
+        %tmp.8 = getv function %tmp.7 :clear;
+        %tmp.9 = getm $.Toybox.Graphics;
+        %tmp.10 = getv %tmp.9 :COLOR_BLACK;
+        invoke %tmp.7 %tmp.8(%tmp.10);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 72 2 ]
+        %tmp.11 = lgetv %dc;
+        %tmp.12 = getv function %tmp.11 :drawBitmap;
+        %tmp.14 = getv ? :GT;
+        %tmp.15 = getv %tmp.14 :cx;
+        %tmp.16 = 0.5;
+        %tmp.18 = getv ? :fFlash;
+        %tmp.19 = getv function %tmp.18 :getWidth;
+        %tmp.20 = invoke %tmp.18 %tmp.19();
+        %tmp.21 = mul %tmp.16 %tmp.20;
+        %tmp.22 = sub %tmp.15 %tmp.21;
+        %tmp.23 = 0.125;
+        %tmp.25 = getv ? :fFlash;
+        %tmp.26 = getv function %tmp.25 :getHeight;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        %tmp.28 = mul %tmp.23 %tmp.27;
+        %tmp.30 = getv ? :fFlash;
+        invoke %tmp.11 %tmp.12(%tmp.22, %tmp.28, %tmp.30);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_69_28_73_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 75; ]
+    function offScreenDownloadStatus(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_75_46_103_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 76 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :drawDial;
+        %tmp.4 = lgetv %dc;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 77 2 ]
+        %tmp.5 = self;
+        %tmp.6 = getv function %tmp.5 :showSelectButton;
+        invoke %tmp.5 %tmp.6();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 78 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_75_46_103_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_75_46_103_4_stop" ]
+        %font.1 = local;
+        %tmp.7 = getm $.Toybox.Graphics;
+        %tmp.8 = getv %tmp.7 :FONT_SMALL;
+        lputv %font.1 %tmp.8;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 79 8 ]
+        %tmp.10 = getv ? :GT;
+        %tmp.11 = getv function %tmp.10 :setColor;
+        %tmp.12 = getm $.Toybox.Graphics;
+        %tmp.13 = getv %tmp.12 :COLOR_WHITE;
+        invoke %tmp.10 %tmp.11(%tmp.13);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 81 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_75_46_103_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_75_46_103_4_stop" ]
+        %text.2 = local;
+        %tmp.14 = "";
+        lputv %text.2 %tmp.14;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 83 2 ]
+        %tmp.16 = getv ? :Web;
+        %tmp.17 = getv function %tmp.16 :getOutcome;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        push %tmp.18;
+        switch %tmp.18 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 84 3 ]
+        %tmp.19 = dup %tmp.18;
+        %tmp.21 = getv ? :Web;
+        %tmp.22 = getv %tmp.21 :NOT_DONE_YET;
+        %tmp.23 = getv function %tmp.19 :equals;
+        %tmp.24 = invoke %tmp.19 %tmp.23 (%tmp.22);
+        bt %tmp.24 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_84_3_86_9_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 87 3 ]
+        %tmp.25 = dup %tmp.18;
+        %tmp.27 = getv ? :Web;
+        %tmp.28 = getv %tmp.27 :DONE_DOWNLOADED_DATA;
+        %tmp.29 = getv function %tmp.25 :equals;
+        %tmp.30 = invoke %tmp.25 %tmp.29 (%tmp.28);
+        bt %tmp.30 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_87_3_90_9_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 91 3 ]
+        %tmp.31 = dup %tmp.18;
+        %tmp.33 = getv ? :Web;
+        %tmp.34 = getv %tmp.33 :DONE_STORED_DATA;
+        %tmp.35 = getv function %tmp.31 :equals;
+        %tmp.36 = invoke %tmp.31 %tmp.35 (%tmp.34);
+        bt %tmp.36 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_91_3_94_9_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 95 3 ]
+        %tmp.37 = dup %tmp.18;
+        %tmp.39 = getv ? :Web;
+        %tmp.40 = getv %tmp.39 :DONE_NO_DATA;
+        %tmp.41 = getv function %tmp.37 :equals;
+        %tmp.42 = invoke %tmp.37 %tmp.41 (%tmp.40);
+        bt %tmp.42 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_95_3_97_9_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 98 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_84_3_86_9_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 85 4 ]
+        %tmp.43 = "DOWNLOADING...";
+        lputv %text.2 %tmp.43;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 86 4 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_87_3_90_9_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 88 4 ]
+        %tmp.45 = getv ? :ParseWorkout;
+        %tmp.46 = getv function %tmp.45 :getWrapperInfo;
+        %tmp.48 = getv ? :Web;
+        %tmp.49 = getv function %tmp.48 :getData;
+        %tmp.50 = invoke %tmp.48 %tmp.49();
+        %tmp.51 = invoke %tmp.45 %tmp.46(%tmp.50);
+        %tmp.52 = "\n(FROM WEB)";
+        %tmp.53 = add %tmp.51 %tmp.52;
+        lputv %text.2 %tmp.53;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 89 4 ]
+        %tmp.54 = self;
+        %tmp.55 = getv function %tmp.54 :showSelectButton;
+        invoke %tmp.54 %tmp.55();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 90 4 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_91_3_94_9_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 92 4 ]
+        %tmp.57 = getv ? :ParseWorkout;
+        %tmp.58 = getv function %tmp.57 :getWrapperInfo;
+        %tmp.60 = getv ? :Web;
+        %tmp.61 = getv function %tmp.60 :getData;
+        %tmp.62 = invoke %tmp.60 %tmp.61();
+        %tmp.63 = invoke %tmp.57 %tmp.58(%tmp.62);
+        %tmp.64 = "\n(FROM STORE)";
+        %tmp.65 = add %tmp.63 %tmp.64;
+        lputv %text.2 %tmp.65;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 93 4 ]
+        %tmp.66 = self;
+        %tmp.67 = getv function %tmp.66 :showSelectButton;
+        invoke %tmp.66 %tmp.67();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 94 4 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_95_3_97_9_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 96 4 ]
+        %tmp.68 = "CHECK EMAIL\n& PASSWORD\nIN SETTINGS";
+        lputv %text.2 %tmp.68;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 97 4 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_98_3_98_10_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_defaultCodeBegin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_83_2_99_2_switchStmtEnd:
+        pop;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 102 8 ]
+        %tmp.69 = lgetv %dc;
+        %tmp.70 = getv function %tmp.69 :drawText;
+        %tmp.72 = getv ? :GT;
+        %tmp.73 = getv %tmp.72 :cx;
+        %tmp.75 = getv ? :GT;
+        %tmp.76 = getv %tmp.75 :cy;
+        %tmp.78 = lgetv %font.1;
+        %tmp.80 = lgetv %text.2;
+        %tmp.82 = getv ? :GT;
+        %tmp.83 = getv %tmp.82 :JCC;
+        invoke %tmp.69 %tmp.70(%tmp.73, %tmp.76, %tmp.78, %tmp.80, %tmp.83);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_75_46_103_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 105; ]
+    function offScreenShowWorkout(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_105_40_112_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 106 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :drawDial;
+        %tmp.4 = lgetv %dc;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 107 2 ]
+        %tmp.5 = self;
+        %tmp.6 = getv function %tmp.5 :showSelectButton;
+        invoke %tmp.5 %tmp.6();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 108 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_105_40_112_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_105_40_112_1_stop" ]
+        %text.1 = local;
+        %tmp.8 = getv ? :ParseWorkout;
+        %tmp.9 = getv function %tmp.8 :getWorkoutString;
+        %tmp.11 = getv ? :Web;
+        %tmp.12 = getv function %tmp.11 :getData;
+        %tmp.13 = invoke %tmp.11 %tmp.12();
+        %tmp.14 = invoke %tmp.8 %tmp.9(%tmp.13);
+        lputv %text.1 %tmp.14;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 109 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_105_40_112_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_105_40_112_1_stop" ]
+        %font.2 = local;
+        %tmp.15 = getm $.Toybox.Graphics;
+        %tmp.16 = getv %tmp.15 :FONT_TINY;
+        lputv %font.2 %tmp.16;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 110 8 ]
+        %tmp.18 = getv ? :GT;
+        %tmp.19 = getv function %tmp.18 :setColor;
+        %tmp.20 = getm $.Toybox.Graphics;
+        %tmp.21 = getv %tmp.20 :COLOR_WHITE;
+        invoke %tmp.18 %tmp.19(%tmp.21);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 111 2 ]
+        %tmp.22 = lgetv %dc;
+        %tmp.23 = getv function %tmp.22 :drawText;
+        %tmp.25 = getv ? :GT;
+        %tmp.26 = getv %tmp.25 :cx;
+        %tmp.28 = getv ? :GT;
+        %tmp.29 = getv %tmp.28 :cy;
+        %tmp.31 = lgetv %font.2;
+        %tmp.33 = lgetv %text.1;
+        %tmp.35 = getv ? :GT;
+        %tmp.36 = getv %tmp.35 :JCC;
+        invoke %tmp.22 %tmp.23(%tmp.26, %tmp.29, %tmp.31, %tmp.33, %tmp.36);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_105_40_112_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 114; ]
+    function offScreenShowPower(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_114_38_121_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 115 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :drawDial;
+        %tmp.4 = lgetv %dc;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 116 2 ]
+        %tmp.5 = self;
+        %tmp.6 = getv function %tmp.5 :showSelectButton;
+        invoke %tmp.5 %tmp.6();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 117 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_114_38_121_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_114_38_121_1_stop" ]
+        %text.1 = local;
+        %tmp.8 = getv ? :ParseWorkout;
+        %tmp.9 = getv function %tmp.8 :getPacePowerRel;
+        %tmp.11 = getv ? :Web;
+        %tmp.12 = getv function %tmp.11 :getData;
+        %tmp.13 = invoke %tmp.11 %tmp.12();
+        %tmp.14 = invoke %tmp.8 %tmp.9(%tmp.13);
+        lputv %text.1 %tmp.14;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 118 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_114_38_121_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_114_38_121_1_stop" ]
+        %font.2 = local;
+        %tmp.15 = getm $.Toybox.Graphics;
+        %tmp.16 = getv %tmp.15 :FONT_SMALL;
+        lputv %font.2 %tmp.16;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 119 8 ]
+        %tmp.18 = getv ? :GT;
+        %tmp.19 = getv function %tmp.18 :setColor;
+        %tmp.20 = getm $.Toybox.Graphics;
+        %tmp.21 = getv %tmp.20 :COLOR_WHITE;
+        invoke %tmp.18 %tmp.19(%tmp.21);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 120 2 ]
+        %tmp.22 = lgetv %dc;
+        %tmp.23 = getv function %tmp.22 :drawText;
+        %tmp.25 = getv ? :GT;
+        %tmp.26 = getv %tmp.25 :cx;
+        %tmp.28 = getv ? :GT;
+        %tmp.29 = getv %tmp.28 :cy;
+        %tmp.31 = lgetv %font.2;
+        %tmp.33 = lgetv %text.1;
+        %tmp.35 = getv ? :GT;
+        %tmp.36 = getv %tmp.35 :JCC;
+        invoke %tmp.22 %tmp.23(%tmp.26, %tmp.29, %tmp.31, %tmp.33, %tmp.36);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_114_38_121_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 127; ]
+    function offScreenWaitGPS(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 128 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :drawDial;
+        %tmp.4 = lgetv %dc;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 129 2 ]
+        %tmp.5 = self;
+        %tmp.6 = getv function %tmp.5 :showSelectButton;
+        invoke %tmp.5 %tmp.6();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 131 2 ]
+        %tmp.8 = getv ? :GT;
+        %tmp.9 = getv function %tmp.8 :setColor;
+        %tmp.10 = getm $.Toybox.Graphics;
+        %tmp.11 = getv %tmp.10 :COLOR_DK_GREEN;
+        invoke %tmp.8 %tmp.9(%tmp.11);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 132 2 ]
+        %tmp.12 = lgetv %dc;
+        %tmp.13 = getv function %tmp.12 :setPenWidth;
+        %tmp.14 = 3;
+        invoke %tmp.12 %tmp.13(%tmp.14);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 134 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_stop" ]
+        %radStep.1 = local;
+        %tmp.15 = 6;
+        lputv %radStep.1 %tmp.15;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 136 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_stop" ]
+        %gpsAccuracy.2 = local;
+        %tmp.17 = getv ? :Tools;
+        %tmp.18 = getv function %tmp.17 :getInfoVal;
+        %tmp.20 = const :currentLocationAccuracy;
+        %tmp.21 = getm $.Toybox.Position;
+        %tmp.22 = getv %tmp.21 :QUALITY_NOT_AVAILABLE;
+        %tmp.23 = invoke %tmp.17 %tmp.18(%tmp.20, %tmp.22);
+        lputv %gpsAccuracy.2 %tmp.23;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 138 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_end" ]
+        %i.3 = local;
+        %tmp.24 = 0;
+        lputv %i.3 %tmp.24;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_test:
+        %tmp.26 = lgetv %i.3;
+        %tmp.28 = lgetv %gpsAccuracy.2;
+        %tmp.29 = lt %tmp.26 %tmp.28;
+        bf %tmp.29 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_41_140_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 139 3 ]
+        %tmp.30 = lgetv %dc;
+        %tmp.31 = getv function %tmp.30 :drawCircle;
+        %tmp.33 = getv ? :GT;
+        %tmp.34 = getv %tmp.33 :cx;
+        %tmp.35 = 1.4;
+        %tmp.37 = getv ? :GT;
+        %tmp.38 = getv %tmp.37 :cy;
+        %tmp.39 = mul %tmp.35 %tmp.38;
+        %tmp.40 = 1;
+        %tmp.42 = lgetv %i.3;
+        %tmp.43 = add %tmp.40 %tmp.42;
+        %tmp.45 = lgetv %radStep.1;
+        %tmp.46 = mul %tmp.43 %tmp.45;
+        invoke %tmp.30 %tmp.31(%tmp.34, %tmp.39, %tmp.46);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_41_140_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 138 ]
+        %tmp.49 = lgetv %i.3;
+        %tmp.50 = add %tmp.49 1;
+        lputv %i.3 %tmp.50;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_138_2_140_2_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 142 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_stop" ]
+        %text.4 = local;
+        %tmp.51 = newd 5;
+        %tmp.52 = getm $.Toybox.Position;
+        %tmp.53 = getv %tmp.52 :QUALITY_NOT_AVAILABLE;
+        %tmp.54 = "wait for GPS";
+        %tmp.55 = dup %tmp.51;
+        %tmp.56 = aputv %tmp.55 %tmp.53 %tmp.54;
+        %tmp.57 = getm $.Toybox.Position;
+        %tmp.58 = getv %tmp.57 :QUALITY_LAST_KNOWN;
+        %tmp.59 = "wait for GPS";
+        %tmp.60 = dup %tmp.56;
+        %tmp.61 = aputv %tmp.60 %tmp.58 %tmp.59;
+        %tmp.62 = getm $.Toybox.Position;
+        %tmp.63 = getv %tmp.62 :QUALITY_POOR;
+        %tmp.64 = "GPS weak";
+        %tmp.65 = dup %tmp.61;
+        %tmp.66 = aputv %tmp.65 %tmp.63 %tmp.64;
+        %tmp.67 = getm $.Toybox.Position;
+        %tmp.68 = getv %tmp.67 :QUALITY_USABLE;
+        %tmp.69 = "GPS usable";
+        %tmp.70 = dup %tmp.66;
+        %tmp.71 = aputv %tmp.70 %tmp.68 %tmp.69;
+        %tmp.72 = getm $.Toybox.Position;
+        %tmp.73 = getv %tmp.72 :QUALITY_GOOD;
+        %tmp.74 = "GPS good";
+        %tmp.75 = dup %tmp.71;
+        %tmp.76 = aputv %tmp.75 %tmp.73 %tmp.74;
+        %tmp.78 = lgetv %gpsAccuracy.2;
+        %tmp.79 = agetv %tmp.76 %tmp.78;
+        lputv %text.4 %tmp.79;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 150 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_stop" ]
+        %font.5 = local;
+        %tmp.80 = getm $.Toybox.Graphics;
+        %tmp.81 = getv %tmp.80 :FONT_LARGE;
+        lputv %font.5 %tmp.81;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 151 8 ]
+        %tmp.83 = getv ? :GT;
+        %tmp.84 = getv function %tmp.83 :setColor;
+        %tmp.85 = getm $.Toybox.Graphics;
+        %tmp.86 = getv %tmp.85 :COLOR_WHITE;
+        invoke %tmp.83 %tmp.84(%tmp.86);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 152 2 ]
+        %tmp.87 = lgetv %dc;
+        %tmp.88 = getv function %tmp.87 :drawText;
+        %tmp.90 = getv ? :GT;
+        %tmp.91 = getv %tmp.90 :cx;
+        %tmp.93 = getv ? :GT;
+        %tmp.94 = getv %tmp.93 :cy;
+        %tmp.96 = lgetv %font.5;
+        %tmp.98 = lgetv %text.4;
+        %tmp.100 = getv ? :GT;
+        %tmp.101 = getv %tmp.100 :JCC;
+        invoke %tmp.87 %tmp.88(%tmp.91, %tmp.94, %tmp.96, %tmp.98, %tmp.101);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_127_36_155_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 157; ]
+    function pauseScreen(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_157_34_166_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 158 2 ]
+        %tmp.2 = getv ? :GT;
+        %tmp.3 = getv function %tmp.2 :setDc;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 159 8 ]
+        %tmp.7 = getv ? :GT;
+        %tmp.8 = getv function %tmp.7 :clear;
+        %tmp.9 = getm $.Toybox.Graphics;
+        %tmp.10 = getv %tmp.9 :COLOR_BLACK;
+        invoke %tmp.7 %tmp.8(%tmp.10);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 160 8 ]
+        %tmp.12 = getv ? :GT;
+        %tmp.13 = getv function %tmp.12 :setColor;
+        %tmp.14 = getm $.Toybox.Graphics;
+        %tmp.15 = getv %tmp.14 :COLOR_DK_RED;
+        invoke %tmp.12 %tmp.13(%tmp.15);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 161 8 ]
+        %tmp.17 = getv ? :GT;
+        %tmp.18 = getv function %tmp.17 :fillPolyOnDial;
+        %tmp.19 = newa 4;
+        %tmp.20 = newa 2;
+        %tmp.21 = -0.5;
+        %tmp.22 = dup %tmp.20;
+        %tmp.23 = aputv %tmp.22 0 %tmp.21;
+        %tmp.24 = 0.5;
+        %tmp.25 = dup %tmp.23;
+        %tmp.26 = aputv %tmp.25 1 %tmp.24;
+        %tmp.27 = dup %tmp.19;
+        %tmp.28 = aputv %tmp.27 0 %tmp.26;
+        %tmp.29 = newa 2;
+        %tmp.30 = 0.5;
+        %tmp.31 = dup %tmp.29;
+        %tmp.32 = aputv %tmp.31 0 %tmp.30;
+        %tmp.33 = 0.5;
+        %tmp.34 = dup %tmp.32;
+        %tmp.35 = aputv %tmp.34 1 %tmp.33;
+        %tmp.36 = dup %tmp.28;
+        %tmp.37 = aputv %tmp.36 1 %tmp.35;
+        %tmp.38 = newa 2;
+        %tmp.39 = 0.5;
+        %tmp.40 = dup %tmp.38;
+        %tmp.41 = aputv %tmp.40 0 %tmp.39;
+        %tmp.42 = -0.5;
+        %tmp.43 = dup %tmp.41;
+        %tmp.44 = aputv %tmp.43 1 %tmp.42;
+        %tmp.45 = dup %tmp.37;
+        %tmp.46 = aputv %tmp.45 2 %tmp.44;
+        %tmp.47 = newa 2;
+        %tmp.48 = -0.5;
+        %tmp.49 = dup %tmp.47;
+        %tmp.50 = aputv %tmp.49 0 %tmp.48;
+        %tmp.51 = -0.5;
+        %tmp.52 = dup %tmp.50;
+        %tmp.53 = aputv %tmp.52 1 %tmp.51;
+        %tmp.54 = dup %tmp.46;
+        %tmp.55 = aputv %tmp.54 3 %tmp.53;
+        %tmp.56 = null;
+        invoke %tmp.17 %tmp.18(%tmp.55, %tmp.56);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 162 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_157_34_166_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_157_34_166_4_stop" ]
+        %font.1 = local;
+        %tmp.57 = getm $.Toybox.Graphics;
+        %tmp.58 = getv %tmp.57 :FONT_SMALL;
+        lputv %font.1 %tmp.58;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 163 8 ]
+        %tmp.60 = getv ? :GT;
+        %tmp.61 = getv function %tmp.60 :setColor;
+        %tmp.62 = getm $.Toybox.Graphics;
+        %tmp.63 = getv %tmp.62 :COLOR_WHITE;
+        invoke %tmp.60 %tmp.61(%tmp.63);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 164 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_157_34_166_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_157_34_166_4_stop" ]
+        %text.2 = local;
+        %tmp.64 = "Pause..";
+        lputv %text.2 %tmp.64;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 165 8 ]
+        %tmp.65 = lgetv %dc;
+        %tmp.66 = getv function %tmp.65 :drawText;
+        %tmp.68 = getv ? :GT;
+        %tmp.69 = getv %tmp.68 :cx;
+        %tmp.71 = getv ? :GT;
+        %tmp.72 = getv %tmp.71 :cy;
+        %tmp.74 = lgetv %font.1;
+        %tmp.76 = lgetv %text.2;
+        %tmp.78 = getv ? :GT;
+        %tmp.79 = getv %tmp.78 :JCC;
+        invoke %tmp.65 %tmp.66(%tmp.69, %tmp.72, %tmp.74, %tmp.76, %tmp.79);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_157_34_166_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 169; ]
+    function onScreenRunning(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_169_35_180_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 170 2 ]
+        %tmp.2 = getv ? :TheController;
+        %tmp.3 = getv %tmp.2 :fPage;
+        push %tmp.3;
+        switch %tmp.3 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 171 3 ]
+        %tmp.4 = dup %tmp.3;
+        %tmp.5 = 0;
+        %tmp.6 = getv function %tmp.4 :equals;
+        %tmp.7 = invoke %tmp.4 %tmp.6 (%tmp.5);
+        bt %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_171_3_173_9_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 174 3 ]
+        %tmp.8 = dup %tmp.3;
+        %tmp.9 = 1;
+        %tmp.10 = getv function %tmp.8 :equals;
+        %tmp.11 = invoke %tmp.8 %tmp.10 (%tmp.9);
+        bt %tmp.11 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_174_3_176_9_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 177 3 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_171_3_173_9_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 172 4 ]
+        %tmp.12 = self;
+        %tmp.13 = getv function %tmp.12 :onScreenRunningPage1;
+        %tmp.15 = lgetv %dc;
+        invoke %tmp.12 %tmp.13(%tmp.15);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 173 4 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_174_3_176_9_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 175 4 ]
+        %tmp.16 = self;
+        %tmp.17 = getv function %tmp.16 :onScreenRunningPage2;
+        %tmp.19 = lgetv %dc;
+        invoke %tmp.16 %tmp.17(%tmp.19);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 176 4 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_177_3_178_9_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_defaultCodeBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 178 4 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_170_2_179_2_switchStmtEnd:
+        pop;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_169_35_180_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 182; ]
+    function onScreenRunningPage2(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 183 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %type.1 = local;
+        %tmp.2 = getv ? :WorkoutStep;
+        %tmp.3 = getv %tmp.2 :typeString;
+        lputv %type.1 %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 184 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %color.2 = local;
+        %tmp.5 = getv ? :WorkoutStep;
+        %tmp.6 = getv function %tmp.5 :typeColor;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        lputv %color.2 %tmp.7;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 185 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %repOfReps.3 = local;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_begin:
+        %tmp.9 = getv ? :WorkoutStep;
+        %tmp.10 = getv %tmp.9 :reps;
+        %tmp.11 = 1;
+        %tmp.12 = gt %tmp.10 %tmp.11;
+        bf %tmp.12 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_true:
+        %tmp.14 = getv ? :WorkoutStep;
+        %tmp.15 = getv %tmp.14 :rep;
+        %tmp.16 = " / ";
+        %tmp.17 = add %tmp.15 %tmp.16;
+        %tmp.19 = getv ? :WorkoutStep;
+        %tmp.20 = getv %tmp.19 :reps;
+        %tmp.21 = add %tmp.17 %tmp.20;
+        push %tmp.21;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_false:
+        %tmp.23 = getv ? :WorkoutStep;
+        %tmp.24 = getv %tmp.23 :typeString;
+        push %tmp.24;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_end:
+        %tmp.25 = phi [%tmp.12 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_begin] [%tmp.21 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_true] [%tmp.24 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_false] [%tmp.25 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_185_18_185_98_end];
+        lputv %repOfReps.3 %tmp.25;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 186 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %repOfRepsFont.4 = local;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_begin:
+        %tmp.27 = getv ? :WorkoutStep;
+        %tmp.28 = getv %tmp.27 :reps;
+        %tmp.29 = 1;
+        %tmp.30 = gt %tmp.28 %tmp.29;
+        bf %tmp.30 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_true:
+        %tmp.31 = getm $.Toybox.Graphics;
+        %tmp.32 = getv %tmp.31 :FONT_NUMBER_MEDIUM;
+        push %tmp.32;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_false:
+        %tmp.33 = getm $.Toybox.Graphics;
+        %tmp.34 = getv %tmp.33 :FONT_LARGE;
+        push %tmp.34;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_end:
+        %tmp.35 = phi [%tmp.30 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_begin] [%tmp.32 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_true] [%tmp.34 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_false] [%tmp.35 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_186_22_186_84_end];
+        lputv %repOfRepsFont.4 %tmp.35;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 187 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %dataFont.5 = local;
+        %tmp.36 = getm $.Toybox.Graphics;
+        %tmp.37 = getv %tmp.36 :FONT_LARGE;
+        lputv %dataFont.5 %tmp.37;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 188 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %bigDataFont.6 = local;
+        %tmp.38 = getm $.Toybox.Graphics;
+        %tmp.39 = getv %tmp.38 :FONT_NUMBER_MEDIUM;
+        lputv %bigDataFont.6 %tmp.39;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 189 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %hugeDataFont.7 = local;
+        %tmp.40 = getm $.Toybox.Graphics;
+        %tmp.41 = getv %tmp.40 :FONT_NUMBER_HOT;
+        lputv %hugeDataFont.7 %tmp.41;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 190 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %dataCol.8 = local;
+        %tmp.42 = getm $.Toybox.Graphics;
+        %tmp.43 = getv %tmp.42 :COLOR_WHITE;
+        lputv %dataCol.8 %tmp.43;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 191 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %shadowCol.9 = local;
+        %tmp.44 = getm $.Toybox.Graphics;
+        %tmp.45 = getv %tmp.44 :COLOR_BLACK;
+        lputv %shadowCol.9 %tmp.45;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 192 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %dataPoint.10 = local;
+        %tmp.46 = newa 2;
+        %tmp.47 = 0;
+        %tmp.48 = dup %tmp.46;
+        %tmp.49 = aputv %tmp.48 0 %tmp.47;
+        %tmp.50 = 0.5;
+        %tmp.51 = dup %tmp.49;
+        %tmp.52 = aputv %tmp.51 1 %tmp.50;
+        lputv %dataPoint.10 %tmp.52;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 195 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop" ]
+        %p.11 = local;
+        %tmp.54 = getv ? :GT;
+        %tmp.55 = getv function %tmp.54 :mapPointToDial;
+        %tmp.57 = lgetv %dataPoint.10;
+        %tmp.58 = newd 1;
+        %tmp.59 = "rot";
+        %tmp.60 = 0.5;
+        %tmp.61 = dup %tmp.58;
+        %tmp.62 = aputv %tmp.61 %tmp.59 %tmp.60;
+        %tmp.63 = invoke %tmp.54 %tmp.55(%tmp.57, %tmp.62);
+        lputv %p.11 %tmp.63;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 196 2 ]
+        %tmp.65 = getv ? :GT;
+        %tmp.66 = getv function %tmp.65 :setColor;
+        %tmp.68 = lgetv %dataCol.8;
+        invoke %tmp.65 %tmp.66(%tmp.68);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 197 2 ]
+        %tmp.69 = lgetv %dc;
+        %tmp.70 = getv function %tmp.69 :drawText;
+        %tmp.72 = lgetv %p.11;
+        %tmp.73 = 0;
+        %tmp.74 = agetv %tmp.72 %tmp.73;
+        %tmp.76 = lgetv %p.11;
+        %tmp.77 = 1;
+        %tmp.78 = agetv %tmp.76 %tmp.77;
+        %tmp.80 = lgetv %bigDataFont.6;
+        %tmp.82 = getv ? :Tools;
+        %tmp.83 = getv function %tmp.82 :zoomDistance;
+        %tmp.85 = getv ? :WorkoutStep;
+        %tmp.86 = getv function %tmp.85 :distanceLeft;
+        %tmp.87 = invoke %tmp.85 %tmp.86();
+        %tmp.88 = invoke %tmp.82 %tmp.83(%tmp.87);
+        %tmp.90 = getv ? :GT;
+        %tmp.91 = getv %tmp.90 :JCC;
+        invoke %tmp.69 %tmp.70(%tmp.74, %tmp.78, %tmp.80, %tmp.88, %tmp.91);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 198 2 ]
+        %tmp.93 = getv ? :GT;
+        %tmp.94 = getv function %tmp.93 :setColor;
+        %tmp.96 = getv ? :WorkoutStep;
+        %tmp.97 = getv function %tmp.96 :typeColor;
+        %tmp.98 = invoke %tmp.96 %tmp.97();
+        invoke %tmp.93 %tmp.94(%tmp.98);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 199 2 ]
+        %tmp.100 = getv ? :progressGauge;
+        %tmp.101 = getv function %tmp.100 :draw;
+        %tmp.103 = getv ? :WorkoutStep;
+        %tmp.104 = getv function %tmp.103 :normalProgress;
+        %tmp.105 = invoke %tmp.103 %tmp.104();
+        %tmp.106 = 1.0;
+        invoke %tmp.100 %tmp.101(%tmp.105, %tmp.106);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 202 2 ]
+        %tmp.108 = getv ? :GT;
+        %tmp.109 = getv function %tmp.108 :mapPointToDial;
+        %tmp.110 = newa 2;
+        %tmp.111 = 0;
+        %tmp.112 = dup %tmp.110;
+        %tmp.113 = aputv %tmp.112 0 %tmp.111;
+        %tmp.114 = 0;
+        %tmp.115 = dup %tmp.113;
+        %tmp.116 = aputv %tmp.115 1 %tmp.114;
+        %tmp.117 = newd 0;
+        %tmp.118 = invoke %tmp.108 %tmp.109(%tmp.116, %tmp.117);
+        lputv %p.11 %tmp.118;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 203 2 ]
+        %tmp.119 = lgetv %dc;
+        %tmp.120 = getv function %tmp.119 :setColor;
+        %tmp.121 = getm $.Toybox.Graphics;
+        %tmp.122 = getv %tmp.121 :COLOR_BLACK;
+        %tmp.123 = getm $.Toybox.Graphics;
+        %tmp.124 = getv %tmp.123 :COLOR_YELLOW;
+        invoke %tmp.119 %tmp.120(%tmp.122, %tmp.124);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 204 2 ]
+        %tmp.125 = lgetv %dc;
+        %tmp.126 = getv function %tmp.125 :drawText;
+        %tmp.128 = lgetv %p.11;
+        %tmp.129 = 0;
+        %tmp.130 = agetv %tmp.128 %tmp.129;
+        %tmp.132 = lgetv %p.11;
+        %tmp.133 = 1;
+        %tmp.134 = agetv %tmp.132 %tmp.133;
+        %tmp.136 = lgetv %repOfRepsFont.4;
+        %tmp.137 = " ";
+        %tmp.139 = lgetv %repOfReps.3;
+        %tmp.140 = add %tmp.137 %tmp.139;
+        %tmp.141 = " ";
+        %tmp.142 = add %tmp.140 %tmp.141;
+        %tmp.144 = getv ? :GT;
+        %tmp.145 = getv %tmp.144 :JCC;
+        invoke %tmp.125 %tmp.126(%tmp.130, %tmp.134, %tmp.136, %tmp.142, %tmp.145);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 207 2 ]
+        %tmp.147 = getv ? :GT;
+        %tmp.148 = getv function %tmp.147 :setColor;
+        %tmp.150 = lgetv %dataCol.8;
+        invoke %tmp.147 %tmp.148(%tmp.150);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 208 2 ]
+        %tmp.152 = getv ? :GT;
+        %tmp.153 = getv function %tmp.152 :mapPointToDial;
+        %tmp.155 = lgetv %dataPoint.10;
+        %tmp.156 = null;
+        %tmp.157 = invoke %tmp.152 %tmp.153(%tmp.155, %tmp.156);
+        lputv %p.11 %tmp.157;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 209 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_begin:
+        %tmp.159 = getv ? :fCounter;
+        %tmp.160 = 2;
+        %tmp.161 = mod %tmp.159 %tmp.160;
+        bf %tmp.161 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_true:
+        %tmp.163 = lgetv %shadowCol.9;
+        push %tmp.163;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_false:
+        %tmp.164 = getm $.Toybox.Graphics;
+        %tmp.165 = getv %tmp.164 :COLOR_RED;
+        push %tmp.165;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_end:
+        %tmp.166 = phi [%tmp.161 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_begin] [%tmp.163 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_true] [%tmp.165 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_false] [%tmp.166 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_209_14_209_49_end];
+        lputv %shadowCol.9 %tmp.166;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 210 2 ]
+        %tmp.168 = getv ? :GT;
+        %tmp.169 = getv function %tmp.168 :drawShadowedText;
+        %tmp.171 = lgetv %p.11;
+        %tmp.173 = lgetv %bigDataFont.6;
+        %tmp.175 = getv ? :WorkoutStep;
+        %tmp.176 = getv function %tmp.175 :currentHeartRate;
+        %tmp.177 = invoke %tmp.175 %tmp.176();
+        %tmp.178 = getv function %tmp.177 :format;
+        %tmp.179 = "%d";
+        %tmp.180 = invoke %tmp.177 %tmp.178(%tmp.179);
+        %tmp.182 = getv ? :GT;
+        %tmp.183 = getv %tmp.182 :JCC;
+        %tmp.185 = lgetv %dataCol.8;
+        %tmp.187 = lgetv %shadowCol.9;
+        invoke %tmp.168 %tmp.169(%tmp.171, %tmp.173, %tmp.180, %tmp.183, %tmp.185, %tmp.187);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_182_40_212_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 214; ]
+    function onScreenRunningPage1(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 216 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %type.1 = local;
+        %tmp.2 = getv ? :WorkoutStep;
+        %tmp.3 = getv %tmp.2 :typeString;
+        lputv %type.1 %tmp.3;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 217 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %color.2 = local;
+        %tmp.5 = getv ? :WorkoutStep;
+        %tmp.6 = getv function %tmp.5 :typeColor;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        lputv %color.2 %tmp.7;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 218 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %repOfReps.3 = local;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_begin:
+        %tmp.9 = getv ? :WorkoutStep;
+        %tmp.10 = getv %tmp.9 :reps;
+        %tmp.11 = 1;
+        %tmp.12 = gt %tmp.10 %tmp.11;
+        bf %tmp.12 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_true:
+        %tmp.14 = getv ? :WorkoutStep;
+        %tmp.15 = getv %tmp.14 :rep;
+        %tmp.16 = " / ";
+        %tmp.17 = add %tmp.15 %tmp.16;
+        %tmp.19 = getv ? :WorkoutStep;
+        %tmp.20 = getv %tmp.19 :reps;
+        %tmp.21 = add %tmp.17 %tmp.20;
+        push %tmp.21;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_false:
+        %tmp.23 = getv ? :WorkoutStep;
+        %tmp.24 = getv %tmp.23 :typeString;
+        push %tmp.24;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_end:
+        %tmp.25 = phi [%tmp.12 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_begin] [%tmp.21 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_true] [%tmp.24 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_false] [%tmp.25 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_218_18_218_98_end];
+        lputv %repOfReps.3 %tmp.25;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 219 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %repOfRepsFont.4 = local;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_begin:
+        %tmp.27 = getv ? :WorkoutStep;
+        %tmp.28 = getv %tmp.27 :reps;
+        %tmp.29 = 1;
+        %tmp.30 = gt %tmp.28 %tmp.29;
+        bf %tmp.30 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_true:
+        %tmp.31 = getm $.Toybox.Graphics;
+        %tmp.32 = getv %tmp.31 :FONT_NUMBER_MEDIUM;
+        push %tmp.32;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_false:
+        %tmp.33 = getm $.Toybox.Graphics;
+        %tmp.34 = getv %tmp.33 :FONT_LARGE;
+        push %tmp.34;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_end:
+        %tmp.35 = phi [%tmp.30 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_begin] [%tmp.32 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_true] [%tmp.34 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_false] [%tmp.35 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_219_22_219_84_end];
+        lputv %repOfRepsFont.4 %tmp.35;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 221 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %dataFont.5 = local;
+        %tmp.36 = getm $.Toybox.Graphics;
+        %tmp.37 = getv %tmp.36 :FONT_LARGE;
+        lputv %dataFont.5 %tmp.37;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 222 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %bigDataFont.6 = local;
+        %tmp.38 = getm $.Toybox.Graphics;
+        %tmp.39 = getv %tmp.38 :FONT_NUMBER_MEDIUM;
+        lputv %bigDataFont.6 %tmp.39;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 223 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %hugeDataFont.7 = local;
+        %tmp.40 = getm $.Toybox.Graphics;
+        %tmp.41 = getv %tmp.40 :FONT_NUMBER_HOT;
+        lputv %hugeDataFont.7 %tmp.41;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 224 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %dataCol.8 = local;
+        %tmp.42 = getm $.Toybox.Graphics;
+        %tmp.43 = getv %tmp.42 :COLOR_WHITE;
+        lputv %dataCol.8 %tmp.43;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 225 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %shadowCol.9 = local;
+        %tmp.44 = getm $.Toybox.Graphics;
+        %tmp.45 = getv %tmp.44 :COLOR_BLACK;
+        lputv %shadowCol.9 %tmp.45;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 226 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %dataPoint.10 = local;
+        %tmp.46 = newa 2;
+        %tmp.47 = 0;
+        %tmp.48 = dup %tmp.46;
+        %tmp.49 = aputv %tmp.48 0 %tmp.47;
+        %tmp.50 = 0.5;
+        %tmp.51 = dup %tmp.49;
+        %tmp.52 = aputv %tmp.51 1 %tmp.50;
+        lputv %dataPoint.10 %tmp.52;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 228 2 ]
+        %tmp.54 = getv ? :GT;
+        %tmp.55 = getv function %tmp.54 :setColor;
+        %tmp.57 = lgetv %dataCol.8;
+        invoke %tmp.54 %tmp.55(%tmp.57);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 231 2 ]
+        %tmp.59 = getv ? :GT;
+        %tmp.60 = getv function %tmp.59 :setColor;
+        %tmp.61 = getm $.Toybox.Graphics;
+        %tmp.62 = getv %tmp.61 :COLOR_PINK;
+        invoke %tmp.59 %tmp.60(%tmp.62);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 232 2 ]
+        %tmp.64 = getv ? :GT;
+        %tmp.65 = getv function %tmp.64 :fillPolyOnDial;
+        %tmp.66 = self;
+        %tmp.67 = getv function %tmp.66 :makeMark;
+        %tmp.69 = getv ? :markWidth;
+        %tmp.71 = getv ? :markLength;
+        %tmp.72 = invoke %tmp.66 %tmp.67(%tmp.69, %tmp.71);
+        %tmp.73 = newd 1;
+        %tmp.74 = "rot";
+        %tmp.75 = 0.0;
+        %tmp.76 = dup %tmp.73;
+        %tmp.77 = aputv %tmp.76 %tmp.74 %tmp.75;
+        invoke %tmp.64 %tmp.65(%tmp.72, %tmp.77);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 236 2 ]
+        %tmp.79 = getv ? :GT;
+        %tmp.80 = getv function %tmp.79 :setColor;
+        %tmp.82 = getv ? :distanceAheadColor;
+        invoke %tmp.79 %tmp.80(%tmp.82);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 237 2 ]
+        %tmp.84 = getv ? :aheadNeedleGauge;
+        %tmp.85 = getv function %tmp.84 :draw;
+        %tmp.86 = self;
+        %tmp.87 = getv function %tmp.86 :makePointer;
+        %tmp.89 = getv ? :pointerWidth;
+        %tmp.91 = getv ? :pointerLength;
+        %tmp.92 = invoke %tmp.86 %tmp.87(%tmp.89, %tmp.91);
+        %tmp.94 = getv ? :WorkoutStep;
+        %tmp.95 = getv function %tmp.94 :distanceAhead;
+        %tmp.96 = invoke %tmp.94 %tmp.95();
+        invoke %tmp.84 %tmp.85(%tmp.92, %tmp.96);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 238 2 ]
+        %tmp.98 = getv ? :GT;
+        %tmp.99 = getv function %tmp.98 :setColor;
+        %tmp.101 = lgetv %dataCol.8;
+        invoke %tmp.98 %tmp.99(%tmp.101);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 239 2 ]
+        %tmp.103 = getv ? :intensityNeedleGauge;
+        %tmp.104 = getv function %tmp.103 :draw;
+        %tmp.105 = self;
+        %tmp.106 = getv function %tmp.105 :makePointer;
+        %tmp.108 = getv ? :pointerWidth;
+        %tmp.110 = getv ? :pointerLength;
+        %tmp.111 = invoke %tmp.105 %tmp.106(%tmp.108, %tmp.110);
+        %tmp.113 = getv ? :WorkoutStep;
+        %tmp.114 = getv function %tmp.113 :intensity;
+        %tmp.115 = invoke %tmp.113 %tmp.114();
+        invoke %tmp.103 %tmp.104(%tmp.111, %tmp.115);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 243 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop" ]
+        %p.11 = local;
+        %tmp.117 = getv ? :GT;
+        %tmp.118 = getv function %tmp.117 :mapPointToDial;
+        %tmp.120 = lgetv %dataPoint.10;
+        %tmp.121 = newd 1;
+        %tmp.122 = "rot";
+        %tmp.123 = 0.75;
+        %tmp.124 = dup %tmp.121;
+        %tmp.125 = aputv %tmp.124 %tmp.122 %tmp.123;
+        %tmp.126 = invoke %tmp.117 %tmp.118(%tmp.120, %tmp.125);
+        lputv %p.11 %tmp.126;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 244 2 ]
+        %tmp.128 = getv ? :GT;
+        %tmp.129 = getv function %tmp.128 :drawShadowedText;
+        %tmp.131 = lgetv %p.11;
+        %tmp.133 = lgetv %hugeDataFont.7;
+        %tmp.135 = getv ? :WorkoutStep;
+        %tmp.136 = getv function %tmp.135 :distanceAhead;
+        %tmp.137 = invoke %tmp.135 %tmp.136();
+        %tmp.138 = getv function %tmp.137 :format;
+        %tmp.139 = "%d";
+        %tmp.140 = invoke %tmp.137 %tmp.138(%tmp.139);
+        %tmp.142 = getv ? :GT;
+        %tmp.143 = getv %tmp.142 :JCC;
+        %tmp.145 = getv ? :WorkoutStep;
+        %tmp.146 = getv function %tmp.145 :distanceAheadColor;
+        %tmp.147 = invoke %tmp.145 %tmp.146();
+        %tmp.148 = getm $.Toybox.Graphics;
+        %tmp.149 = getv %tmp.148 :COLOR_BLACK;
+        invoke %tmp.128 %tmp.129(%tmp.131, %tmp.133, %tmp.140, %tmp.143, %tmp.147, %tmp.149);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 247 2 ]
+        %tmp.151 = getv ? :GT;
+        %tmp.152 = getv function %tmp.151 :setColor;
+        %tmp.154 = lgetv %dataCol.8;
+        invoke %tmp.151 %tmp.152(%tmp.154);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 248 2 ]
+        %tmp.156 = getv ? :GT;
+        %tmp.157 = getv function %tmp.156 :mapPointToDial;
+        %tmp.159 = lgetv %dataPoint.10;
+        %tmp.160 = null;
+        %tmp.161 = invoke %tmp.156 %tmp.157(%tmp.159, %tmp.160);
+        lputv %p.11 %tmp.161;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 249 2 ]
+        %tmp.163 = getv ? :GT;
+        %tmp.164 = getv function %tmp.163 :drawShadowedText;
+        %tmp.166 = lgetv %p.11;
+        %tmp.168 = lgetv %bigDataFont.6;
+        %tmp.170 = getv ? :Tools;
+        %tmp.171 = getv function %tmp.170 :timeString;
+        %tmp.173 = getv ? :WorkoutStep;
+        %tmp.174 = getv function %tmp.173 :currentPace;
+        %tmp.175 = invoke %tmp.173 %tmp.174();
+        %tmp.176 = invoke %tmp.170 %tmp.171(%tmp.175);
+        %tmp.178 = getv ? :GT;
+        %tmp.179 = getv %tmp.178 :JCC;
+        %tmp.181 = lgetv %dataCol.8;
+        %tmp.183 = lgetv %shadowCol.9;
+        invoke %tmp.163 %tmp.164(%tmp.166, %tmp.168, %tmp.176, %tmp.179, %tmp.181, %tmp.183);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 264 2 ]
+        %tmp.185 = getv ? :GT;
+        %tmp.186 = getv function %tmp.185 :mapPointToDial;
+        %tmp.188 = lgetv %dataPoint.10;
+        %tmp.189 = newd 1;
+        %tmp.190 = "rot";
+        %tmp.191 = 0.25;
+        %tmp.192 = dup %tmp.189;
+        %tmp.193 = aputv %tmp.192 %tmp.190 %tmp.191;
+        %tmp.194 = invoke %tmp.185 %tmp.186(%tmp.188, %tmp.193);
+        lputv %p.11 %tmp.194;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 265 2 ]
+        %tmp.195 = lgetv %dc;
+        %tmp.196 = getv function %tmp.195 :setColor;
+        %tmp.197 = getm $.Toybox.Graphics;
+        %tmp.198 = getv %tmp.197 :COLOR_BLACK;
+        %tmp.199 = getm $.Toybox.Graphics;
+        %tmp.200 = getv %tmp.199 :COLOR_YELLOW;
+        invoke %tmp.195 %tmp.196(%tmp.198, %tmp.200);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 266 2 ]
+        %tmp.201 = lgetv %dc;
+        %tmp.202 = getv function %tmp.201 :drawText;
+        %tmp.204 = lgetv %p.11;
+        %tmp.205 = 0;
+        %tmp.206 = agetv %tmp.204 %tmp.205;
+        %tmp.208 = lgetv %p.11;
+        %tmp.209 = 1;
+        %tmp.210 = agetv %tmp.208 %tmp.209;
+        %tmp.212 = lgetv %repOfRepsFont.4;
+        %tmp.213 = " ";
+        %tmp.215 = lgetv %repOfReps.3;
+        %tmp.216 = add %tmp.213 %tmp.215;
+        %tmp.217 = " ";
+        %tmp.218 = add %tmp.216 %tmp.217;
+        %tmp.220 = getv ? :GT;
+        %tmp.221 = getv %tmp.220 :JCC;
+        invoke %tmp.201 %tmp.202(%tmp.206, %tmp.210, %tmp.212, %tmp.218, %tmp.221);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 269 2 ]
+        %tmp.223 = getv ? :GT;
+        %tmp.224 = getv function %tmp.223 :mapPointToDial;
+        %tmp.226 = lgetv %dataPoint.10;
+        %tmp.227 = newd 1;
+        %tmp.228 = "rot";
+        %tmp.229 = 0.5;
+        %tmp.230 = dup %tmp.227;
+        %tmp.231 = aputv %tmp.230 %tmp.228 %tmp.229;
+        %tmp.232 = invoke %tmp.223 %tmp.224(%tmp.226, %tmp.231);
+        lputv %p.11 %tmp.232;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 270 2 ]
+        %tmp.234 = getv ? :GT;
+        %tmp.235 = getv function %tmp.234 :setColor;
+        %tmp.237 = lgetv %dataCol.8;
+        invoke %tmp.234 %tmp.235(%tmp.237);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 271 2 ]
+        %tmp.238 = lgetv %dc;
+        %tmp.239 = getv function %tmp.238 :drawText;
+        %tmp.241 = lgetv %p.11;
+        %tmp.242 = 0;
+        %tmp.243 = agetv %tmp.241 %tmp.242;
+        %tmp.245 = lgetv %p.11;
+        %tmp.246 = 1;
+        %tmp.247 = agetv %tmp.245 %tmp.246;
+        %tmp.249 = lgetv %bigDataFont.6;
+        %tmp.251 = getv ? :Tools;
+        %tmp.252 = getv function %tmp.251 :zoomDistance;
+        %tmp.254 = getv ? :WorkoutStep;
+        %tmp.255 = getv function %tmp.254 :distanceLeft;
+        %tmp.256 = invoke %tmp.254 %tmp.255();
+        %tmp.257 = invoke %tmp.251 %tmp.252(%tmp.256);
+        %tmp.259 = getv ? :GT;
+        %tmp.260 = getv %tmp.259 :JCC;
+        invoke %tmp.238 %tmp.239(%tmp.243, %tmp.247, %tmp.249, %tmp.257, %tmp.260);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 272 2 ]
+        %tmp.262 = getv ? :GT;
+        %tmp.263 = getv function %tmp.262 :setColor;
+        %tmp.265 = getv ? :WorkoutStep;
+        %tmp.266 = getv function %tmp.265 :typeColor;
+        %tmp.267 = invoke %tmp.265 %tmp.266();
+        invoke %tmp.262 %tmp.263(%tmp.267);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 273 2 ]
+        %tmp.269 = getv ? :progressGauge;
+        %tmp.270 = getv function %tmp.269 :draw;
+        %tmp.272 = getv ? :WorkoutStep;
+        %tmp.273 = getv function %tmp.272 :normalProgress;
+        %tmp.274 = invoke %tmp.272 %tmp.273();
+        %tmp.275 = 1.0;
+        invoke %tmp.269 %tmp.270(%tmp.274, %tmp.275);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_214_40_278_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 281; ]
+    function grooveyMessages(dc as Dc, messages as Array) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_281_54_297_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 282 2 ]
+        %tmp.2 = getv ? :GT;
+        %tmp.3 = getv function %tmp.2 :setDc;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 283 2 ]
+        %tmp.7 = getv ? :GT;
+        %tmp.8 = getv function %tmp.7 :clear;
+        %tmp.9 = getm $.Toybox.Graphics;
+        %tmp.10 = getv %tmp.9 :COLOR_BLACK;
+        invoke %tmp.7 %tmp.8(%tmp.10);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 285 2 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_end" ]
+        %i.1 = local;
+        %tmp.11 = 0;
+        lputv %i.1 %tmp.11;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_test:
+        %tmp.13 = lgetv %i.1;
+        %tmp.14 = 10;
+        %tmp.15 = lt %tmp.13 %tmp.14;
+        bf %tmp.15 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 286 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_stop" ]
+        %radius.2 = local;
+        %tmp.17 = getv ? :Math;
+        %tmp.18 = getv function %tmp.17 :rand;
+        %tmp.19 = 3;
+        %tmp.20 = 25;
+        %tmp.21 = invoke %tmp.17 %tmp.18(%tmp.19, %tmp.20);
+        lputv %radius.2 %tmp.21;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 287 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_stop" ]
+        %dx.3 = local;
+        %tmp.23 = getv ? :Math;
+        %tmp.24 = getv function %tmp.23 :rand;
+        %tmp.26 = getv ? :GT;
+        %tmp.27 = getv %tmp.26 :cx;
+        %tmp.28 = sub 0 %tmp.27;
+        %tmp.30 = getv ? :GT;
+        %tmp.31 = getv %tmp.30 :cx;
+        %tmp.32 = invoke %tmp.23 %tmp.24(%tmp.28, %tmp.31);
+        lputv %dx.3 %tmp.32;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 288 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_stop" ]
+        %dy.4 = local;
+        %tmp.34 = getv ? :Math;
+        %tmp.35 = getv function %tmp.34 :rand;
+        %tmp.37 = getv ? :GT;
+        %tmp.38 = getv %tmp.37 :cy;
+        %tmp.39 = sub 0 %tmp.38;
+        %tmp.41 = getv ? :GT;
+        %tmp.42 = getv %tmp.41 :cy;
+        %tmp.43 = invoke %tmp.34 %tmp.35(%tmp.39, %tmp.42);
+        lputv %dy.4 %tmp.43;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 289 3 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_stop" ]
+        %colors.5 = local;
+        %tmp.44 = newa 4;
+        %tmp.45 = getm $.Toybox.Graphics;
+        %tmp.46 = getv %tmp.45 :COLOR_BLUE;
+        %tmp.47 = dup %tmp.44;
+        %tmp.48 = aputv %tmp.47 0 %tmp.46;
+        %tmp.49 = getm $.Toybox.Graphics;
+        %tmp.50 = getv %tmp.49 :COLOR_ORANGE;
+        %tmp.51 = dup %tmp.48;
+        %tmp.52 = aputv %tmp.51 1 %tmp.50;
+        %tmp.53 = getm $.Toybox.Graphics;
+        %tmp.54 = getv %tmp.53 :COLOR_PINK;
+        %tmp.55 = dup %tmp.52;
+        %tmp.56 = aputv %tmp.55 2 %tmp.54;
+        %tmp.57 = getm $.Toybox.Graphics;
+        %tmp.58 = getv %tmp.57 :COLOR_YELLOW;
+        %tmp.59 = dup %tmp.56;
+        %tmp.60 = aputv %tmp.59 3 %tmp.58;
+        lputv %colors.5 %tmp.60;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 290 3 ]
+        %tmp.62 = getv ? :GT;
+        %tmp.63 = getv function %tmp.62 :setColor;
+        %tmp.65 = lgetv %colors.5;
+        %tmp.67 = getv ? :Math;
+        %tmp.68 = getv function %tmp.67 :rand;
+        %tmp.69 = 0;
+        %tmp.70 = lgetv %colors.5;
+        %tmp.71 = getv function %tmp.70 :size;
+        %tmp.72 = invoke %tmp.70 %tmp.71();
+        %tmp.73 = 1;
+        %tmp.74 = sub %tmp.72 %tmp.73;
+        %tmp.75 = invoke %tmp.67 %tmp.68(%tmp.69, %tmp.74);
+        %tmp.76 = agetv %tmp.65 %tmp.75;
+        invoke %tmp.62 %tmp.63(%tmp.76);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 291 3 ]
+        %tmp.77 = lgetv %dc;
+        %tmp.78 = getv function %tmp.77 :fillCircle;
+        %tmp.80 = getv ? :GT;
+        %tmp.81 = getv %tmp.80 :cx;
+        %tmp.83 = lgetv %dx.3;
+        %tmp.84 = add %tmp.81 %tmp.83;
+        %tmp.86 = getv ? :GT;
+        %tmp.87 = getv %tmp.86 :cy;
+        %tmp.89 = lgetv %dy.4;
+        %tmp.90 = add %tmp.87 %tmp.89;
+        %tmp.92 = lgetv %radius.2;
+        invoke %tmp.77 %tmp.78(%tmp.84, %tmp.90, %tmp.92);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_31_292_2_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 285 ]
+        %tmp.95 = lgetv %i.1;
+        %tmp.96 = add %tmp.95 1;
+        lputv %i.1 %tmp.96;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_285_2_292_2_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 293 2 ]
+        %tmp.98 = getv ? :GT;
+        %tmp.99 = getv function %tmp.98 :setColor;
+        %tmp.100 = getm $.Toybox.Graphics;
+        %tmp.101 = getv %tmp.100 :COLOR_WHITE;
+        invoke %tmp.98 %tmp.99(%tmp.101);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 294 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_281_54_297_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_281_54_297_1_stop" ]
+        %dx.6 = local;
+        %tmp.103 = getv ? :Math;
+        %tmp.104 = getv function %tmp.103 :rand;
+        %tmp.105 = -15;
+        %tmp.106 = 15;
+        %tmp.107 = invoke %tmp.103 %tmp.104(%tmp.105, %tmp.106);
+        lputv %dx.6 %tmp.107;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 295 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_281_54_297_1_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_281_54_297_1_stop" ]
+        %dy.7 = local;
+        %tmp.109 = getv ? :Math;
+        %tmp.110 = getv function %tmp.109 :rand;
+        %tmp.111 = -15;
+        %tmp.112 = 15;
+        %tmp.113 = invoke %tmp.109 %tmp.110(%tmp.111, %tmp.112);
+        lputv %dy.7 %tmp.113;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 296 2 ]
+        %tmp.114 = lgetv %dc;
+        %tmp.115 = getv function %tmp.114 :drawText;
+        %tmp.117 = getv ? :GT;
+        %tmp.118 = getv %tmp.117 :cx;
+        %tmp.120 = lgetv %dx.6;
+        %tmp.121 = add %tmp.118 %tmp.120;
+        %tmp.123 = getv ? :GT;
+        %tmp.124 = getv %tmp.123 :cy;
+        %tmp.126 = lgetv %dy.7;
+        %tmp.127 = add %tmp.124 %tmp.126;
+        %tmp.128 = getm $.Toybox.Graphics;
+        %tmp.129 = getv %tmp.128 :FONT_LARGE;
+        %tmp.131 = lgetv %messages;
+        %tmp.133 = getv ? :Math;
+        %tmp.134 = getv function %tmp.133 :rand;
+        %tmp.135 = 0;
+        %tmp.136 = lgetv %messages;
+        %tmp.137 = getv function %tmp.136 :size;
+        %tmp.138 = invoke %tmp.136 %tmp.137();
+        %tmp.139 = 1;
+        %tmp.140 = sub %tmp.138 %tmp.139;
+        %tmp.141 = invoke %tmp.133 %tmp.134(%tmp.135, %tmp.140);
+        %tmp.142 = agetv %tmp.131 %tmp.141;
+        %tmp.144 = getv ? :GT;
+        %tmp.145 = getv %tmp.144 :JCC;
+        invoke %tmp.114 %tmp.115(%tmp.121, %tmp.127, %tmp.129, %tmp.142, %tmp.145);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_281_54_297_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 300; ]
+    function onScreenFinished(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_300_36_302_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 301 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :grooveyMessages;
+        %tmp.4 = lgetv %dc;
+        %tmp.5 = newa 7;
+        %tmp.6 = "Finished!";
+        %tmp.7 = dup %tmp.5;
+        %tmp.8 = aputv %tmp.7 0 %tmp.6;
+        %tmp.9 = "Done!";
+        %tmp.10 = dup %tmp.8;
+        %tmp.11 = aputv %tmp.10 1 %tmp.9;
+        %tmp.12 = "It's Over!";
+        %tmp.13 = dup %tmp.11;
+        %tmp.14 = aputv %tmp.13 2 %tmp.12;
+        %tmp.15 = "Relax now!";
+        %tmp.16 = dup %tmp.14;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        %tmp.18 = "Enjoy the ride!";
+        %tmp.19 = dup %tmp.17;
+        %tmp.20 = aputv %tmp.19 4 %tmp.18;
+        %tmp.21 = "That was fun!";
+        %tmp.22 = dup %tmp.20;
+        %tmp.23 = aputv %tmp.22 5 %tmp.21;
+        %tmp.24 = "Take it easy now!";
+        %tmp.25 = dup %tmp.23;
+        %tmp.26 = aputv %tmp.25 6 %tmp.24;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.26);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_300_36_302_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 304; ]
+    function onScreen(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_304_31_321_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 306 2 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_304_31_321_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_304_31_321_4_stop" ]
+        %backgroundColor.1 = local;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_begin:
+        %tmp.2 = getv ? :WorkoutStep;
+        %tmp.3 = getv function %tmp.2 :usingPower;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        bf %tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_true:
+        %tmp.5 = getm $.Toybox.Graphics;
+        %tmp.6 = getv %tmp.5 :COLOR_DK_GRAY;
+        push %tmp.6;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_false:
+        %tmp.7 = getm $.Toybox.Graphics;
+        %tmp.8 = getv %tmp.7 :COLOR_BLACK;
+        push %tmp.8;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_end:
+        %tmp.9 = phi [%tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_begin] [%tmp.6 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_true] [%tmp.8 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_false] [%tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_306_24_306_85_end];
+        lputv %backgroundColor.1 %tmp.9;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 307 8 ]
+        %tmp.11 = getv ? :GT;
+        %tmp.12 = getv function %tmp.11 :clear;
+        %tmp.14 = lgetv %backgroundColor.1;
+        invoke %tmp.11 %tmp.12(%tmp.14);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 308 8 ]
+        %tmp.16 = getv ? :GT;
+        %tmp.17 = getv function %tmp.16 :setColor;
+        %tmp.18 = getm $.Toybox.Graphics;
+        %tmp.19 = getv %tmp.18 :COLOR_WHITE;
+        invoke %tmp.16 %tmp.17(%tmp.19);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 310 8 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_8_319_8_if_stmt:
+        %tmp.21 = getv ? :Web;
+        %tmp.22 = getv function %tmp.21 :getData;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        bf %tmp.23 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_8_319_8_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_8_319_8_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_26_317_8_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 312 12 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_12_316_12_if_stmt:
+        %tmp.25 = getv ? :fWorkoutStatus;
+        %tmp.27 = getv ? :ParseWorkout;
+        %tmp.28 = getv %tmp.27 :RUNNING;
+        %tmp.29 = eq %tmp.25 %tmp.28;
+        bf %tmp.29 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_12_316_12_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_12_316_12_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_55_314_12_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 313 4 ]
+        %tmp.30 = self;
+        %tmp.31 = getv function %tmp.30 :onScreenRunning;
+        %tmp.33 = lgetv %dc;
+        invoke %tmp.30 %tmp.31(%tmp.33);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_55_314_12_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_12_316_12_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_12_316_12_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_314_19_316_12_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 315 4 ]
+        %tmp.34 = self;
+        %tmp.35 = getv function %tmp.34 :onScreenFinished;
+        %tmp.37 = lgetv %dc;
+        invoke %tmp.34 %tmp.35(%tmp.37);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_314_19_316_12_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_312_12_316_12_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_26_317_8_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_8_319_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_8_319_8_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_317_15_319_8_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 318 12 ]
+        %tmp.38 = lgetv %dc;
+        %tmp.39 = getv function %tmp.38 :drawText;
+        %tmp.41 = getv ? :GT;
+        %tmp.42 = getv %tmp.41 :cx;
+        %tmp.44 = getv ? :GT;
+        %tmp.45 = getv %tmp.44 :cy;
+        %tmp.46 = getm $.Toybox.Graphics;
+        %tmp.47 = getv %tmp.46 :FONT_SYSTEM_LARGE;
+        %tmp.48 = "Downloading...";
+        %tmp.50 = getv ? :GT;
+        %tmp.51 = getv %tmp.50 :JCC;
+        invoke %tmp.38 %tmp.39(%tmp.42, %tmp.45, %tmp.47, %tmp.48, %tmp.51);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_317_15_319_8_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_310_8_319_8_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_304_31_321_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 323; ]
+    function offShowQuitting(dc as Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_323_35_325_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 324 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :grooveyMessages;
+        %tmp.4 = lgetv %dc;
+        %tmp.5 = newa 1;
+        %tmp.6 = "Thanks for\nusing this App!";
+        %tmp.7 = dup %tmp.5;
+        %tmp.8 = aputv %tmp.7 0 %tmp.6;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.8);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_323_35_325_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 328; ]
+    function onUpdate(dc as Graphics.Dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_328_40_364_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 330 2 ]
+        %tmp.2 = getv ? :GT;
+        %tmp.3 = getv function %tmp.2 :setDc;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 332 8 ]
+        %tmp.7 = getv ? :TheController;
+        %tmp.8 = getv function %tmp.7 :state;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        push %tmp.9;
+        switch %tmp.9 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 333 12 ]
+        %tmp.10 = dup %tmp.9;
+        %tmp.12 = getv ? :TheController;
+        %tmp.13 = getv %tmp.12 :OFF_SHOW_DOWNLOAD_STATUS;
+        %tmp.14 = getv function %tmp.10 :equals;
+        %tmp.15 = invoke %tmp.10 %tmp.14 (%tmp.13);
+        bt %tmp.15 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_333_12_335_17_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 336 3 ]
+        %tmp.16 = dup %tmp.9;
+        %tmp.18 = getv ? :TheController;
+        %tmp.19 = getv %tmp.18 :OFF_SHOW_WORKOUT;
+        %tmp.20 = getv function %tmp.16 :equals;
+        %tmp.21 = invoke %tmp.16 %tmp.20 (%tmp.19);
+        bt %tmp.21 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_336_3_338_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 340 3 ]
+        %tmp.22 = dup %tmp.9;
+        %tmp.24 = getv ? :TheController;
+        %tmp.25 = getv %tmp.24 :OFF_SHOW_POWER;
+        %tmp.26 = getv function %tmp.22 :equals;
+        %tmp.27 = invoke %tmp.22 %tmp.26 (%tmp.25);
+        bt %tmp.27 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_340_3_342_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 344 3 ]
+        %tmp.28 = dup %tmp.9;
+        %tmp.30 = getv ? :TheController;
+        %tmp.31 = getv %tmp.30 :OFF_SHOW_GPS_STATUS;
+        %tmp.32 = getv function %tmp.28 :equals;
+        %tmp.33 = invoke %tmp.28 %tmp.32 (%tmp.31);
+        bt %tmp.33 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_344_3_346_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 348 3 ]
+        %tmp.34 = dup %tmp.9;
+        %tmp.36 = getv ? :TheController;
+        %tmp.37 = getv %tmp.36 :OFF_SHOW_QUITTING;
+        %tmp.38 = getv function %tmp.34 :equals;
+        %tmp.39 = invoke %tmp.34 %tmp.38 (%tmp.37);
+        bt %tmp.39 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_348_3_350_8_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 352 12 ]
+        %tmp.40 = dup %tmp.9;
+        %tmp.42 = getv ? :TheController;
+        %tmp.43 = getv %tmp.42 :ON;
+        %tmp.44 = getv function %tmp.40 :equals;
+        %tmp.45 = invoke %tmp.40 %tmp.44 (%tmp.43);
+        bt %tmp.45 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_352_12_354_17_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 355 12 ]
+        %tmp.46 = dup %tmp.9;
+        %tmp.48 = getv ? :TheController;
+        %tmp.49 = getv %tmp.48 :PAUSED;
+        %tmp.50 = getv function %tmp.46 :equals;
+        %tmp.51 = invoke %tmp.46 %tmp.50 (%tmp.49);
+        bt %tmp.51 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_355_12_355_37_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 356 12 ]
+        %tmp.52 = dup %tmp.9;
+        %tmp.54 = getv ? :TheController;
+        %tmp.55 = getv %tmp.54 :STOPPED;
+        %tmp.56 = getv function %tmp.52 :equals;
+        %tmp.57 = invoke %tmp.52 %tmp.56 (%tmp.55);
+        bt %tmp.57 @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_356_12_358_17_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 359 12 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_333_12_335_17_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 334 16 ]
+        %tmp.58 = self;
+        %tmp.59 = getv function %tmp.58 :offScreenDownloadStatus;
+        %tmp.61 = lgetv %dc;
+        invoke %tmp.58 %tmp.59(%tmp.61);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 335 12 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_336_3_338_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 337 4 ]
+        %tmp.62 = self;
+        %tmp.63 = getv function %tmp.62 :offScreenShowWorkout;
+        %tmp.65 = lgetv %dc;
+        invoke %tmp.62 %tmp.63(%tmp.65);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 338 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_340_3_342_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 341 4 ]
+        %tmp.66 = self;
+        %tmp.67 = getv function %tmp.66 :offScreenShowPower;
+        %tmp.69 = lgetv %dc;
+        invoke %tmp.66 %tmp.67(%tmp.69);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 342 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_344_3_346_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 345 4 ]
+        %tmp.70 = self;
+        %tmp.71 = getv function %tmp.70 :offScreenWaitGPS;
+        %tmp.73 = lgetv %dc;
+        invoke %tmp.70 %tmp.71(%tmp.73);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 346 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_348_3_350_8_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 349 4 ]
+        %tmp.74 = self;
+        %tmp.75 = getv function %tmp.74 :offShowQuitting;
+        %tmp.77 = lgetv %dc;
+        invoke %tmp.74 %tmp.75(%tmp.77);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 350 3 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_352_12_354_17_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 353 16 ]
+        %tmp.78 = self;
+        %tmp.79 = getv function %tmp.78 :onScreen;
+        %tmp.81 = lgetv %dc;
+        invoke %tmp.78 %tmp.79(%tmp.81);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 354 12 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_355_12_355_37_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_356_12_358_17_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 357 16 ]
+        %tmp.82 = self;
+        %tmp.83 = getv function %tmp.82 :pauseScreen;
+        %tmp.85 = lgetv %dc;
+        invoke %tmp.82 %tmp.83(%tmp.85);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 358 12 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_359_12_360_43_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_defaultCodeBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 360 16 ]
+        %tmp.86 = self;
+        %tmp.87 = getv function %tmp.86 :offScreenDownloadStatus;
+        %tmp.89 = lgetv %dc;
+        invoke %tmp.86 %tmp.87(%tmp.89);
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_332_8_361_8_switchStmtEnd:
+        pop;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 363 2 ]
+        %tmp.91 = getv ? :GT;
+        %tmp.92 = getv function %tmp.91 :freeDc;
+        invoke %tmp.91 %tmp.92();
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_328_40_364_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 366; ]
+    function onTimerLap() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_366_22_368_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc" 367 2 ]
+        %tmp.2 = getv ? :WorkoutStep;
+        %tmp.3 = getv function %tmp.2 :onLap;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_WorkoutApp_source_WorkoutAppView_mc_366_22_368_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 375; ]
+    function onShow() as Void {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 382; ]
+    function onHide() as Void {
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/WorkoutAppView.mc"; @line = 1; ]
+<init> {
+}

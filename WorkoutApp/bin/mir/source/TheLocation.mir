@@ -1,0 +1,11 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/TheLocation.mc"; @line = 2; ]
+import Toybox.Position;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/TheLocation.mc"; @line = 4; ]
+module TheLocation {
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/TheLocation.mc"; @line = 4; ]
+    <init> {
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/WorkoutApp/source/TheLocation.mc"; @line = 2; ]
+<init> {
+}

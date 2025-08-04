@@ -1,0 +1,225 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 1; ]
+import Toybox.Activity;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 2; ]
+import Toybox.Lang;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 3; ]
+import Toybox.Time;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 4; ]
+import Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 5; ]
+import Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 7; ]
+class RacePacerView extends WatchUi.DataField{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 7; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 9; @position = 16; ]
+    private
+    var fAhead as Number = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 12; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_12_26_16_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 13 8 ]
+        %tmp.2 = getv ? :DataField;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 15 8 ]
+        %tmp.4 = 0;
+        putv self :fAhead %tmp.4;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_12_26_16_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 19; ]
+    function compute(info as Activity.Info) as Numeric or Duration or String or Null {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 24 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_stop" ]
+        %distance.1 = local;
+        %tmp.1 = 0;
+        lputv %distance.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 25 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_stop" ]
+        %time.2 = local;
+        %tmp.2 = 0;
+        lputv %time.2 %tmp.2;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 27 8 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_27_8_29_8_if_stmt:
+        %tmp.4 = lgetv %info;
+        %tmp.6 = const :elapsedDistance;
+        %tmp.7 = canhazplz %tmp.4 %tmp.6;
+        bf %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_27_8_29_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_27_8_29_8_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_27_38_29_8_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 28 12 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_begin:
+        %tmp.8 = lgetv %info;
+        %tmp.9 = as %tmp.8 { (interface { var elapsedDistance; }) };
+        %tmp.10 = getv %tmp.9 :elapsedDistance;
+        %tmp.11 = null;
+        %tmp.12 = ne %tmp.10 %tmp.11;
+        bf %tmp.12 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_true:
+        %tmp.13 = lgetv %info;
+        %tmp.14 = as %tmp.13 { (interface { var elapsedDistance; }) };
+        %tmp.15 = getv %tmp.14 :elapsedDistance;
+        push %tmp.15;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_false:
+        %tmp.16 = 0;
+        push %tmp.16;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_end:
+        %tmp.17 = phi [%tmp.12 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_begin] [%tmp.15 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_true] [%tmp.16 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_false] [%tmp.17 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_28_23_28_77_end];
+        lputv %distance.1 %tmp.17;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_27_38_29_8_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_27_8_29_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_27_8_29_8_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 31 8 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_31_8_33_8_if_stmt:
+        %tmp.19 = lgetv %info;
+        %tmp.21 = const :elapsedTime;
+        %tmp.22 = canhazplz %tmp.19 %tmp.21;
+        bf %tmp.22 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_31_8_33_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_31_8_33_8_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_31_34_33_8_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 32 12 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_begin:
+        %tmp.23 = lgetv %info;
+        %tmp.24 = as %tmp.23 { (interface { var elapsedTime; }) };
+        %tmp.25 = getv %tmp.24 :elapsedTime;
+        %tmp.26 = null;
+        %tmp.27 = ne %tmp.25 %tmp.26;
+        bf %tmp.27 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_true:
+        %tmp.28 = lgetv %info;
+        %tmp.29 = as %tmp.28 { (interface { var elapsedTime; }) };
+        %tmp.30 = getv %tmp.29 :elapsedTime;
+        push %tmp.30;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_false:
+        %tmp.31 = 0;
+        push %tmp.31;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_end:
+        %tmp.32 = phi [%tmp.27 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_begin] [%tmp.30 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_true] [%tmp.31 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_false] [%tmp.32 @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_32_19_32_65_end];
+        lputv %time.2 %tmp.32;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_31_34_33_8_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_31_8_33_8_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_31_8_33_8_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 36 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_stop" ]
+        %targetPace.3 = local;
+        %tmp.33 = 5;
+        lputv %targetPace.3 %tmp.33;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 37 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_stop" ]
+        %targetSpeed.4 = local;
+        %tmp.34 = 1000;
+        %tmp.35 = 1;
+        %tmp.36 = mul %tmp.34 %tmp.35;
+        %tmp.37 = getv function %tmp.36 :toFloat;
+        %tmp.38 = invoke %tmp.36 %tmp.37();
+        %tmp.40 = lgetv %targetPace.3;
+        %tmp.41 = 60000;
+        %tmp.42 = mul %tmp.40 %tmp.41;
+        %tmp.43 = div %tmp.38 %tmp.42;
+        lputv %targetSpeed.4 %tmp.43;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 38 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_stop" ]
+        %targetDistance.5 = local;
+        %tmp.45 = lgetv %targetSpeed.4;
+        %tmp.47 = lgetv %time.2;
+        %tmp.48 = mul %tmp.45 %tmp.47;
+        lputv %targetDistance.5 %tmp.48;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 41 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_stop" ]
+        %error.6 = local;
+        %tmp.50 = lgetv %distance.1;
+        %tmp.52 = lgetv %targetDistance.5;
+        %tmp.53 = sub %tmp.50 %tmp.52;
+        lputv %error.6 %tmp.53;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 43 8 ]
+        %tmp.54 = lgetv %error.6;
+        %tmp.55 = getv function %tmp.54 :toNumber;
+        %tmp.56 = invoke %tmp.54 %tmp.55();
+        putv self :fAhead %tmp.56;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 45 8 ]
+        %tmp.58 = lgetv %error.6;
+        ret %tmp.58;
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_19_85_46_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 50; ]
+    function onUpdate(dc as Graphics.Dc) as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 51 8 ]
+        %tmp.1 = lgetv %dc;
+        %tmp.2 = getv function %tmp.1 :setColor;
+        %tmp.3 = getm $.Toybox.Graphics;
+        %tmp.4 = getv %tmp.3 :COLOR_BLACK;
+        %tmp.5 = getm $.Toybox.Graphics;
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 52 8 ]
+        %tmp.7 = lgetv %dc;
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 53 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_stop" ]
+        %justification.1 = local;
+        %tmp.9 = getm $.Toybox.Graphics;
+        %tmp.10 = getv %tmp.9 :TEXT_JUSTIFY_CENTER;
+        %tmp.11 = getm $.Toybox.Graphics;
+        %tmp.12 = getv %tmp.11 :TEXT_JUSTIFY_VCENTER;
+        %tmp.13 = bitor %tmp.10 %tmp.12;
+        lputv %justification.1 %tmp.13;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 54 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_stop" ]
+        %font.2 = local;
+        %tmp.14 = getm $.Toybox.Graphics;
+        %tmp.15 = getv %tmp.14 :FONT_NUMBER_THAI_HOT;
+        lputv %font.2 %tmp.15;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 55 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_stop" ]
+        %x.3 = local;
+        %tmp.16 = 0.5;
+        %tmp.17 = lgetv %dc;
+        %tmp.18 = getv function %tmp.17 :getWidth;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = mul %tmp.16 %tmp.19;
+        lputv %x.3 %tmp.20;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 56 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_stop" ]
+        %y.4 = local;
+        %tmp.21 = 0.5;
+        %tmp.22 = lgetv %dc;
+        %tmp.23 = getv function %tmp.22 :getHeight;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        %tmp.25 = mul %tmp.21 %tmp.24;
+        lputv %y.4 %tmp.25;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 58 8 ]
+        %tmp.26 = lgetv %dc;
+        %tmp.27 = getv function %tmp.26 :setColor;
+        %tmp.28 = getm $.Toybox.Graphics;
+        %tmp.29 = getv %tmp.28 :COLOR_WHITE;
+        %tmp.30 = getm $.Toybox.Graphics;
+        %tmp.31 = getv %tmp.30 :COLOR_TRANSPARENT;
+        invoke %tmp.26 %tmp.27(%tmp.29, %tmp.31);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc" 59 8 ]
+        %tmp.32 = lgetv %dc;
+        %tmp.33 = getv function %tmp.32 :drawText;
+        %tmp.35 = lgetv %x.3;
+        %tmp.37 = lgetv %y.4;
+        %tmp.39 = lgetv %font.2;
+        %tmp.41 = getv ? :fAhead;
+        %tmp.42 = getv function %tmp.41 :format;
+        %tmp.43 = "%d";
+        %tmp.44 = invoke %tmp.41 %tmp.42(%tmp.43);
+        %tmp.46 = lgetv %justification.1;
+        invoke %tmp.32 %tmp.33(%tmp.35, %tmp.37, %tmp.39, %tmp.44, %tmp.46);
+_Users_drew_Google_Drive_Programming_Garmin_Development_RacePacer_source_RacePacerView_mc_50_48_60_4_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/RacePacer/source/RacePacerView.mc"; @line = 1; ]
+<init> {
+}

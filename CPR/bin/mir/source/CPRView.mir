@@ -1,0 +1,507 @@
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 1; ]
+using Toybox.WatchUi;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 2; ]
+using Toybox.Graphics;
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 4; ]
+class CPRView extends WatchUi.View{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 8; @position = 13; ]
+    private
+    var mMachine;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 9; @position = 13; ]
+    private
+    var mAlternate = 0;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 10; @position = 13; ]
+    private
+    var mTick;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 11; @position = 13; ]
+    private
+    var mCross;
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 15; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_15_26_17_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 16 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_15_26_17_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 20; ]
+    function onLayout(dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_20_26_24_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 22 8 ]
+        %tmp.1 = getm $.Toybox.WatchUi;
+        %tmp.2 = getv function %tmp.1 :loadResource;
+        %tmp.4 = getv ? :Rez;
+        %tmp.5 = getv %tmp.4 :Drawables;
+        %tmp.6 = getv %tmp.5 :Tick;
+        %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
+        putv self :mTick %tmp.7;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 23 8 ]
+        %tmp.8 = getm $.Toybox.WatchUi;
+        %tmp.9 = getv function %tmp.8 :loadResource;
+        %tmp.11 = getv ? :Rez;
+        %tmp.12 = getv %tmp.11 :Drawables;
+        %tmp.13 = getv %tmp.12 :Cross;
+        %tmp.14 = invoke %tmp.8 %tmp.9(%tmp.13);
+        putv self :mCross %tmp.14;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_20_26_24_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 29; ]
+    function onShow() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_29_22_34_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 30 2 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_30_2_33_5_if_stmt:
+        %tmp.2 = getv ? :mMachine;
+        %tmp.3 = null;
+        %tmp.4 = eq %tmp.2 %tmp.3;
+        bf %tmp.4 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_30_2_33_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_30_2_33_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_30_23_33_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 31 6 ]
+        %tmp.8 = getv ? :CPRstateMachine;
+        %tmp.5 = newc %tmp.8 ();
+        putv self :mMachine %tmp.5;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 32 6 ]
+        %tmp.10 = getv ? :mMachine;
+        %tmp.11 = getv function %tmp.10 :start;
+        invoke %tmp.10 %tmp.11();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_30_23_33_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_30_2_33_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_30_2_33_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_29_22_34_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 38; ]
+    function onUpdate(dc) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_38_26_90_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 40 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :onUpdate;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 45 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_38_26_90_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_38_26_90_4_stop" ]
+        %cycle.1 = local;
+        %tmp.7 = getv ? :mMachine;
+        %tmp.8 = getv function %tmp.7 :cycle;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        lputv %cycle.1 %tmp.9;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 47 8 ]
+        for @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_test @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_incr @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_init:
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_begin" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_end" ]
+        %i.2 = local;
+        %tmp.10 = 0;
+        lputv %i.2 %tmp.10;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_test:
+        %tmp.12 = lgetv %i.2;
+        %tmp.14 = lgetv %cycle.1;
+        %tmp.15 = lt %tmp.12 %tmp.14;
+        bf %tmp.15 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_begin:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 48 11 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_stop" ]
+        %theta.3 = local;
+        %tmp.16 = 2;
+        %tmp.18 = getv ? :Math;
+        %tmp.19 = getv %tmp.18 :PI;
+        %tmp.20 = mul %tmp.16 %tmp.19;
+        %tmp.22 = lgetv %i.2;
+        %tmp.23 = mul %tmp.20 %tmp.22;
+        %tmp.24 = 30;
+        %tmp.25 = div %tmp.23 %tmp.24;
+        lputv %theta.3 %tmp.25;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 49 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_stop" ]
+        %x.4 = local;
+        %tmp.26 = lgetv %dc;
+        %tmp.27 = getv function %tmp.26 :getWidth;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        %tmp.29 = 0.5;
+        %tmp.30 = mul %tmp.28 %tmp.29;
+        %tmp.31 = 1;
+        %tmp.32 = 0.85;
+        %tmp.34 = getv ? :Math;
+        %tmp.35 = getv function %tmp.34 :sin;
+        %tmp.37 = lgetv %theta.3;
+        %tmp.38 = invoke %tmp.34 %tmp.35(%tmp.37);
+        %tmp.39 = mul %tmp.32 %tmp.38;
+        %tmp.40 = add %tmp.31 %tmp.39;
+        %tmp.41 = mul %tmp.30 %tmp.40;
+        lputv %x.4 %tmp.41;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 50 9 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_stop" ]
+        %y.5 = local;
+        %tmp.42 = lgetv %dc;
+        %tmp.43 = getv function %tmp.42 :getHeight;
+        %tmp.44 = invoke %tmp.42 %tmp.43();
+        %tmp.45 = 0.5;
+        %tmp.46 = mul %tmp.44 %tmp.45;
+        %tmp.47 = 1;
+        %tmp.48 = 0.85;
+        %tmp.50 = getv ? :Math;
+        %tmp.51 = getv function %tmp.50 :cos;
+        %tmp.53 = lgetv %theta.3;
+        %tmp.54 = invoke %tmp.50 %tmp.51(%tmp.53);
+        %tmp.55 = mul %tmp.48 %tmp.54;
+        %tmp.56 = sub %tmp.47 %tmp.55;
+        %tmp.57 = mul %tmp.46 %tmp.56;
+        lputv %y.5 %tmp.57;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 51 9 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_stop" ]
+        %col.6 = local;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 53 9 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_9_80_9_if_stmt:
+        %tmp.59 = lgetv %i.2;
+        %tmp.61 = lgetv %cycle.1;
+        %tmp.62 = 2;
+        %tmp.63 = sub %tmp.61 %tmp.62;
+        %tmp.64 = lt %tmp.59 %tmp.63;
+        bf %tmp.64 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_9_80_9_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_9_80_9_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_27_59_9_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 54 10 ]
+        %tmp.65 = getm $.Toybox.Graphics;
+        %tmp.66 = getv %tmp.65 :COLOR_DK_GRAY;
+        lputv %col.6 %tmp.66;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 55 10 ]
+        %tmp.67 = lgetv %dc;
+        %tmp.68 = getv function %tmp.67 :setColor;
+        %tmp.70 = lgetv %col.6;
+        %tmp.71 = getm $.Toybox.Graphics;
+        %tmp.72 = getv %tmp.71 :COLOR_TRANSPARENT;
+        invoke %tmp.67 %tmp.68(%tmp.70, %tmp.72);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 56 10 ]
+        %tmp.73 = lgetv %dc;
+        %tmp.74 = getv function %tmp.73 :fillCircle;
+        %tmp.76 = lgetv %x.4;
+        %tmp.78 = lgetv %y.5;
+        %tmp.79 = 7;
+        invoke %tmp.73 %tmp.74(%tmp.76, %tmp.78, %tmp.79);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 57 10 ]
+        %tmp.80 = lgetv %dc;
+        %tmp.81 = getv function %tmp.80 :setColor;
+        %tmp.82 = getm $.Toybox.Graphics;
+        %tmp.83 = getv %tmp.82 :COLOR_WHITE;
+        %tmp.84 = getm $.Toybox.Graphics;
+        %tmp.85 = getv %tmp.84 :COLOR_TRANSPARENT;
+        invoke %tmp.80 %tmp.81(%tmp.83, %tmp.85);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 58 10 ]
+        %tmp.86 = lgetv %dc;
+        %tmp.87 = getv function %tmp.86 :fillCircle;
+        %tmp.89 = lgetv %x.4;
+        %tmp.90 = 1;
+        %tmp.91 = add %tmp.89 %tmp.90;
+        %tmp.93 = lgetv %y.5;
+        %tmp.94 = 2;
+        %tmp.95 = sub %tmp.93 %tmp.94;
+        %tmp.96 = 3;
+        invoke %tmp.86 %tmp.87(%tmp.91, %tmp.95, %tmp.96);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_27_59_9_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_9_80_9_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_9_80_9_if_false:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 59 16 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_16_80_9_if_stmt:
+        %tmp.98 = lgetv %i.2;
+        %tmp.100 = lgetv %cycle.1;
+        %tmp.101 = 1;
+        %tmp.102 = sub %tmp.100 %tmp.101;
+        %tmp.103 = lt %tmp.98 %tmp.102;
+        bf %tmp.103 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_16_80_9_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_16_80_9_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_35_66_9_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 60 10 ]
+        %tmp.104 = getm $.Toybox.Graphics;
+        %tmp.105 = getv %tmp.104 :COLOR_YELLOW;
+        lputv %col.6 %tmp.105;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 61 10 ]
+        %tmp.106 = lgetv %dc;
+        %tmp.107 = getv function %tmp.106 :setColor;
+        %tmp.108 = getm $.Toybox.Graphics;
+        %tmp.109 = getv %tmp.108 :COLOR_BLACK;
+        %tmp.110 = getm $.Toybox.Graphics;
+        %tmp.111 = getv %tmp.110 :COLOR_TRANSPARENT;
+        invoke %tmp.106 %tmp.107(%tmp.109, %tmp.111);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 62 10 ]
+        %tmp.112 = lgetv %dc;
+        %tmp.113 = getv function %tmp.112 :fillCircle;
+        %tmp.115 = lgetv %x.4;
+        %tmp.117 = lgetv %y.5;
+        %tmp.118 = 8;
+        invoke %tmp.112 %tmp.113(%tmp.115, %tmp.117, %tmp.118);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 63 10 ]
+        %tmp.119 = lgetv %dc;
+        %tmp.120 = getv function %tmp.119 :setColor;
+        %tmp.122 = lgetv %col.6;
+        %tmp.123 = getm $.Toybox.Graphics;
+        %tmp.124 = getv %tmp.123 :COLOR_TRANSPARENT;
+        invoke %tmp.119 %tmp.120(%tmp.122, %tmp.124);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 64 10 ]
+        %tmp.125 = lgetv %dc;
+        %tmp.126 = getv function %tmp.125 :drawText;
+        %tmp.128 = lgetv %x.4;
+        %tmp.130 = lgetv %y.5;
+        %tmp.131 = getm $.Toybox.Graphics;
+        %tmp.132 = getv %tmp.131 :FONT_SMALL;
+        %tmp.134 = lgetv %i.2;
+        %tmp.135 = 1;
+        %tmp.136 = add %tmp.134 %tmp.135;
+        %tmp.137 = getv function %tmp.136 :toString;
+        %tmp.138 = invoke %tmp.136 %tmp.137();
+        %tmp.140 = getv ? :CC;
+        invoke %tmp.125 %tmp.126(%tmp.128, %tmp.130, %tmp.132, %tmp.138, %tmp.140);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_35_66_9_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_16_80_9_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_16_80_9_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_66_16_80_9_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 67 10 ]
+        %tmp.141 = lgetv %dc;
+        %tmp.142 = getv function %tmp.141 :setColor;
+        %tmp.143 = getm $.Toybox.Graphics;
+        %tmp.144 = getv %tmp.143 :COLOR_BLACK;
+        %tmp.145 = getm $.Toybox.Graphics;
+        %tmp.146 = getv %tmp.145 :COLOR_TRANSPARENT;
+        invoke %tmp.141 %tmp.142(%tmp.144, %tmp.146);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 68 10 ]
+        %tmp.147 = lgetv %dc;
+        %tmp.148 = getv function %tmp.147 :fillCircle;
+        %tmp.150 = lgetv %x.4;
+        %tmp.152 = lgetv %y.5;
+        %tmp.153 = 8;
+        invoke %tmp.147 %tmp.148(%tmp.150, %tmp.152, %tmp.153);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 70 10 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_10_74_10_if_stmt:
+        %tmp.155 = getv ? :mAlternate;
+        %tmp.156 = 10;
+        %tmp.157 = gt %tmp.155 %tmp.156;
+        bf %tmp.157 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_10_74_10_if_false;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_10_74_10_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_30_72_10_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 71 11 ]
+        %tmp.158 = -1;
+        putv self :mAlternate %tmp.158;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_30_72_10_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_10_74_10_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_10_74_10_if_false:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_72_17_74_10_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 73 11 ]
+        %tmp.161 = getv ? :mAlternate;
+        %tmp.162 = add %tmp.161 1;
+        putv self :mAlternate dup %tmp.162;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_72_17_74_10_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_70_10_74_10_if_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 75 10 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_75_10_79_10_if_stmt:
+        %tmp.164 = getv ? :mAlternate;
+        %tmp.165 = 0;
+        %tmp.166 = gte %tmp.164 %tmp.165;
+        bf %tmp.166 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_75_10_79_10_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_75_10_79_10_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_75_30_79_10_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 76 11 ]
+        %tmp.167 = getm $.Toybox.Graphics;
+        %tmp.168 = getv %tmp.167 :COLOR_BLUE;
+        lputv %col.6 %tmp.168;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 77 11 ]
+        %tmp.169 = lgetv %dc;
+        %tmp.170 = getv function %tmp.169 :setColor;
+        %tmp.172 = lgetv %col.6;
+        %tmp.173 = getm $.Toybox.Graphics;
+        %tmp.174 = getv %tmp.173 :COLOR_TRANSPARENT;
+        invoke %tmp.169 %tmp.170(%tmp.172, %tmp.174);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 78 11 ]
+        %tmp.175 = lgetv %dc;
+        %tmp.176 = getv function %tmp.175 :drawText;
+        %tmp.178 = lgetv %x.4;
+        %tmp.180 = lgetv %y.5;
+        %tmp.181 = getm $.Toybox.Graphics;
+        %tmp.182 = getv %tmp.181 :FONT_SMALL;
+        %tmp.184 = lgetv %i.2;
+        %tmp.185 = 1;
+        %tmp.186 = add %tmp.184 %tmp.185;
+        %tmp.187 = getv function %tmp.186 :toString;
+        %tmp.188 = invoke %tmp.186 %tmp.187();
+        %tmp.190 = getv ? :CC;
+        invoke %tmp.175 %tmp.176(%tmp.178, %tmp.180, %tmp.182, %tmp.188, %tmp.190);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_75_30_79_10_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_75_10_79_10_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_75_10_79_10_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_66_16_80_9_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_59_16_80_9_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_53_9_80_9_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_40_81_8_stop:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_incr:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 47 ]
+        %tmp.193 = lgetv %i.2;
+        %tmp.194 = add %tmp.193 1;
+        lputv %i.2 %tmp.194;
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_test;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_47_8_81_8_for_end:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 86 5 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_38_26_90_4_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_38_26_90_4_stop" ]
+        %alert.7 = local;
+        %tmp.196 = getv ? :AlertCentre;
+        %tmp.197 = getv %tmp.196 :mmAlerts;
+        %tmp.198 = getv %tmp.197 :mCurrentAlert;
+        lputv %alert.7 %tmp.198;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 87 5 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_87_5_89_5_if_stmt:
+        %tmp.200 = lgetv %alert.7;
+        bf %tmp.200 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_87_5_89_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_87_5_89_5_if_true:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_87_15_89_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 88 6 ]
+        %tmp.201 = lgetv %alert.7;
+        %tmp.202 = getv function %tmp.201 :show;
+        %tmp.204 = lgetv %dc;
+        invoke %tmp.201 %tmp.202(%tmp.204);
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_87_15_89_5_stop:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_87_5_89_5_if_end;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_87_5_89_5_if_end:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_38_26_90_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 95; ]
+    function onHide() {
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 102; ]
+class CPRViewDelegate extends WatchUi.BehaviorDelegate{
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 102; ]
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 102; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 104; ]
+    function initialize() as Void {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_104_22_106_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 105 2 ]
+        %tmp.1 = getm $.Toybox.WatchUi;
+        %tmp.2 = getv %tmp.1 :BehaviorDelegate;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_104_22_106_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 108; ]
+    function onSelect() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_108_20_111_1_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 109 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :showMenu;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 110 2 ]
+        %tmp.3 = true;
+        ret %tmp.3;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_108_20_111_1_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 113; ]
+    function onBack() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_113_21_116_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 114 2 ]
+        %tmp.1 = self;
+        %tmp.2 = getv function %tmp.1 :showMenu;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 115 5 ]
+        %tmp.3 = true;
+        ret %tmp.3;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_113_21_116_4_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 119; ]
+    function showMenu() {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_119_23_125_5_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 120 8 ]
+        [ "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_119_23_125_5_start" "_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_119_23_125_5_stop" ]
+        %menu.1 = local;
+        %tmp.4 = getv ? :QuickMenu;
+        %tmp.5 = "What Next?";
+        %tmp.6 = self;
+        %tmp.7 = getv function %tmp.6 :method;
+        %tmp.9 = const :select;
+        %tmp.10 = invoke %tmp.6 %tmp.7(%tmp.9);
+        %tmp.1 = newc %tmp.4 (%tmp.5, %tmp.10);
+        lputv %menu.1 %tmp.1;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 121 5 ]
+        %tmp.11 = lgetv %menu.1;
+        %tmp.12 = getv function %tmp.11 :add;
+        %tmp.13 = "Resume CPR";
+        %tmp.15 = const :resume;
+        invoke %tmp.11 %tmp.12(%tmp.13, %tmp.15);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 122 5 ]
+        %tmp.16 = lgetv %menu.1;
+        %tmp.17 = getv function %tmp.16 :add;
+        %tmp.18 = "Abandon CPR";
+        %tmp.20 = const :abandon;
+        invoke %tmp.16 %tmp.17(%tmp.18, %tmp.20);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 123 5 ]
+        %tmp.21 = lgetv %menu.1;
+        %tmp.22 = getv function %tmp.21 :show;
+        invoke %tmp.21 %tmp.22();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 124 6 ]
+        %tmp.24 = getv ? :AlertCentre;
+        %tmp.25 = getv function %tmp.24 :stopMetronome;
+        invoke %tmp.24 %tmp.25();
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_119_23_125_5_stop:
+    }
+    [ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 127; ]
+    function select(option) {
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_127_27_141_4_start:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 128 5 ]
+        %tmp.2 = lgetv %option;
+        push %tmp.2;
+        switch %tmp.2 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_switchStmtBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 130 6 ]
+        %tmp.3 = dup %tmp.2;
+        %tmp.5 = const :resume;
+        %tmp.6 = getv function %tmp.3 :equals;
+        %tmp.7 = invoke %tmp.3 %tmp.6 (%tmp.5);
+        bt %tmp.7 @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_130_6_134_11_switchCase;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 136 6 ]
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_switchStmtDefault:
+        goto @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_defaultCodeBegin;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_130_6_134_11_switchCase:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 131 7 ]
+        %tmp.9 = getv ? :System;
+        %tmp.10 = getv function %tmp.9 :println;
+        %tmp.11 = "default option - to resume CPR";
+        invoke %tmp.9 %tmp.10(%tmp.11);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 132 7 ]
+        %tmp.13 = getv ? :AlertCentre;
+        %tmp.14 = getv function %tmp.13 :startMetronome;
+        invoke %tmp.13 %tmp.14();
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 133 7 ]
+        %tmp.16 = getv ? :System;
+        %tmp.17 = getv function %tmp.16 :println;
+        %tmp.18 = "starting metronome after select option";
+        invoke %tmp.16 %tmp.17(%tmp.18);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 134 6 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_136_6_138_11_switchCase:
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_defaultCodeBegin:
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 137 7 ]
+        %tmp.19 = getm $.Toybox.WatchUi;
+        %tmp.20 = getv function %tmp.19 :popView;
+        %tmp.21 = getm $.Toybox.WatchUi;
+        %tmp.22 = getv %tmp.21 :SLIDE_DOWN;
+        invoke %tmp.19 %tmp.20(%tmp.22);
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 138 6 ]
+        goto break @_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_switchStmtEnd;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_128_5_139_5_switchStmtEnd:
+        pop;
+[ "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc" 140 5 ]
+        %tmp.23 = true;
+        ret %tmp.23;
+_Users_drew_Google_Drive_Programming_Garmin_Development_CPR_source_CPRView_mc_127_27_141_4_stop:
+    }
+}
+[ @file = "/Users/drew/Google Drive/Programming/Garmin Development/CPR/source/CPRView.mc"; @line = 1; ]
+<init> {
+}

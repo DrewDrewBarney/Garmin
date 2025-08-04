@@ -1,0 +1,890 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="1" lineNum="34" parent="globals" pc="268435460" symbol="getApp"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="1" lineNum="35" parent="globals" pc="268435470" symbol="getApp"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="2" lineNum="8" parent="globals/WorkoutStep" pc="268435481" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="3" lineNum="5" parent="globals/WorkoutApp" pc="268435494" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/bin/gen/006-B3992-00/source/Rez.mcgen" id="4" lineNum="7" parent="globals/Rez" pc="268435506" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="5" lineNum="7" parent="globals/WorkoutView" pc="268435526" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="5" lineNum="13" parent="globals/WorkoutView" pc="268435537" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="5" lineNum="14" parent="globals/WorkoutView" pc="268435580" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="6" lineNum="84" parent="globals/Web" pc="268435616" symbol="saveData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="6" lineNum="85" parent="globals/Web" pc="268435618" symbol="saveData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="6" lineNum="86" parent="globals/Web" pc="268435626" symbol="saveData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="7" lineNum="90" parent="globals/Web" pc="268435658" symbol="loadData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="7" lineNum="91" parent="globals/Web" pc="268435660" symbol="loadData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="21" parent="globals/Web" pc="268435690" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="22" parent="globals/Web" pc="268435692" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="25" parent="globals/Web" pc="268435701" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="26" parent="globals/Web" pc="268435706" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="27" parent="globals/Web" pc="268435715" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="28" parent="globals/Web" pc="268435731" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="30" parent="globals/Web" pc="268435742" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="33" parent="globals/Web" pc="268435754" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="37" parent="globals/Web" pc="268435766" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="38" parent="globals/Web" pc="268435777" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="39" parent="globals/Web" pc="268435784" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="40" parent="globals/Web" pc="268435800" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="41" parent="globals/Web" pc="268435808" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="43" parent="globals/Web" pc="268435820" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="8" lineNum="44" parent="globals/Web" pc="268435835" symbol="onReceive"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="55" parent="globals/Web" pc="268435844" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="57" parent="globals/Web" pc="268435847" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="59" parent="globals/Web" pc="268435854" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="61" parent="globals/Web" pc="268435864" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="63" parent="globals/Web" pc="268435873" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="66" parent="globals/Web" pc="268435880" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="68" parent="globals/Web" pc="268435909" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="9" lineNum="80" parent="globals/Web" pc="268435942" symbol="makeRequest"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="10" lineNum="50" parent="globals/Web" pc="268435978" symbol="getBonaFides"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="10" lineNum="51" parent="globals/Web" pc="268435980" symbol="getBonaFides"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="10" lineNum="52" parent="globals/Web" pc="268436004" symbol="getBonaFides"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="12" lineNum="94" parent="globals/Web" pc="268436029" symbol="getData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="12" lineNum="95" parent="globals/Web" pc="268436031" symbol="getData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="12" lineNum="96" parent="globals/Web" pc="268436038" symbol="getData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Web.mc" id="12" lineNum="97" parent="globals/Web" pc="268436045" symbol="getData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="13" lineNum="92" parent="globals/WorkoutStep" pc="268436051" symbol="stepElapsedTime"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="13" lineNum="93" parent="globals/WorkoutStep" pc="268436061" symbol="stepElapsedTime"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="14" lineNum="118" parent="globals/WorkoutStep" pc="268436074" symbol="distanceLeft"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="14" lineNum="119" parent="globals/WorkoutStep" pc="268436084" symbol="distanceLeft"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="34" parent="globals/WorkoutStep" pc="268436103" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="36" parent="globals/WorkoutStep" pc="268436113" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="37" parent="globals/WorkoutStep" pc="268436124" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="39" parent="globals/WorkoutStep" pc="268436133" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="41" parent="globals/WorkoutStep" pc="268436140" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="42" parent="globals/WorkoutStep" pc="268436149" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="43" parent="globals/WorkoutStep" pc="268436158" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="44" parent="globals/WorkoutStep" pc="268436189" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="45" parent="globals/WorkoutStep" pc="268436216" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="15" lineNum="49" parent="globals/WorkoutStep" pc="268436246" symbol="update"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="16" lineNum="29" parent="globals/WorkoutStep" pc="268436254" symbol="onNewStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="16" lineNum="30" parent="globals/WorkoutStep" pc="268436264" symbol="onNewStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="16" lineNum="31" parent="globals/WorkoutStep" pc="268436277" symbol="onNewStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="17" lineNum="84" parent="globals/WorkoutStep" pc="268436289" symbol="normalProgress"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="17" lineNum="85" parent="globals/WorkoutStep" pc="268436299" symbol="normalProgress"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="18" lineNum="104" parent="globals/WorkoutStep" pc="268436330" symbol="normalDistanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="18" lineNum="105" parent="globals/WorkoutStep" pc="268436340" symbol="normalDistanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="19" lineNum="108" parent="globals/WorkoutStep" pc="268436371" symbol="distanceAheadColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="19" lineNum="109" parent="globals/WorkoutStep" pc="268436382" symbol="distanceAheadColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="19" lineNum="110" parent="globals/WorkoutStep" pc="268436386" symbol="distanceAheadColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="19" lineNum="111" parent="globals/WorkoutStep" pc="268436398" symbol="distanceAheadColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="19" lineNum="112" parent="globals/WorkoutStep" pc="268436407" symbol="distanceAheadColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="19" lineNum="113" parent="globals/WorkoutStep" pc="268436421" symbol="distanceAheadColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="19" lineNum="115" parent="globals/WorkoutStep" pc="268436429" symbol="distanceAheadColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="20" lineNum="62" parent="globals/WorkoutStep" pc="268436435" symbol="timerTime"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="20" lineNum="63" parent="globals/WorkoutStep" pc="268436445" symbol="timerTime"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="21" lineNum="80" parent="globals/WorkoutStep" pc="268436475" symbol="typeColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="21" lineNum="81" parent="globals/WorkoutStep" pc="268436485" symbol="typeColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="22" lineNum="127" parent="globals/WorkoutStep" pc="268436497" symbol="endOfStepWarning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="22" lineNum="128" parent="globals/WorkoutStep" pc="268436508" symbol="endOfStepWarning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="22" lineNum="129" parent="globals/WorkoutStep" pc="268436515" symbol="endOfStepWarning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="22" lineNum="130" parent="globals/WorkoutStep" pc="268436532" symbol="endOfStepWarning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="23" lineNum="96" parent="globals/WorkoutStep" pc="268436547" symbol="distanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="23" lineNum="97" parent="globals/WorkoutStep" pc="268436558" symbol="distanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="23" lineNum="98" parent="globals/WorkoutStep" pc="268436566" symbol="distanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="23" lineNum="99" parent="globals/WorkoutStep" pc="268436574" symbol="distanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="23" lineNum="100" parent="globals/WorkoutStep" pc="268436584" symbol="distanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="23" lineNum="101" parent="globals/WorkoutStep" pc="268436592" symbol="distanceAhead"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="24" lineNum="56" parent="globals/WorkoutStep" pc="268436602" symbol="elapsedDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="24" lineNum="57" parent="globals/WorkoutStep" pc="268436613" symbol="elapsedDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="24" lineNum="58" parent="globals/WorkoutStep" pc="268436633" symbol="elapsedDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="24" lineNum="59" parent="globals/WorkoutStep" pc="268436647" symbol="elapsedDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="25" lineNum="67" parent="globals/WorkoutStep" pc="268436650" symbol="currentSpeed"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="25" lineNum="68" parent="globals/WorkoutStep" pc="268436660" symbol="currentSpeed"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="26" lineNum="88" parent="globals/WorkoutStep" pc="268436688" symbol="stepElapsedDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="26" lineNum="89" parent="globals/WorkoutStep" pc="268436698" symbol="stepElapsedDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="27" lineNum="122" parent="globals/WorkoutStep" pc="268436711" symbol="intensity"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="27" lineNum="123" parent="globals/WorkoutStep" pc="268436721" symbol="intensity"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="28" lineNum="52" parent="globals/WorkoutStep" pc="268436750" symbol="onLap"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="28" lineNum="53" parent="globals/WorkoutStep" pc="268436760" symbol="onLap"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="29" lineNum="71" parent="globals/WorkoutStep" pc="268436780" symbol="currentPace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="29" lineNum="72" parent="globals/WorkoutStep" pc="268436790" symbol="currentPace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="30" lineNum="75" parent="globals/WorkoutStep" pc="268436818" symbol="targetPace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutStep.mc" id="30" lineNum="76" parent="globals/WorkoutStep" pc="268436828" symbol="targetPace"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="31" lineNum="16" parent="globals/WorkoutApp" pc="268436854" symbol="onStart"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="32" lineNum="24" parent="globals/WorkoutApp" pc="268436857" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="32" lineNum="25" parent="globals/WorkoutApp" pc="268436859" symbol="getInitialView"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="33" lineNum="9" parent="globals/WorkoutApp" pc="268436889" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="33" lineNum="10" parent="globals/WorkoutApp" pc="268436891" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="33" lineNum="11" parent="globals/WorkoutApp" pc="268436903" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="33" lineNum="12" parent="globals/WorkoutApp" pc="268436932" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="34" lineNum="20" parent="globals/WorkoutApp" pc="268436945" symbol="onStop"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="35" lineNum="28" parent="globals/WorkoutApp" pc="268436948" symbol="getData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutApp.mc" id="35" lineNum="29" parent="globals/WorkoutApp" pc="268436950" symbol="getData"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="36" lineNum="57" parent="globals/Tools" pc="268436962" symbol="zoomDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="36" lineNum="58" parent="globals/Tools" pc="268436972" symbol="zoomDistance"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="36" parent="globals/Tools" pc="268437013" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="37" parent="globals/Tools" pc="268437024" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="38" parent="globals/Tools" pc="268437031" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="40" parent="globals/Tools" pc="268437044" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="41" parent="globals/Tools" pc="268437064" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="43" parent="globals/Tools" pc="268437075" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="44" parent="globals/Tools" pc="268437094" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="46" parent="globals/Tools" pc="268437104" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="47" parent="globals/Tools" pc="268437126" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="50" parent="globals/Tools" pc="268437148" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="51" parent="globals/Tools" pc="268437188" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="52" parent="globals/Tools" pc="268437225" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="37" lineNum="54" parent="globals/Tools" pc="268437247" symbol="timeString"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="38" lineNum="10" parent="globals/Tools" pc="268437250" symbol="valueForKey"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="38" lineNum="11" parent="globals/Tools" pc="268437260" symbol="valueForKey"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="14" parent="globals/Tools" pc="268437308" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="15" parent="globals/Tools" pc="268437319" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="16" parent="globals/Tools" pc="268437323" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="17" parent="globals/Tools" pc="268437335" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="18" parent="globals/Tools" pc="268437343" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="19" parent="globals/Tools" pc="268437350" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="22" parent="globals/Tools" pc="268437369" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="25" parent="globals/Tools" pc="268437388" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="28" parent="globals/Tools" pc="268437407" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="20" parent="globals/Tools" pc="268437429" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="21" parent="globals/Tools" pc="268437437" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="23" parent="globals/Tools" pc="268437440" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="24" parent="globals/Tools" pc="268437448" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="26" parent="globals/Tools" pc="268437451" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="27" parent="globals/Tools" pc="268437459" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="29" parent="globals/Tools" pc="268437462" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="30" parent="globals/Tools" pc="268437470" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Tools.mc" id="39" lineNum="33" parent="globals/Tools" pc="268437477" symbol="getInfoVal"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="40" lineNum="195" parent="globals/WorkoutView" pc="268437490" symbol="onTimerLap"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="40" lineNum="196" parent="globals/WorkoutView" pc="268437492" symbol="onTimerLap"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="76" parent="globals/WorkoutView" pc="268437504" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="78" parent="globals/WorkoutView" pc="268437507" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="79" parent="globals/WorkoutView" pc="268437518" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="80" parent="globals/WorkoutView" pc="268437530" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="81" parent="globals/WorkoutView" pc="268437584" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="83" parent="globals/WorkoutView" pc="268437608" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="84" parent="globals/WorkoutView" pc="268437612" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="85" parent="globals/WorkoutView" pc="268437616" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="86" parent="globals/WorkoutView" pc="268437623" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="88" parent="globals/WorkoutView" pc="268437630" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="91" parent="globals/WorkoutView" pc="268437645" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="92" parent="globals/WorkoutView" pc="268437663" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="96" parent="globals/WorkoutView" pc="268437686" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="97" parent="globals/WorkoutView" pc="268437707" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="98" parent="globals/WorkoutView" pc="268437730" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="99" parent="globals/WorkoutView" pc="268437776" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="100" parent="globals/WorkoutView" pc="268437793" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="103" parent="globals/WorkoutView" pc="268437822" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="104" parent="globals/WorkoutView" pc="268437837" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="105" parent="globals/WorkoutView" pc="268437854" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="107" parent="globals/WorkoutView" pc="268437899" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="108" parent="globals/WorkoutView" pc="268437928" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="112" parent="globals/WorkoutView" pc="268437952" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="113" parent="globals/WorkoutView" pc="268437973" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="115" parent="globals/WorkoutView" pc="268437991" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="118" parent="globals/WorkoutView" pc="268438016" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="119" parent="globals/WorkoutView" pc="268438037" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="120" parent="globals/WorkoutView" pc="268438052" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="121" parent="globals/WorkoutView" pc="268438097" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="41" lineNum="122" parent="globals/WorkoutView" pc="268438120" symbol="onScreenRunning"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="42" lineNum="35" parent="globals/WorkoutView" pc="268438150" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="42" lineNum="37" parent="globals/WorkoutView" pc="268438152" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="42" lineNum="39" parent="globals/WorkoutView" pc="268438176" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="42" lineNum="40" parent="globals/WorkoutView" pc="268438184" symbol="compute"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="47" parent="globals/WorkoutView" pc="268438212" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="48" parent="globals/WorkoutView" pc="268438215" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="49" parent="globals/WorkoutView" pc="268438230" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="50" parent="globals/WorkoutView" pc="268438244" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="51" parent="globals/WorkoutView" pc="268438248" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="53" parent="globals/WorkoutView" pc="268438266" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="55" parent="globals/WorkoutView" pc="268438273" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="56" parent="globals/WorkoutView" pc="268438281" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="58" parent="globals/WorkoutView" pc="268438303" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="43" lineNum="62" parent="globals/WorkoutView" pc="268438310" symbol="offScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="155" parent="globals/WorkoutView" pc="268438345" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="157" parent="globals/WorkoutView" pc="268438347" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="158" parent="globals/WorkoutView" pc="268438362" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="159" parent="globals/WorkoutView" pc="268438376" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="161" parent="globals/WorkoutView" pc="268438394" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="163" parent="globals/WorkoutView" pc="268438402" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="164" parent="globals/WorkoutView" pc="268438413" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="166" parent="globals/WorkoutView" pc="268438427" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="44" lineNum="169" parent="globals/WorkoutView" pc="268438467" symbol="onScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="65" parent="globals/WorkoutView" pc="268438505" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="66" parent="globals/WorkoutView" pc="268438508" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="67" parent="globals/WorkoutView" pc="268438523" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="68" parent="globals/WorkoutView" pc="268438537" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="69" parent="globals/WorkoutView" pc="268438555" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="70" parent="globals/WorkoutView" pc="268438605" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="71" parent="globals/WorkoutView" pc="268438609" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="72" parent="globals/WorkoutView" pc="268438627" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="45" lineNum="73" parent="globals/WorkoutView" pc="268438634" symbol="pauseScreen"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="46" lineNum="149" parent="globals/WorkoutView" pc="268438669" symbol="onScreenFinished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="46" lineNum="150" parent="globals/WorkoutView" pc="268438671" symbol="onScreenFinished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="46" lineNum="151" parent="globals/WorkoutView" pc="268438686" symbol="onScreenFinished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="46" lineNum="152" parent="globals/WorkoutView" pc="268438704" symbol="onScreenFinished"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="47" lineNum="27" parent="globals/WorkoutView" pc="268438742" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="47" lineNum="28" parent="globals/WorkoutView" pc="268438744" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="47" lineNum="29" parent="globals/WorkoutView" pc="268438756" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="47" lineNum="30" parent="globals/WorkoutView" pc="268438798" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="47" lineNum="31" parent="globals/WorkoutView" pc="268438847" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="175" parent="globals/WorkoutView" pc="268438891" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="177" parent="globals/WorkoutView" pc="268438893" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="178" parent="globals/WorkoutView" pc="268438911" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="181" parent="globals/WorkoutView" pc="268438926" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="184" parent="globals/WorkoutView" pc="268438942" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="185" parent="globals/WorkoutView" pc="268438958" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="188" parent="globals/WorkoutView" pc="268438974" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="179" parent="globals/WorkoutView" pc="268438977" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="180" parent="globals/WorkoutView" pc="268438988" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="182" parent="globals/WorkoutView" pc="268438991" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="183" parent="globals/WorkoutView" pc="268439002" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="186" parent="globals/WorkoutView" pc="268439005" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="187" parent="globals/WorkoutView" pc="268439016" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="189" parent="globals/WorkoutView" pc="268439019" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/WorkoutView.mc" id="48" lineNum="192" parent="globals/WorkoutView" pc="268439031" symbol="onUpdate"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="49" lineNum="20" parent="globals/GT" pc="268439043" symbol="setDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="49" lineNum="21" parent="globals/GT" pc="268439053" symbol="setDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="49" lineNum="22" parent="globals/GT" pc="268439062" symbol="setDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="49" lineNum="23" parent="globals/GT" pc="268439086" symbol="setDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="49" lineNum="24" parent="globals/GT" pc="268439110" symbol="setDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="49" lineNum="25" parent="globals/GT" pc="268439137" symbol="setDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="50" lineNum="15" parent="globals/GT" pc="268439150" symbol="clear"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="50" lineNum="16" parent="globals/GT" pc="268439160" symbol="clear"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="50" lineNum="17" parent="globals/GT" pc="268439178" symbol="clear"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="51" lineNum="72" parent="globals/GT" pc="268439191" symbol="fillPolyOnDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="51" lineNum="74" parent="globals/GT" pc="268439202" symbol="fillPolyOnDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="51" lineNum="75" parent="globals/GT" pc="268439216" symbol="fillPolyOnDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="37" parent="globals/GT" pc="268439233" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="39" parent="globals/GT" pc="268439244" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="40" parent="globals/GT" pc="268439258" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="41" parent="globals/GT" pc="268439280" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="42" parent="globals/GT" pc="268439302" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="44" parent="globals/GT" pc="268439324" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="45" parent="globals/GT" pc="268439343" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="46" parent="globals/GT" pc="268439362" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="47" parent="globals/GT" pc="268439366" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="48" parent="globals/GT" pc="268439370" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="49" parent="globals/GT" pc="268439379" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="51" parent="globals/GT" pc="268439389" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="53" parent="globals/GT" pc="268439399" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="54" parent="globals/GT" pc="268439442" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="52" lineNum="56" parent="globals/GT" pc="268439485" symbol="mapPointToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="53" lineNum="28" parent="globals/GT" pc="268439500" symbol="freeDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="53" lineNum="29" parent="globals/GT" pc="268439510" symbol="freeDc"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="54" lineNum="32" parent="globals/GT" pc="268439519" symbol="setColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="54" lineNum="33" parent="globals/GT" pc="268439529" symbol="setColor"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="55" lineNum="60" parent="globals/GT" pc="268439548" symbol="mapPolyToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="55" lineNum="62" parent="globals/GT" pc="268439559" symbol="mapPolyToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="55" lineNum="63" parent="globals/GT" pc="268439563" symbol="mapPolyToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="55" lineNum="64" parent="globals/GT" pc="268439579" symbol="mapPolyToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="55" lineNum="65" parent="globals/GT" pc="268439586" symbol="mapPolyToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="55" lineNum="66" parent="globals/GT" pc="268439600" symbol="mapPolyToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="55" lineNum="68" parent="globals/GT" pc="268439622" symbol="mapPolyToDial"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="56" lineNum="5" parent="globals/Warnings" pc="268439625" symbol="alertEndOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="56" lineNum="6" parent="globals/Warnings" pc="268439635" symbol="alertEndOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="56" lineNum="7" parent="globals/Warnings" pc="268439650" symbol="alertEndOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="56" lineNum="9" parent="globals/Warnings" pc="268439668" symbol="alertEndOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="56" lineNum="10" parent="globals/Warnings" pc="268439683" symbol="alertEndOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="57" lineNum="14" parent="globals/Warnings" pc="268439733" symbol="alertStartOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="57" lineNum="15" parent="globals/Warnings" pc="268439743" symbol="alertStartOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="57" lineNum="16" parent="globals/Warnings" pc="268439758" symbol="alertStartOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="57" lineNum="18" parent="globals/Warnings" pc="268439776" symbol="alertStartOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/Warnings.mc" id="57" lineNum="19" parent="globals/Warnings" pc="268439791" symbol="alertStartOfStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="25" parent="globals/ParseWorkout" pc="268439842" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="27" parent="globals/ParseWorkout" pc="268439853" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="29" parent="globals/ParseWorkout" pc="268439876" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="30" parent="globals/ParseWorkout" pc="268439884" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="31" parent="globals/ParseWorkout" pc="268439907" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="34" parent="globals/ParseWorkout" pc="268439923" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="35" parent="globals/ParseWorkout" pc="268439945" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="37" parent="globals/ParseWorkout" pc="268439957" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="39" parent="globals/ParseWorkout" pc="268439971" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="43" parent="globals/ParseWorkout" pc="268439995" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="46" parent="globals/ParseWorkout" pc="268440000" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="58" lineNum="49" parent="globals/ParseWorkout" pc="268440015" symbol="parseStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="59" lineNum="52" parent="globals/ParseWorkout" pc="268440017" symbol="parseWorkout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="59" lineNum="54" parent="globals/ParseWorkout" pc="268440028" symbol="parseWorkout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="59" lineNum="55" parent="globals/ParseWorkout" pc="268440044" symbol="parseWorkout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="59" lineNum="56" parent="globals/ParseWorkout" pc="268440064" symbol="parseWorkout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="59" lineNum="59" parent="globals/ParseWorkout" pc="268440079" symbol="parseWorkout"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="60" lineNum="78" parent="globals/ParseWorkout" pc="268440081" symbol="getWrapperInfo"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="60" lineNum="79" parent="globals/ParseWorkout" pc="268440091" symbol="getWrapperInfo"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="61" lineNum="15" parent="globals/ParseWorkout" pc="268440190" symbol="parseWorkoutReps"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="61" lineNum="16" parent="globals/ParseWorkout" pc="268440201" symbol="parseWorkoutReps"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="61" lineNum="17" parent="globals/ParseWorkout" pc="268440213" symbol="parseWorkoutReps"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="61" lineNum="18" parent="globals/ParseWorkout" pc="268440230" symbol="parseWorkoutReps"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="61" lineNum="21" parent="globals/ParseWorkout" pc="268440245" symbol="parseWorkoutReps"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="63" parent="globals/ParseWorkout" pc="268440247" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="64" parent="globals/ParseWorkout" pc="268440258" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="66" parent="globals/ParseWorkout" pc="268440266" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="67" parent="globals/ParseWorkout" pc="268440288" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="68" parent="globals/ParseWorkout" pc="268440293" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="69" parent="globals/ParseWorkout" pc="268440310" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="71" parent="globals/ParseWorkout" pc="268440316" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/ParseWorkout.mc" id="62" lineNum="74" parent="globals/ParseWorkout" pc="268440322" symbol="findActiveStep"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="63" lineNum="110" parent="globals/GT/NeedleGauge" pc="268440325" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="63" lineNum="111" parent="globals/GT/NeedleGauge" pc="268440327" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="63" lineNum="112" parent="globals/GT/NeedleGauge" pc="268440336" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="63" lineNum="113" parent="globals/GT/NeedleGauge" pc="268440345" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="63" lineNum="114" parent="globals/GT/NeedleGauge" pc="268440354" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="64" lineNum="117" parent="globals/GT/NeedleGauge" pc="268440364" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="64" lineNum="118" parent="globals/GT/NeedleGauge" pc="268440367" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="64" lineNum="119" parent="globals/GT/NeedleGauge" pc="268440409" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="64" lineNum="120" parent="globals/GT/NeedleGauge" pc="268440431" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="64" lineNum="121" parent="globals/GT/NeedleGauge" pc="268440453" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="65" lineNum="88" parent="globals/GT/Gauge" pc="268440478" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="65" lineNum="89" parent="globals/GT/Gauge" pc="268440480" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="65" lineNum="90" parent="globals/GT/Gauge" pc="268440495" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="65" lineNum="91" parent="globals/GT/Gauge" pc="268440510" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="65" lineNum="92" parent="globals/GT/Gauge" pc="268440519" symbol="initialize"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="66" lineNum="95" parent="globals/GT/Gauge" pc="268440529" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="66" lineNum="96" parent="globals/GT/Gauge" pc="268440532" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="66" lineNum="97" parent="globals/GT/Gauge" pc="268440545" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="66" lineNum="98" parent="globals/GT/Gauge" pc="268440562" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="66" lineNum="99" parent="globals/GT/Gauge" pc="268440579" symbol="draw"/>
+        <entry filename="/Users/drew/Google Drive/Programming/Garmin Development/TestGarminOnVSC/source/GraphicsTools.mc" id="66" lineNum="100" parent="globals/GT/Gauge" pc="268440598" symbol="draw"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="90" symbol="startRange"/>
+        <entry id="38" method="true" symbol="onNewStep"/>
+        <entry field="true" id="44" symbol="stepStartingDistance"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="84" method="true" symbol="parseWorkout"/>
+        <entry field="true" id="17" symbol="&lt;globals/Web/&lt;&gt;fData&gt;"/>
+        <entry id="13" module="true" symbol="Warnings"/>
+        <entry id="8391573" module="true" object="true" symbol="WorkoutStep"/>
+        <entry id="27" method="true" symbol="saveData"/>
+        <entry id="42" method="true" symbol="stepElapsedDistance"/>
+        <entry field="true" id="57" symbol="&lt;globals/WorkoutView/&lt;&gt;fWorkoutStatus&gt;"/>
+        <entry id="34" method="true" symbol="endOfStepWarning"/>
+        <entry id="81" method="true" symbol="findActiveStep"/>
+        <entry id="35" method="true" symbol="normalDistanceAhead"/>
+        <entry id="3" module="true" symbol="globals/ParseWorkout"/>
+        <entry id="8" module="true" symbol="globals/Warnings"/>
+        <entry id="62" method="true" symbol="onScreen"/>
+        <entry id="22" method="true" symbol="getBonaFides"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="89" symbol="endRot"/>
+        <entry id="79" method="true" symbol="alertEndOfStep"/>
+        <entry id="16" object="true" symbol="WorkoutView"/>
+        <entry field="true" id="47" symbol="targetSpeed"/>
+        <entry id="15" object="true" symbol="WorkoutApp"/>
+        <entry id="30" method="true" symbol="distanceAhead"/>
+        <entry field="true" id="8389814" symbol="timerState"/>
+        <entry field="true" id="87" symbol="AppName"/>
+        <entry id="6" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="43" method="true" symbol="stepElapsedTime"/>
+        <entry id="8389594" symbol="headers"/>
+        <entry id="76" method="true" symbol="mapPolyToDial"/>
+        <entry id="68" object="true" symbol="NeedleGauge"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry field="true" id="45" symbol="stepStartingTime"/>
+        <entry id="31" method="true" symbol="distanceAheadColor"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="4" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="55" symbol="&lt;globals/WorkoutView/&lt;&gt;aheadNeedleGauge&gt;"/>
+        <entry id="32" method="true" symbol="distanceLeft"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry field="true" id="8391580" method="true" symbol="intensity"/>
+        <entry field="true" id="8389066" symbol="width"/>
+        <entry id="23" method="true" symbol="getData"/>
+        <entry field="true" id="8388733" method="true" symbol="timerTime"/>
+        <entry id="29" method="true" symbol="currentPace"/>
+        <entry field="true" id="8388738" method="true" symbol="currentSpeed"/>
+        <entry id="12" module="true" symbol="Tools"/>
+        <entry id="7" module="true" symbol="globals/Tools"/>
+        <entry field="true" id="20" symbol="&lt;globals/Web/&lt;&gt;fPassword&gt;"/>
+        <entry id="8389137" method="true" symbol="compute"/>
+        <entry id="46" method="true" symbol="targetPace"/>
+        <entry field="true" id="72" symbol="dc"/>
+        <entry field="true" id="71" symbol="cy"/>
+        <entry field="true" id="70" symbol="cx"/>
+        <entry id="8388987" method="true" symbol="vibrate"/>
+        <entry field="true" id="59" symbol="intensityPointer"/>
+        <entry id="83" method="true" symbol="parseStep"/>
+        <entry id="25" method="true" symbol="makeRequest"/>
+        <entry id="64" method="true" symbol="onScreenRunning"/>
+        <entry id="8389131" method="true" symbol="setColor"/>
+        <entry id="80" method="true" symbol="alertStartOfStep"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry id="5" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8389177" method="true" symbol="clear"/>
+        <entry id="73" method="true" symbol="fillPolyOnDial"/>
+        <entry field="true" id="50" symbol="&lt;globals/WorkoutApp/&lt;&gt;fWeb&gt;"/>
+        <entry field="true" id="88" symbol="endRange"/>
+        <entry id="8389844" symbol="responseType"/>
+        <entry id="51" method="true" symbol="getInfoVal"/>
+        <entry field="true" id="41" symbol="stepDistance"/>
+        <entry id="52" method="true" symbol="timeString"/>
+        <entry id="8388985" method="true" symbol="playTone"/>
+        <entry field="true" id="21" symbol="&lt;globals/Web/&lt;&gt;fStatus&gt;"/>
+        <entry id="9" module="true" symbol="globals/WorkoutStep"/>
+        <entry id="8388786" method="true" symbol="method"/>
+        <entry field="true" id="92" symbol="sense"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry field="true" id="60" symbol="mark"/>
+        <entry id="10" module="true" symbol="GT"/>
+        <entry field="true" id="39" symbol="rep"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="26" method="true" symbol="onReceive"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="18" symbol="&lt;globals/Web/&lt;&gt;fEmail&gt;"/>
+        <entry field="true" id="91" symbol="startRot"/>
+        <entry id="61" method="true" symbol="offScreen"/>
+        <entry id="8389068" method="true" symbol="draw"/>
+        <entry field="true" id="33" symbol="distanceOffset"/>
+        <entry field="true" id="86" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="36" method="true" symbol="normalProgress"/>
+        <entry id="37" method="true" symbol="onLap"/>
+        <entry field="true" id="19" symbol="&lt;globals/Web/&lt;&gt;fFailedRequestCount&gt;"/>
+        <entry id="2" module="true" symbol="globals/GT"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="48" method="true" symbol="typeColor"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="40" symbol="reps"/>
+        <entry id="75" method="true" symbol="mapPointToDial"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry field="true" id="66" symbol="&lt;globals/WorkoutView/&lt;&gt;progressGauge&gt;"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="28" symbol="COLORS"/>
+        <entry id="54" method="true" symbol="zoomDistance"/>
+        <entry field="true" id="49" symbol="typeString"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry id="67" object="true" symbol="Gauge"/>
+        <entry id="74" method="true" symbol="freeDc"/>
+        <entry id="8389751" method="true" symbol="onTimerLap"/>
+        <entry id="85" method="true" symbol="parseWorkoutReps"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="14" object="true" symbol="Web"/>
+        <entry id="24" method="true" symbol="loadData"/>
+        <entry id="11" module="true" symbol="ParseWorkout"/>
+        <entry field="true" id="8388734" method="true" symbol="elapsedDistance"/>
+        <entry field="true" id="56" symbol="&lt;globals/WorkoutView/&lt;&gt;fData&gt;"/>
+        <entry id="8388636" module="true" symbol="Attention"/>
+        <entry id="78" method="true" symbol="setDc"/>
+        <entry id="53" method="true" symbol="valueForKey"/>
+        <entry id="65" method="true" symbol="pauseScreen"/>
+        <entry field="true" id="58" symbol="&lt;globals/WorkoutView/&lt;&gt;intensityNeedleGauge&gt;"/>
+        <entry id="63" method="true" symbol="onScreenFinished"/>
+        <entry id="8390514" method="true" symbol="update"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry id="82" method="true" symbol="getWrapperInfo"/>
+        <entry field="true" id="77" symbol="r"/>
+        <entry field="true" id="69" symbol="c"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435843" name="responseCode" stackId="1" startPc="268435690"/>
+        <entry arg="true" endPc="268435843" name="data" stackId="2" startPc="268435690"/>
+        <entry endPc="268435973" name="url" stackId="1" startPc="268435864"/>
+        <entry endPc="268435973" name="params" stackId="2" startPc="268435864"/>
+        <entry endPc="268435973" name="options" stackId="3" startPc="268435864"/>
+        <entry arg="true" endPc="268436253" name="repUpdate" stackId="1" startPc="268436103"/>
+        <entry arg="true" endPc="268436253" name="repsUpdate" stackId="2" startPc="268436103"/>
+        <entry arg="true" endPc="268436253" name="parms" stackId="3" startPc="268436103"/>
+        <entry arg="true" endPc="268436253" name="updatedStepStartingDistance" stackId="4" startPc="268436103"/>
+        <entry endPc="268436434" name="margin" stackId="1" startPc="268436382"/>
+        <entry endPc="268436545" name="warningDistance" stackId="1" startPc="268436508"/>
+        <entry endPc="268436601" name="minutes" stackId="1" startPc="268436558"/>
+        <entry endPc="268436601" name="speed" stackId="2" startPc="268436558"/>
+        <entry endPc="268436601" name="targetKilometers" stackId="3" startPc="268436558"/>
+        <entry endPc="268436601" name="stepDistance" stackId="4" startPc="268436558"/>
+        <entry endPc="268436649" name="meters" stackId="1" startPc="268436613"/>
+        <entry endPc="268436649" name="distance" stackId="2" startPc="268436613"/>
+        <entry arg="true" endPc="268437012" name="distance" stackId="1" startPc="268436962"/>
+        <entry arg="true" endPc="268437249" name="decimalMinutes" stackId="1" startPc="268437013"/>
+        <entry endPc="268437249" name="result" stackId="2" startPc="268437024"/>
+        <entry endPc="268437249" name="secs" stackId="3" startPc="268437024"/>
+        <entry endPc="268437249" name="hours" stackId="4" startPc="268437024"/>
+        <entry endPc="268437249" name="mins" stackId="5" startPc="268437024"/>
+        <entry endPc="268437249" name="fmtMins" stackId="6" startPc="268437024"/>
+        <entry endPc="268437249" name="fmtSecs" stackId="7" startPc="268437024"/>
+        <entry arg="true" endPc="268437307" name="dic" stackId="1" startPc="268437250"/>
+        <entry arg="true" endPc="268437307" name="key" stackId="2" startPc="268437250"/>
+        <entry arg="true" endPc="268437307" name="def" stackId="3" startPc="268437250"/>
+        <entry arg="true" endPc="268437489" name="symbol" stackId="1" startPc="268437308"/>
+        <entry arg="true" endPc="268437489" name="def" stackId="2" startPc="268437308"/>
+        <entry endPc="268437489" name="result" stackId="3" startPc="268437319"/>
+        <entry endPc="268437489" name="info" stackId="4" startPc="268437319"/>
+        <entry arg="true" endPc="268438149" name="dc" stackId="1" startPc="268437504"/>
+        <entry endPc="268438148" name="type" stackId="2" startPc="268437507"/>
+        <entry endPc="268438148" name="color" stackId="3" startPc="268437507"/>
+        <entry endPc="268438148" name="repOfReps" stackId="4" startPc="268437507"/>
+        <entry endPc="268438148" name="repOfRepsFont" stackId="5" startPc="268437507"/>
+        <entry endPc="268438148" name="dataFont" stackId="6" startPc="268437507"/>
+        <entry endPc="268438148" name="bigDataFont" stackId="7" startPc="268437507"/>
+        <entry endPc="268438148" name="dataCol" stackId="8" startPc="268437507"/>
+        <entry endPc="268438148" name="dataPoint" stackId="9" startPc="268437507"/>
+        <entry endPc="268438148" name="p" stackId="10" startPc="268437507"/>
+        <entry arg="true" endPc="268438211" name="info" stackId="1" startPc="268438150"/>
+        <entry arg="true" endPc="268438344" name="dc" stackId="1" startPc="268438212"/>
+        <entry endPc="268438343" name="font" stackId="2" startPc="268438215"/>
+        <entry endPc="268438343" name="text" stackId="3" startPc="268438215"/>
+        <entry arg="true" endPc="268438504" name="dc" stackId="1" startPc="268438345"/>
+        <entry arg="true" endPc="268438668" name="dc" stackId="1" startPc="268438505"/>
+        <entry endPc="268438667" name="font" stackId="2" startPc="268438508"/>
+        <entry endPc="268438667" name="text" stackId="3" startPc="268438508"/>
+        <entry arg="true" endPc="268438741" name="dc" stackId="1" startPc="268438669"/>
+        <entry arg="true" endPc="268439042" name="dc" stackId="1" startPc="268438891"/>
+        <entry arg="true" endPc="268439149" name="currentDc" stackId="1" startPc="268439043"/>
+        <entry arg="true" endPc="268439190" name="color" stackId="1" startPc="268439150"/>
+        <entry arg="true" endPc="268439232" name="poly" stackId="1" startPc="268439191"/>
+        <entry arg="true" endPc="268439232" name="tforms" stackId="2" startPc="268439191"/>
+        <entry endPc="268439231" name="p1" stackId="3" startPc="268439202"/>
+        <entry arg="true" endPc="268439499" name="p" stackId="1" startPc="268439233"/>
+        <entry arg="true" endPc="268439499" name="tforms" stackId="2" startPc="268439233"/>
+        <entry endPc="268439499" name="rot" stackId="3" startPc="268439244"/>
+        <entry endPc="268439499" name="tx" stackId="4" startPc="268439244"/>
+        <entry endPc="268439499" name="ty" stackId="5" startPc="268439244"/>
+        <entry endPc="268439499" name="cx" stackId="6" startPc="268439244"/>
+        <entry endPc="268439499" name="cy" stackId="7" startPc="268439244"/>
+        <entry endPc="268439499" name="ux" stackId="8" startPc="268439244"/>
+        <entry endPc="268439499" name="uy" stackId="9" startPc="268439244"/>
+        <entry endPc="268439499" name="x0" stackId="10" startPc="268439244"/>
+        <entry endPc="268439499" name="y0" stackId="11" startPc="268439244"/>
+        <entry endPc="268439499" name="theta" stackId="12" startPc="268439244"/>
+        <entry endPc="268439499" name="x1" stackId="13" startPc="268439244"/>
+        <entry endPc="268439499" name="y1" stackId="14" startPc="268439244"/>
+        <entry arg="true" endPc="268439547" name="color" stackId="1" startPc="268439519"/>
+        <entry arg="true" endPc="268439624" name="poly" stackId="1" startPc="268439548"/>
+        <entry arg="true" endPc="268439624" name="tforms" stackId="2" startPc="268439548"/>
+        <entry endPc="268439624" name="result" stackId="3" startPc="268439559"/>
+        <entry endPc="268439621" name="i" stackId="4" startPc="268439579"/>
+        <entry endPc="268439611" name="p0" stackId="5" startPc="268439579"/>
+        <entry endPc="268439611" name="p1" stackId="6" startPc="268439579"/>
+        <entry arg="true" endPc="268440016" name="step" stackId="1" startPc="268439842"/>
+        <entry arg="true" endPc="268440016" name="rep" stackId="2" startPc="268439842"/>
+        <entry arg="true" endPc="268440016" name="reps" stackId="3" startPc="268439842"/>
+        <entry endPc="268440016" name="subReps" stackId="4" startPc="268439853"/>
+        <entry endPc="268439919" name="workout" stackId="5" startPc="268439884"/>
+        <entry endPc="268440014" name="stepDistance" stackId="6" startPc="268439923"/>
+        <entry endPc="268440014" name="elapsedDistance" stackId="7" startPc="268439923"/>
+        <entry arg="true" endPc="268440080" name="workout" stackId="1" startPc="268440017"/>
+        <entry arg="true" endPc="268440080" name="rep" stackId="2" startPc="268440017"/>
+        <entry arg="true" endPc="268440080" name="reps" stackId="3" startPc="268440017"/>
+        <entry endPc="268440078" name="i" stackId="4" startPc="268440044"/>
+        <entry arg="true" endPc="268440189" name="wrappedWorkout" stackId="1" startPc="268440081"/>
+        <entry arg="true" endPc="268440246" name="workout" stackId="1" startPc="268440190"/>
+        <entry arg="true" endPc="268440246" name="reps" stackId="2" startPc="268440190"/>
+        <entry endPc="268440244" name="rep" stackId="3" startPc="268440213"/>
+        <entry arg="true" endPc="268440324" name="wrappedWorkout" stackId="1" startPc="268440247"/>
+        <entry endPc="268440323" name="workout" stackId="2" startPc="268440258"/>
+        <entry arg="true" endPc="268440363" name="pStartRot" stackId="1" startPc="268440325"/>
+        <entry arg="true" endPc="268440363" name="pEndRot" stackId="2" startPc="268440325"/>
+        <entry arg="true" endPc="268440363" name="pStartRange" stackId="3" startPc="268440325"/>
+        <entry arg="true" endPc="268440363" name="pEndRange" stackId="4" startPc="268440325"/>
+        <entry arg="true" endPc="268440477" name="pointer" stackId="1" startPc="268440364"/>
+        <entry arg="true" endPc="268440477" name="position" stackId="2" startPc="268440364"/>
+        <entry endPc="268440476" name="proportion" stackId="3" startPc="268440367"/>
+        <entry endPc="268440476" name="rot" stackId="4" startPc="268440367"/>
+        <entry arg="true" endPc="268440528" name="pStartRot" stackId="1" startPc="268440478"/>
+        <entry arg="true" endPc="268440528" name="pEndRot" stackId="2" startPc="268440478"/>
+        <entry arg="true" endPc="268440528" name="pSense" stackId="3" startPc="268440478"/>
+        <entry arg="true" endPc="268440528" name="pWidth" stackId="4" startPc="268440478"/>
+        <entry arg="true" endPc="268440660" name="pStart" stackId="1" startPc="268440529"/>
+        <entry arg="true" endPc="268440660" name="pFinish" stackId="2" startPc="268440529"/>
+        <entry endPc="268440659" name="deltaRot" stackId="3" startPc="268440532"/>
+        <entry endPc="268440659" name="start" stackId="4" startPc="268440532"/>
+        <entry endPc="268440659" name="finish" stackId="5" startPc="268440532"/>
+    </localVars>
+    <deviceInfo deviceVersion="3ec88d10900803ee2943328b35e298d1bb9907df" partNumber="006-B3992-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="94" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/Web" offset="215" parentId="globals" symbolId="Web" type="class"/>
+        <dataEntry label="globals/WorkoutStep" offset="358" parentId="globals" symbolId="WorkoutStep" type="module"/>
+        <dataEntry label="globals/WorkoutApp" offset="627" parentId="globals" symbolId="WorkoutApp" type="class"/>
+        <dataEntry label="globals/Rez" offset="716" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/Tools" offset="760" parentId="globals" symbolId="Tools" type="module"/>
+        <dataEntry label="globals/WorkoutView" offset="822" parentId="globals" symbolId="WorkoutView" type="class"/>
+        <dataEntry label="globals/GT" offset="1001" parentId="globals" symbolId="GT" type="module"/>
+        <dataEntry label="globals/Warnings" offset="1153" parentId="globals" symbolId="Warnings" type="module"/>
+        <dataEntry label="globals/ParseWorkout" offset="1197" parentId="globals" symbolId="ParseWorkout" type="module"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1277" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1312" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/GT/NeedleGauge" offset="1347" parentId="GT" symbolId="NeedleGauge" type="class"/>
+        <dataEntry label="globals/GT/Gauge" offset="1436" parentId="GT" symbolId="Gauge" type="class"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435480" name="getApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Web">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435493" name="&lt;init&gt;" parent="WorkoutStep" startPc="268435481">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435505" name="&lt;init&gt;" parent="WorkoutApp" startPc="268435494">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435525" name="&lt;init&gt;" parent="Rez" startPc="268435506">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Tools">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435615" name="&lt;init&gt;" parent="WorkoutView" startPc="268435526">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="GT">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Warnings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="ParseWorkout">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435657" name="saveData" parent="Web" startPc="268435616">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435689" name="loadData" parent="Web" startPc="268435658">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435843" name="onReceive" parent="Web" startPc="268435690">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435977" name="makeRequest" parent="Web" startPc="268435844">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436028" name="getBonaFides" parent="Web" startPc="268435978">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="initialize" parent="Web">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436050" name="getData" parent="Web" startPc="268436029">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436073" name="stepElapsedTime" parent="WorkoutStep" startPc="268436051">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436102" name="distanceLeft" parent="WorkoutStep" startPc="268436074">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436253" name="update" parent="WorkoutStep" startPc="268436103">
+            <param id="repUpdate"/>
+            <param id="repsUpdate"/>
+            <param id="parms"/>
+            <param id="updatedStepStartingDistance"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436288" name="onNewStep" parent="WorkoutStep" startPc="268436254">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436329" name="normalProgress" parent="WorkoutStep" startPc="268436289">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436370" name="normalDistanceAhead" parent="WorkoutStep" startPc="268436330">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436434" name="distanceAheadColor" parent="WorkoutStep" startPc="268436371">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436474" name="timerTime" parent="WorkoutStep" startPc="268436435">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436496" name="typeColor" parent="WorkoutStep" startPc="268436475">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436546" name="endOfStepWarning" parent="WorkoutStep" startPc="268436497">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436601" name="distanceAhead" parent="WorkoutStep" startPc="268436547">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436649" name="elapsedDistance" parent="WorkoutStep" startPc="268436602">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436687" name="currentSpeed" parent="WorkoutStep" startPc="268436650">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436710" name="stepElapsedDistance" parent="WorkoutStep" startPc="268436688">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436749" name="intensity" parent="WorkoutStep" startPc="268436711">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436779" name="onLap" parent="WorkoutStep" startPc="268436750">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436817" name="currentPace" parent="WorkoutStep" startPc="268436780">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436853" name="targetPace" parent="WorkoutStep" startPc="268436818">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436856" name="onStart" parent="WorkoutApp" startPc="268436854">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436888" name="getInitialView" parent="WorkoutApp" startPc="268436857">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436944" name="initialize" parent="WorkoutApp" startPc="268436889">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436947" name="onStop" parent="WorkoutApp" startPc="268436945">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436961" name="getData" parent="WorkoutApp" startPc="268436948">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437012" name="zoomDistance" parent="Tools" startPc="268436962">
+            <param id="distance"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437249" name="timeString" parent="Tools" startPc="268437013">
+            <param id="decimalMinutes"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437307" name="valueForKey" parent="Tools" startPc="268437250">
+            <param id="dic"/>
+            <param id="key"/>
+            <param id="def"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437489" name="getInfoVal" parent="Tools" startPc="268437308">
+            <param id="symbol"/>
+            <param id="def"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437503" name="onTimerLap" parent="WorkoutView" startPc="268437490">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438149" name="onScreenRunning" parent="WorkoutView" startPc="268437504">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438211" name="compute" parent="WorkoutView" startPc="268438150">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438344" name="offScreen" parent="WorkoutView" startPc="268438212">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438504" name="onScreen" parent="WorkoutView" startPc="268438345">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438668" name="pauseScreen" parent="WorkoutView" startPc="268438505">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438741" name="onScreenFinished" parent="WorkoutView" startPc="268438669">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438890" name="initialize" parent="WorkoutView" startPc="268438742">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439042" name="onUpdate" parent="WorkoutView" startPc="268438891">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="NeedleGauge">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439149" name="setDc" parent="GT" startPc="268439043">
+            <param id="currentDc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439190" name="clear" parent="GT" startPc="268439150">
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439232" name="fillPolyOnDial" parent="GT" startPc="268439191">
+            <param id="poly"/>
+            <param id="tforms"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439499" name="mapPointToDial" parent="GT" startPc="268439233">
+            <param id="p"/>
+            <param id="tforms"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439518" name="freeDc" parent="GT" startPc="268439500">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Gauge">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439547" name="setColor" parent="GT" startPc="268439519">
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439624" name="mapPolyToDial" parent="GT" startPc="268439548">
+            <param id="poly"/>
+            <param id="tforms"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439732" name="alertEndOfStep" parent="Warnings" startPc="268439625">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439841" name="alertStartOfStep" parent="Warnings" startPc="268439733">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440016" name="parseStep" parent="ParseWorkout" startPc="268439842">
+            <param id="step"/>
+            <param id="rep"/>
+            <param id="reps"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440080" name="parseWorkout" parent="ParseWorkout" startPc="268440017">
+            <param id="workout"/>
+            <param id="rep"/>
+            <param id="reps"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440189" name="getWrapperInfo" parent="ParseWorkout" startPc="268440081">
+            <param id="wrappedWorkout"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440246" name="parseWorkoutReps" parent="ParseWorkout" startPc="268440190">
+            <param id="workout"/>
+            <param id="reps"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440324" name="findActiveStep" parent="ParseWorkout" startPc="268440247">
+            <param id="wrappedWorkout"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440363" name="initialize" parent="NeedleGauge" startPc="268440325">
+            <param id="pStartRot"/>
+            <param id="pEndRot"/>
+            <param id="pStartRange"/>
+            <param id="pEndRange"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440477" name="draw" parent="NeedleGauge" startPc="268440364">
+            <param id="pointer"/>
+            <param id="position"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440528" name="initialize" parent="Gauge" startPc="268440478">
+            <param id="pStartRot"/>
+            <param id="pEndRot"/>
+            <param id="pSense"/>
+            <param id="pWidth"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440660" name="draw" parent="Gauge" startPc="268440529">
+            <param id="pStart"/>
+            <param id="pFinish"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>
